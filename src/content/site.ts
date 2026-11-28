@@ -7,6 +7,7 @@ import type {
   Profile,
   Project,
   Service,
+  Talk,
 } from './types'
 
 export const profile: Profile = {
@@ -15,6 +16,7 @@ export const profile: Profile = {
   location: 'Newberg, OR',
   email: 'toucan.sg@gmail.com',
   github: { label: 'github.com/Sreyeesh', href: 'https://github.com/Sreyeesh' },
+  imdb: { label: 'Film and games credits on IMDb', href: 'https://www.imdb.com/name/nm4803281/' },
   workAuthorization: 'US citizen, no sponsorship needed',
   tagline:
     'I build web applications in Python/Django and React/TypeScript, then ship and run them with Docker, CI/CD and Linux.',
@@ -100,6 +102,18 @@ export const projects: Project[] = [
       'GitHub Actions runs lint, tests and build, then deploys to GitHub Pages.',
     ],
     links: [{ label: 'Source on GitHub', href: 'https://github.com/Sreyeesh/portfolio' }],
+  },
+]
+
+export const talks: Talk[] = [
+  {
+    title: 'Python in the Film Industry',
+    event: 'PyCon Estonia',
+    year: 2025,
+    video: {
+      youtubeId: 'D588wFHuzZo',
+      title: 'PyCon Estonia 2025: Python in the Film Industry by Sreyeesh Garimella',
+    },
   },
 ]
 

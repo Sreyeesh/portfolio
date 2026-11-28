@@ -2,7 +2,7 @@ import { buttonStyles } from '../components/buttonStyles'
 import { JobItem } from '../components/JobItem'
 import { Page } from '../components/Page'
 import { Section } from '../components/Section'
-import { education, jobs } from '../content/site'
+import { education, jobs, profile } from '../content/site'
 import type { JobCategory } from '../content/types'
 import { resumeUrl } from '../lib/links'
 
@@ -40,6 +40,13 @@ export function ExperiencePage() {
             title={sectionHeadings[category]}
             variant="stacked"
           >
+            {category === 'studio' && (
+              <p className="-mt-2 mb-8">
+                <a href={profile.imdb.href} className="text-link">
+                  {profile.imdb.label}
+                </a>
+              </p>
+            )}
             <ol className="space-y-10">
               {categoryJobs.map((job) => (
                 <JobItem key={`${job.company}-${job.start}`} job={job} />

@@ -18,6 +18,7 @@ const socialLinks: SocialLink[] = [
   ...(profile.linkedin
     ? [{ icon: 'linkedin' as const, label: `${profile.name} on LinkedIn`, href: profile.linkedin.href }]
     : []),
+  { icon: 'imdb', label: `${profile.name} on IMDb`, href: profile.imdb.href },
   { icon: 'resume', label: 'Download resume (PDF)', href: resumeUrl, download: true },
 ]
 

@@ -3,7 +3,8 @@ import { buttonStyles } from '../components/buttonStyles'
 import { CareerTimeline } from '../components/CareerTimeline'
 import { Section } from '../components/Section'
 import { SkillGroups } from '../components/SkillGroups'
-import { jobs, profile, projects } from '../content/site'
+import { YouTubeEmbed } from '../components/YouTubeEmbed'
+import { jobs, profile, projects, talks } from '../content/site'
 import { careerEras } from '../lib/career'
 import { resumeUrl } from '../lib/links'
 import { useDocumentMeta } from '../lib/useDocumentMeta'
@@ -68,6 +69,21 @@ export function HomePage() {
                 </Link>
               </h3>
               <p className="mt-1 text-muted">{project.summary}</p>
+            </li>
+          ))}
+        </ul>
+      </Section>
+
+      <Section id="talks" title="Talks">
+        <ul className="max-w-[38rem] space-y-10">
+          {talks.map((talk) => (
+            <li key={talk.video.youtubeId}>
+              <YouTubeEmbed video={talk.video} />
+              <h3 className="mt-4 text-lg font-bold">{talk.title}</h3>
+              <p className="text-muted">
+                {talk.event} {talk.year}
+              </p>
+              {talk.summary && <p className="mt-2">{talk.summary}</p>}
             </li>
           ))}
         </ul>

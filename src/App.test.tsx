@@ -57,6 +57,16 @@ describe('layout', () => {
   })
 })
 
+describe('experience page', () => {
+  it('links to film credits on IMDb', () => {
+    renderRoute('/experience')
+    expect(screen.getByRole('link', { name: 'Film and games credits on IMDb' })).toHaveAttribute(
+      'href',
+      'https://www.imdb.com/name/nm4803281/',
+    )
+  })
+})
+
 describe('home page', () => {
   it('shows the career timeline with both eras', () => {
     renderRoute('/')
@@ -70,6 +80,14 @@ describe('home page', () => {
     const languages = screen.getByRole('list', { name: 'Languages' })
     expect(within(languages).getByText('TypeScript')).toBeInTheDocument()
     expect(screen.getByRole('list', { name: 'DevOps and Cloud' })).toBeInTheDocument()
+  })
+
+  it('shows the PyCon Estonia talk with a click-to-play video', () => {
+    renderRoute('/')
+    const talks = screen.getByRole('region', { name: 'Talks' })
+    expect(within(talks).getByRole('heading', { name: 'Python in the Film Industry' })).toBeInTheDocument()
+    expect(within(talks).getByText('PyCon Estonia 2025')).toBeInTheDocument()
+    expect(within(talks).getByRole('button', { name: /^Play video: PyCon Estonia 2025/ })).toBeInTheDocument()
   })
 
   it('offers the resume as a download', () => {

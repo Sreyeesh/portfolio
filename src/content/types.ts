@@ -19,6 +19,8 @@ export type Profile = {
   github: Link
   /** Optional: the LinkedIn icon only appears when this is set. */
   linkedin?: Link
+  /** Film and games credits. */
+  imdb: Link
   workAuthorization: string
   /** Short line for the home page hero. */
   tagline: string
@@ -63,6 +65,15 @@ export type Project = {
   links: Link[]
   /** Optional demo video, shown under the summary. */
   video?: Video
+}
+
+export type Talk = {
+  title: string
+  event: string
+  year: number
+  video: Video
+  /** Optional one or two sentences about what the talk covers. */
+  summary?: string
 }
 
 export type Service = {
