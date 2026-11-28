@@ -42,7 +42,7 @@ Personal portfolio for Sreyeesh Garimella. Goal: get hired for full-time full-st
 ## Deploy
 
 - Push to `main`: GitHub Actions (`.github/workflows/ci.yml`) runs lint, tests, build and Lighthouse CI (`lighthouserc.json`: performance 90+, others 95+), then deploys to GitHub Pages.
-- Live at https://sreyeesh.github.io/portfolio/ (deploy job sets BASE_PATH and SITE_URL). toucan.ee DNS at Elkdata already points to GitHub Pages; to switch, set the custom domain in Pages settings and remove those two env lines.
+- Live at https://toucan.ee (custom domain in the repo's Pages settings, HTTPS enforced; DNS at Elkdata points to GitHub Pages). sreyeesh.github.io/portfolio redirects there.
 - Page titles and descriptions live in `src/content/pages.ts`. `vite.config.ts` reads it to write one HTML file per page with link-preview tags, plus `sitemap.xml` and `robots.txt`.
 - If a deploy fails for GitHub-side reasons, start a fresh run: `gh workflow run ci.yml --ref main`.
 

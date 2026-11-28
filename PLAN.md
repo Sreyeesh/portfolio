@@ -76,7 +76,7 @@ Built in from the start, checked by hand and by CI.
 - [x] Lighthouse CI in GitHub Actions (perf 90+, others 95+)
 - [x] Open Graph tags and preview image
 - [ ] Open Graph preview check (LinkedIn Post Inspector)
-- [ ] Custom domain toucan.ee (DNS already points to GitHub Pages; set custom domain + remove BASE_PATH/SITE_URL from deploy job)
+- [x] Custom domain toucan.ee, HTTPS enforced
 - [ ] Final content check: no em dashes, links work
 
 ## Phase 7: After launch
