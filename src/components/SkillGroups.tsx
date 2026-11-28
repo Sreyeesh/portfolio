@@ -15,7 +15,7 @@ export function SkillGroups({ groups }: SkillGroupsProps) {
             {group.items.map((skill) => (
               <li
                 key={skill}
-                className="rounded-md border border-line bg-white px-2.5 py-1 text-[0.94rem]"
+                className="rounded-md border border-line bg-surface px-2.5 py-1 text-[0.94rem]"
               >
                 {skill}
               </li>

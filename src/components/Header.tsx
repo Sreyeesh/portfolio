@@ -3,6 +3,7 @@ import { NavLink } from 'react-router'
 import { profile } from '../content/site'
 import { navItems } from '../navigation'
 import { Icon } from './Icon'
+import { ThemeToggle } from './ThemeToggle'
 
 export function Header() {
   // Only matters on small screens: the menu is always visible from `sm` up.
@@ -27,27 +28,32 @@ export function Header() {
           to="/"
           end
           onClick={closeMenu}
-          className="inline-flex min-h-11 items-center text-lg font-extrabold [font-stretch:125%]"
+          className="order-1 inline-flex min-h-11 items-center text-lg font-extrabold [font-stretch:125%]"
         >
           {profile.name}
         </NavLink>
 
-        <button
-          ref={menuButtonRef}
-          type="button"
-          aria-expanded={menuOpen}
-          aria-controls="main-nav"
-          onClick={() => setMenuOpen((open) => !open)}
-          className="-mr-2 inline-flex size-11 items-center justify-center rounded-md hover:bg-line/50 sm:hidden"
-        >
-          <Icon name={menuOpen ? 'close' : 'menu'} className="size-6" />
-          <span className="sr-only">Menu</span>
-        </button>
+        {/* Theme toggle and (on phones) the menu button. `order` keeps these on
+            the first row on phones and puts them after the nav on desktop. */}
+        <div className="order-2 flex items-center sm:order-3 sm:ml-2">
+          <ThemeToggle />
+          <button
+            ref={menuButtonRef}
+            type="button"
+            aria-expanded={menuOpen}
+            aria-controls="main-nav"
+            onClick={() => setMenuOpen((open) => !open)}
+            className="-mr-2 inline-flex size-11 items-center justify-center rounded-md hover:bg-line/50 sm:hidden"
+          >
+            <Icon name={menuOpen ? 'close' : 'menu'} className="size-6" />
+            <span className="sr-only">Menu</span>
+          </button>
+        </div>
 
         <nav
           id="main-nav"
           aria-label="Main"
-          className={`${menuOpen ? 'block' : 'hidden'} w-full sm:block sm:w-auto`}
+          className={`${menuOpen ? 'block' : 'hidden'} order-3 w-full sm:order-2 sm:ml-auto sm:block sm:w-auto`}
         >
           <ul className="flex flex-col border-t border-line py-2 sm:-mx-2.5 sm:flex-row sm:border-0 sm:py-0">
             {navItems.map((item) => (

@@ -1,11 +1,17 @@
 @import 'tailwindcss';
 
+/* `dark:` classes apply when <html data-theme="dark">. The script in
+   index.html sets data-theme before the page paints. */
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
 /* Design tokens. Tailwind turns each one into classes, e.g.
    --color-ink gives text-ink, bg-ink, border-ink. */
 @theme {
   --font-sans: 'Archivo Variable', ui-sans-serif, system-ui, sans-serif;
 
   --color-paper: #fbfbfc;
+  /* Raised surfaces such as skill chips. */
+  --color-surface: #ffffff;
   --color-ink: #18202f;
   --color-muted: #4a5468;
   --color-line: #d8dde6;
@@ -24,6 +30,24 @@
       transform: scaleX(1);
     }
   }
+}
+
+/* Dark theme: same token names, new values, so every component follows.
+   Contrast on paper: ink 15:1, muted 7.6:1, key-dark (links) 9.3:1. */
+:root[data-theme='dark'] {
+  --color-paper: #141a26;
+  --color-surface: #1c2433;
+  --color-ink: #e8ebf1;
+  --color-muted: #a3abbb;
+  --color-line: #2c3445;
+  --color-key: #19c25a;
+  /* In dark mode the text-safe green has to be lighter, not darker. */
+  --color-key-dark: #5fd38d;
+  color-scheme: dark;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
 }
 
 @layer base {

@@ -78,6 +78,20 @@ describe('layout', () => {
     expect(button).toHaveFocus()
   })
 
+  it('switches to dark theme and remembers the choice', async () => {
+    const user = userEvent.setup()
+    document.documentElement.dataset.theme = 'light'
+    renderRoute('/')
+
+    await user.click(screen.getByRole('button', { name: 'Switch to dark theme' }))
+    expect(document.documentElement.dataset.theme).toBe('dark')
+    expect(localStorage.getItem('theme')).toBe('dark')
+
+    await user.click(screen.getByRole('button', { name: 'Switch to light theme' }))
+    expect(document.documentElement.dataset.theme).toBe('light')
+    localStorage.clear()
+  })
+
   it.each(navItems)('nav link $label leads to a real page, not the 404', ({ to }) => {
     renderRoute(to)
     expect(screen.queryByRole('heading', { name: 'Page not found' })).not.toBeInTheDocument()

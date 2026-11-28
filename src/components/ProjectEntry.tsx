@@ -25,7 +25,8 @@ export function ProjectEntry({ project }: ProjectEntryProps) {
               alt={`${logo.alt} (${name})`}
               width={logo.width}
               height={logo.height}
-              className="h-14 w-auto"
+              // Logos are single-color black; invert them to white on the dark theme.
+              className="h-14 w-auto dark:invert"
             />
           ) : (
             name
