@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 
-export type IconName = 'github' | 'linkedin' | 'imdb' | 'email' | 'resume'
+export type IconName = 'github' | 'linkedin' | 'imdb' | 'email' | 'resume' | 'menu' | 'close'
 
 // SVG paths. GitHub and LinkedIn are the official marks (filled);
 // email and resume are outline icons.
@@ -40,6 +40,14 @@ const paths: Record<IconName, ReactNode> = {
       <rect width="20" height="16" x="2" y="4" rx="2" />
       <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
     </g>
+  ),
+  // Three lines: opens the mobile menu.
+  menu: (
+    <path fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" d="M4 7h16M4 12h16M4 17h16" />
+  ),
+  // An X: closes the mobile menu.
+  close: (
+    <path fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" d="M6 6l12 12M18 6 6 18" />
   ),
   // A document with a download arrow.
   resume: (

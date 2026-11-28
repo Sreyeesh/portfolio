@@ -1,4 +1,5 @@
 import { screen, within } from '@testing-library/react'
+import userEvent from '@testing-library/user-event'
 import { describe, expect, it } from 'vitest'
 import { navItems } from './navigation'
 import { axeViolations, renderRoute } from './test/helpers'
@@ -49,6 +50,32 @@ describe('layout', () => {
     expect(within(nav).getByRole('link', { name: 'Services' })).not.toHaveAttribute(
       'aria-current',
     )
+  })
+
+  it('opens and closes the mobile menu', async () => {
+    const user = userEvent.setup()
+    renderRoute('/')
+    const button = screen.getByRole('button', { name: 'Menu' })
+    expect(button).toHaveAttribute('aria-expanded', 'false')
+
+    await user.click(button)
+    expect(button).toHaveAttribute('aria-expanded', 'true')
+
+    // Choosing a page closes the menu.
+    await user.click(screen.getByRole('link', { name: 'Projects' }))
+    expect(button).toHaveAttribute('aria-expanded', 'false')
+  })
+
+  it('closes the mobile menu with Escape and returns focus to the button', async () => {
+    const user = userEvent.setup()
+    renderRoute('/')
+    const button = screen.getByRole('button', { name: 'Menu' })
+
+    await user.click(button)
+    await user.keyboard('{Escape}')
+
+    expect(button).toHaveAttribute('aria-expanded', 'false')
+    expect(button).toHaveFocus()
   })
 
   it.each(navItems)('nav link $label leads to a real page, not the 404', ({ to }) => {
