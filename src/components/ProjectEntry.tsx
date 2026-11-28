@@ -7,7 +7,7 @@ type ProjectEntryProps = {
 }
 
 export function ProjectEntry({ project }: ProjectEntryProps) {
-  const { slug, name, summary, role, stack, highlights, links, video } = project
+  const { slug, name, summary, role, stack, highlights, links, video, logo } = project
 
   return (
     <article
@@ -17,7 +17,19 @@ export function ProjectEntry({ project }: ProjectEntryProps) {
     >
       <header className="mb-4">
         <h2 id={`${slug}-title`} className="text-3xl font-extrabold [font-stretch:112%]">
-          {name}
+          {/* With a logo, the logo is the heading. Its alt text is what screen
+              readers and search engines get as the heading text. */}
+          {logo ? (
+            <img
+              src={logo.src}
+              alt={`${logo.alt} (${name})`}
+              width={logo.width}
+              height={logo.height}
+              className="h-14 w-auto"
+            />
+          ) : (
+            name
+          )}
         </h2>
         <p className="mt-1 text-muted">{role}</p>
       </header>

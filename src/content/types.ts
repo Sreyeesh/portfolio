@@ -53,6 +53,15 @@ export type Video = {
   title: string
 }
 
+export type Logo = {
+  /** Image URL. Import the file so Vite adds it to the build. */
+  src: string
+  /** Who the logo belongs to, for screen readers. */
+  alt: string
+  width: number
+  height: number
+}
+
 export type Project = {
   /** Used in URLs and as a React key, e.g. "toucan-tutoring". */
   slug: string
@@ -65,6 +74,8 @@ export type Project = {
   links: Link[]
   /** Optional demo video, shown under the summary. */
   video?: Video
+  /** Optional client logo, shown above the project name. */
+  logo?: Logo
 }
 
 export type Talk = {

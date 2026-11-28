@@ -1,6 +1,8 @@
 // All site content lives here. Source: docs/resume.pdf.
 // Rule: no em dashes in any text.
 
+import estoniaOperaLogo from '../assets/logos/estonia-national-opera.svg'
+
 import type {
   Education,
   Job,
@@ -88,6 +90,7 @@ export const projects: Project[] = [
       'Fixed a Python and Ansible version conflict that was breaking the deployment pipeline.',
     ],
     links: [{ label: 'Visit opera.ee', href: 'https://www.opera.ee' }],
+    logo: { src: estoniaOperaLogo, alt: 'Estonian National Opera', width: 148, height: 48 },
   },
   {
     slug: 'portfolio',

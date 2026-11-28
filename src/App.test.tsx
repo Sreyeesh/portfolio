@@ -84,6 +84,14 @@ describe('layout', () => {
   })
 })
 
+describe('projects page', () => {
+  it('uses the Estonian National Opera logo as the opera.ee heading', () => {
+    renderRoute('/projects')
+    const heading = screen.getByRole('heading', { level: 2, name: 'Estonian National Opera (opera.ee)' })
+    expect(within(heading).getByRole('img')).toBeInTheDocument()
+  })
+})
+
 describe('experience page', () => {
   it('links to film credits on IMDb', () => {
     renderRoute('/experience')
