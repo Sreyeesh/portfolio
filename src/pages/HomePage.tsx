@@ -1,8 +1,8 @@
 import { Link } from 'react-router'
 import { buttonStyles } from '../components/buttonStyles'
 import { CareerTimeline } from '../components/CareerTimeline'
-import { InlineList } from '../components/InlineList'
 import { Section } from '../components/Section'
+import { SkillGroups } from '../components/SkillGroups'
 import { jobs, profile, projects } from '../content/site'
 import { careerEras } from '../lib/career'
 import { resumeUrl } from '../lib/links'
@@ -73,17 +73,8 @@ export function HomePage() {
         </ul>
       </Section>
 
-      <Section id="skills" title="Skills">
-        <dl className="max-w-[38rem] space-y-4">
-          {profile.skills.map((group) => (
-            <div key={group.name}>
-              <dt className="font-semibold">{group.name}</dt>
-              <dd>
-                <InlineList items={group.items} label={group.name} />
-              </dd>
-            </div>
-          ))}
-        </dl>
+      <Section id="skills" title="Skills" variant="stacked">
+        <SkillGroups groups={profile.skills} />
       </Section>
     </>
   )

@@ -59,7 +59,7 @@ export const projects: Project[] = [
     summary:
       'A coaching-hours and billing web app that replaced a Notion and spreadsheet workflow with one app for client sessions, budgets and invoices.',
     role: 'Designed, built and run it end to end.',
-    stack: ['Django REST Framework', 'React', 'TypeScript', 'PostgreSQL', 'Docker Compose', 'GitHub Actions'],
+    stack: ['Django REST Framework', 'React', 'JavaScript', 'PostgreSQL', 'Docker Compose', 'GitHub Actions'],
     highlights: [
       'Generates client invoice PDFs from session data, with amounts calculated server-side rather than in the browser.',
       'Warns about duplicate sessions to prevent double billing.',

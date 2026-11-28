@@ -65,6 +65,13 @@ describe('home page', () => {
     expect(within(timeline).getByText('Software and DevOps')).toBeInTheDocument()
   })
 
+  it('shows every skill group with its skills', () => {
+    renderRoute('/')
+    const languages = screen.getByRole('list', { name: 'Languages' })
+    expect(within(languages).getByText('TypeScript')).toBeInTheDocument()
+    expect(screen.getByRole('list', { name: 'DevOps and Cloud' })).toBeInTheDocument()
+  })
+
   it('offers the resume as a download', () => {
     renderRoute('/')
     // The hero button and the footer icon both download the resume.
