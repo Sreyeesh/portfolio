@@ -1,0 +1,29 @@
+# Local development only. Production is static files on GitHub Pages.
+#
+#   docker compose up                      dev server at http://localhost:5173
+#   docker compose run --rm dev npm install          install dependencies
+#   docker compose run --rm dev npm run lint         lint
+#   docker compose run --rm dev npm run build        production build into dist/
+#   docker compose --profile preview up preview      build, then serve dist/ at http://localhost:4173
+
+x-node: &node
+  image: node:22
+  # Run as your user so files created in the container belong to you.
+  user: '${UID:-1000}:${GID:-1000}'
+  working_dir: /app
+  volumes:
+    - .:/app
+
+services:
+  dev:
+    <<: *node
+    ports:
+      - '5173:5173'
+    command: npm run dev -- --host
+
+  preview:
+    <<: *node
+    profiles: [preview]
+    ports:
+      - '4173:4173'
+    command: sh -c "npm run build && npm run preview -- --host"
