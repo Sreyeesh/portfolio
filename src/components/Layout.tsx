@@ -21,8 +21,11 @@ export function Layout() {
       return
     }
     if (pathChanged) {
-      window.scrollTo(0, 0)
-      mainRef.current?.focus()
+      // 'instant' overrides the smooth scrolling in index.css: a new page
+      // should start at the top, not glide up to it.
+      window.scrollTo({ top: 0, behavior: 'instant' })
+      // preventScroll: move focus without scrolling the header out of view.
+      mainRef.current?.focus({ preventScroll: true })
     }
   }, [pathname, hash])
 

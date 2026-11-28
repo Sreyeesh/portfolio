@@ -32,6 +32,14 @@
     -webkit-text-size-adjust: 100%;
   }
 
+  /* Smooth scrolling for in-page jumps, only if the visitor hasn't asked
+     their system to reduce motion. */
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
   body {
     @apply bg-paper font-sans text-ink antialiased;
     line-height: 1.6;
