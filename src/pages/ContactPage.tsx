@@ -1,4 +1,5 @@
 import { Page } from '../components/Page'
+import { SocialLinks } from '../components/SocialLinks'
 import { profile } from '../content/site'
 import { mailtoLink } from '../lib/links'
 
@@ -17,7 +18,11 @@ export function ContactPage() {
         {profile.email}
       </a>
 
-      <dl className="mt-14 grid gap-6 border-t border-line pt-8 sm:grid-cols-3">
+      <div className="mt-6">
+        <SocialLinks size="lg" />
+      </div>
+
+      <dl className="mt-14 grid gap-6 border-t border-line pt-8 sm:grid-cols-2">
         <div>
           <dt className="font-semibold">Location</dt>
           <dd className="text-muted">{profile.location}</dd>
@@ -25,14 +30,6 @@ export function ContactPage() {
         <div>
           <dt className="font-semibold">Work authorization</dt>
           <dd className="text-muted">{profile.workAuthorization}</dd>
-        </div>
-        <div>
-          <dt className="font-semibold">GitHub</dt>
-          <dd>
-            <a href={profile.github.href} className="text-link">
-              {profile.github.label}
-            </a>
-          </dd>
         </div>
       </dl>
     </Page>

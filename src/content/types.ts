@@ -17,6 +17,8 @@ export type Profile = {
   location: string
   email: string
   github: Link
+  /** Optional: the LinkedIn icon only appears when this is set. */
+  linkedin?: Link
   workAuthorization: string
   /** Short line for the home page hero. */
   tagline: string
