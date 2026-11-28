@@ -35,8 +35,15 @@ Personal portfolio for Sreyeesh Garimella. Goal: get hired for full-time full-st
 - `docker compose up`: dev server at http://localhost:5173
 - `docker compose run --rm dev npm install`: install dependencies
 - `docker compose run --rm dev npm run lint`: lint
+- `docker compose run --rm dev npm test`: run all tests once (`npm run test:watch` to re-run on save)
 - `docker compose run --rm dev npm run build`: production build to `dist/`
 - `docker compose --profile preview up preview`: build, then serve `dist/` at http://localhost:4173
+
+## Deploy
+
+- Push to `main`: GitHub Actions (`.github/workflows/ci.yml`) runs lint, tests and build, then deploys to GitHub Pages.
+- Live at https://sreyeesh.github.io/portfolio/ (built with `BASE_PATH=/portfolio/`) until toucan.ee is set up.
+- Page routes come from `src/navigation.ts`; `vite.config.ts` reads it to write one HTML file per page.
 
 ## Pages
 

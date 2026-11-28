@@ -1,0 +1,78 @@
+import { screen, within } from '@testing-library/react'
+import { describe, expect, it } from 'vitest'
+import { navItems } from './navigation'
+import { axeViolations, renderRoute } from './test/helpers'
+
+// Every page: its URL, its h1 and the start of its tab title.
+const pages = [
+  { path: '/', heading: 'Sreyeesh Garimella', title: 'Sreyeesh Garimella | Full-Stack Developer' },
+  { path: '/projects', heading: 'Projects', title: 'Projects |' },
+  { path: '/services', heading: 'Freelance services', title: 'Freelance services |' },
+  { path: '/experience', heading: 'Experience', title: 'Experience |' },
+  { path: '/contact', heading: 'Contact', title: 'Contact |' },
+  { path: '/no-such-page', heading: 'Page not found', title: 'Page not found |' },
+]
+
+describe.each(pages)('page $path', ({ path, heading, title }) => {
+  it('has exactly one h1 with the right text', () => {
+    renderRoute(path)
+    const h1s = screen.getAllByRole('heading', { level: 1 })
+    expect(h1s).toHaveLength(1)
+    expect(h1s[0]).toHaveTextContent(heading)
+  })
+
+  it('sets the browser tab title', () => {
+    renderRoute(path)
+    expect(document.title.startsWith(title)).toBe(true)
+  })
+
+  it('has no accessibility violations', async () => {
+    const { container } = renderRoute(path)
+    expect(await axeViolations(container)).toEqual([])
+  })
+})
+
+describe('layout', () => {
+  it('has a skip link to the main content', () => {
+    renderRoute('/')
+    expect(screen.getByRole('link', { name: 'Skip to content' })).toHaveAttribute('href', '#main')
+    expect(screen.getByRole('main')).toHaveAttribute('id', 'main')
+  })
+
+  it('marks the current page in the navigation', () => {
+    renderRoute('/projects')
+    const nav = screen.getByRole('navigation', { name: 'Main' })
+    expect(within(nav).getByRole('link', { name: 'Projects' })).toHaveAttribute(
+      'aria-current',
+      'page',
+    )
+    expect(within(nav).getByRole('link', { name: 'Services' })).not.toHaveAttribute(
+      'aria-current',
+    )
+  })
+
+  it.each(navItems)('nav link $label leads to a real page, not the 404', ({ to }) => {
+    renderRoute(to)
+    expect(screen.queryByRole('heading', { name: 'Page not found' })).not.toBeInTheDocument()
+  })
+})
+
+describe('home page', () => {
+  it('shows the career timeline with both eras', () => {
+    renderRoute('/')
+    const timeline = screen.getByRole('figure', { name: 'Career timeline' })
+    expect(within(timeline).getByText('Animation, VFX and games')).toBeInTheDocument()
+    expect(within(timeline).getByText('Software and DevOps')).toBeInTheDocument()
+  })
+
+  it('offers the resume as a download', () => {
+    renderRoute('/')
+    // The hero button and the footer icon both download the resume.
+    const links = screen.getAllByRole('link', { name: 'Download resume (PDF)' })
+    expect(links.length).toBeGreaterThan(0)
+    for (const link of links) {
+      expect(link).toHaveAttribute('href', '/Sreyeesh_Garimella_Resume.pdf')
+      expect(link).toHaveAttribute('download')
+    }
+  })
+})

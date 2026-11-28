@@ -3,6 +3,7 @@
 #   docker compose up                      dev server at http://localhost:5173
 #   docker compose run --rm dev npm install          install dependencies
 #   docker compose run --rm dev npm run lint         lint
+#   docker compose run --rm dev npm test             run tests
 #   docker compose run --rm dev npm run build        production build into dist/
 #   docker compose --profile preview up preview      build, then serve dist/ at http://localhost:4173
 

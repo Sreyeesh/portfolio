@@ -23,8 +23,10 @@ export function HomePage() {
           className="text-[clamp(2.75rem,9vw,5.5rem)] leading-[0.95] font-extrabold tracking-tight [font-stretch:125%]"
         >
           {profile.name.split(' ').map((word) => (
+            // The trailing space keeps the words apart for screen readers and
+            // search engines; `block` puts each word on its own line visually.
             <span key={word} className="block">
-              {word}
+              {word}{' '}
             </span>
           ))}
         </h1>

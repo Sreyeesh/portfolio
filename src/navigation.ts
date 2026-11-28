@@ -4,8 +4,8 @@ export type NavItem = {
 }
 
 // Main navigation, in display order. Home is reached through the site name
-// in the header, so it is not listed here.
-// If you add a page here, also add its path to `staticRoutes` in vite.config.ts.
+// in the header, so it is not listed here. vite.config.ts also reads this list
+// to create one HTML file per page for GitHub Pages.
 export const navItems: NavItem[] = [
   { to: '/projects', label: 'Projects' },
   { to: '/services', label: 'Services' },

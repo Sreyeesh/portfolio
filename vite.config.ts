@@ -2,10 +2,12 @@ import { copyFileSync, mkdirSync } from 'node:fs'
 import { join } from 'node:path'
 import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
-import { defineConfig, type Plugin } from 'vite'
+import type { Plugin } from 'vite'
+import { defineConfig } from 'vitest/config'
+import { navItems } from './src/navigation.ts'
 
-// Every page path except "/". Keep in sync with src/navigation.ts.
-const staticRoutes = ['projects', 'services', 'experience', 'contact']
+// Every page path except "/", taken from the nav so they can't drift apart.
+const staticRoutes = navItems.map((item) => item.to.replace(/^\//, ''))
 
 /**
  * GitHub Pages only serves real files, so visiting /projects directly would
@@ -32,5 +34,14 @@ function staticRouteFiles(): Plugin {
 
 // https://vite.dev/config/
 export default defineConfig({
+  // "/" locally and on toucan.ee. The GitHub Pages workflow sets
+  // BASE_PATH=/portfolio/ because the site lives at sreyeesh.github.io/portfolio/.
+  base: process.env.BASE_PATH ?? '/',
   plugins: [react(), tailwindcss(), staticRouteFiles()],
+  // https://vitest.dev/config/
+  test: {
+    environment: 'jsdom',
+    setupFiles: ['./src/test/setup.ts'],
+    css: false,
+  },
 })

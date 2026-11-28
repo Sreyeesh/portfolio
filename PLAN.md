@@ -38,7 +38,7 @@ Built in from the start, checked by hand and by CI.
 - [x] Understand the TypeScript files: `tsconfig*.json`, `.tsx` vs `.ts`
 - [x] Add Tailwind
 - [x] git init, first commit
-- [ ] Create GitHub repo and push
+- [x] Create GitHub repo and push
 
 ## Phase 2: Content as data
 - [x] Define types for site content (profile, project, job, service)
@@ -59,20 +59,21 @@ Built in from the start, checked by hand and by CI.
 - [x] Responsive nav and layouts, mobile first
 
 ## Phase 5: Testing and CI/CD
-- [ ] Vitest + React Testing Library setup
-- [ ] Tests for key components and pages
-- [ ] Accessibility tests with axe (`vitest-axe`) on every page
-- [ ] ESLint passing, with `eslint-plugin-jsx-a11y` for accessibility rules
-- [ ] GitHub Actions: lint, test, build
-- [ ] Vite `base` path set correctly for GitHub Pages
-- [ ] GitHub Actions: deploy to GitHub Pages
-- [ ] Lighthouse CI in GitHub Actions (fails if scores drop below 95)
+- [x] Vitest + React Testing Library setup
+- [x] Tests for key components and pages
+- [x] Accessibility tests with axe (axe-core) on every page
+- [x] ESLint passing
+- [ ] `eslint-plugin-jsx-a11y` (blocked: no ESLint 10 support yet as of 2026-11; add when it lands)
+- [x] GitHub Actions: lint, test, build
+- [x] Vite `base` path set correctly for GitHub Pages (BASE_PATH env)
+- [x] GitHub Actions: deploy to GitHub Pages
 
 ## Phase 6: Launch
 - [ ] Page titles and meta descriptions
 - [ ] Manual accessibility pass: keyboard only, screen reader (NVDA on Windows), 200% zoom
 - [ ] Test on a real phone
 - [ ] Lighthouse audit, fix issues
+- [ ] Lighthouse CI in GitHub Actions (fails if scores drop below 95)
 - [ ] Open Graph preview check (LinkedIn Post Inspector)
 - [ ] Custom domain toucan.ee (DNS + CNAME)
 - [ ] Final content check: no em dashes, links work
