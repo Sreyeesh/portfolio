@@ -1,14 +1,25 @@
-import { profile } from './content/site'
+import { Route, Routes } from 'react-router'
+import { Layout } from './components/Layout'
+import { ContactPage } from './pages/ContactPage'
+import { ExperiencePage } from './pages/ExperiencePage'
+import { HomePage } from './pages/HomePage'
+import { NotFoundPage } from './pages/NotFoundPage'
+import { ProjectsPage } from './pages/ProjectsPage'
+import { ServicesPage } from './pages/ServicesPage'
 
-// Temporary placeholder: proves the data file and Tailwind work.
-// Replaced by the router and real pages in Phase 3.
 function App() {
   return (
-    <main className="mx-auto max-w-3xl p-6">
-      <h1 className="text-4xl font-bold">{profile.name}</h1>
-      <p className="mt-2 text-xl text-gray-600">{profile.title}</p>
-      <p className="mt-4">{profile.tagline}</p>
-    </main>
+    <Routes>
+      {/* Layout wraps every page: header, footer and skip link. */}
+      <Route element={<Layout />}>
+        <Route index element={<HomePage />} />
+        <Route path="projects" element={<ProjectsPage />} />
+        <Route path="services" element={<ServicesPage />} />
+        <Route path="experience" element={<ExperiencePage />} />
+        <Route path="contact" element={<ContactPage />} />
+        <Route path="*" element={<NotFoundPage />} />
+      </Route>
+    </Routes>
   )
 }
 

@@ -45,14 +45,14 @@ Built in from the start, checked by hand and by CI.
 - [x] One typed data file with all content from `docs/resume.pdf`
 
 ## Phase 3: Components and pages
-- [ ] Router and shared layout (header, nav, footer, skip link)
-- [ ] Routing that survives refresh on static GitHub Pages (hash URLs or 404.html redirect)
-- [ ] Reusable components with typed props
-- [ ] Home
-- [ ] Projects: ToucanTutoring, opera.ee, this site
-- [ ] Services
-- [ ] Experience, with resume PDF download
-- [ ] Contact (email link only)
+- [x] Router and shared layout (header, nav, footer, skip link)
+- [x] Routing that survives refresh on static GitHub Pages (index.html copied per route + 404.html)
+- [x] Reusable components with typed props
+- [x] Home
+- [x] Projects: ToucanTutoring, opera.ee, this site
+- [x] Services
+- [x] Experience, with resume PDF download
+- [x] Contact (email link only)
 
 ## Phase 4: Styling and mobile layout
 - [ ] Base typography and colors
