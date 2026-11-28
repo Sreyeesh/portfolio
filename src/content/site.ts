@@ -69,7 +69,8 @@ export const projects: Project[] = [
       'Deployed with Docker Compose, with separate development and production stacks.',
       'Secrets and backups encrypted with age, with restore drills to confirm backups work.',
     ],
-    links: [],
+    links: [{ label: 'Watch the demo on YouTube', href: 'https://youtu.be/PWiBo8uNvcA' }],
+    video: { youtubeId: 'PWiBo8uNvcA', title: 'ToucanTutoring demo walkthrough' },
   },
   {
     slug: 'opera-ee',

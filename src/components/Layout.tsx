@@ -27,10 +27,10 @@ export function Layout() {
   }, [pathname, hash])
 
   return (
-    <div className="flex min-h-svh flex-col bg-white text-gray-900">
+    <div className="flex min-h-svh flex-col">
       <a
         href="#main"
-        className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-10 focus:rounded-md focus:bg-white focus:px-4 focus:py-2 focus:shadow"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-10 focus:rounded-md focus:bg-ink focus:px-4 focus:py-3 focus:font-semibold focus:text-paper"
       >
         Skip to content
       </a>
@@ -39,7 +39,7 @@ export function Layout() {
         id="main"
         ref={mainRef}
         tabIndex={-1}
-        className="mx-auto w-full max-w-4xl flex-1 px-4 py-12 focus:outline-none sm:px-6"
+        className="mx-auto w-full max-w-4xl flex-1 px-4 py-12 focus:outline-none sm:px-6 sm:py-16"
       >
         <Outlet />
       </main>

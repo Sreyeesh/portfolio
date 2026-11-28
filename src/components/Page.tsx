@@ -18,11 +18,11 @@ export function Page({ title, description, heading, intro, children }: PageProps
 
   return (
     <>
-      <header className="mb-10">
-        <h1 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+      <header className="pb-12">
+        <h1 className="text-4xl font-extrabold tracking-tight [font-stretch:125%] sm:text-5xl">
           {heading}
         </h1>
-        {intro && <p className="mt-3 max-w-2xl text-lg text-gray-700">{intro}</p>}
+        {intro && <p className="mt-4 max-w-[38rem] text-lg text-muted">{intro}</p>}
       </header>
       {children}
     </>

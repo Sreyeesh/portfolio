@@ -12,27 +12,24 @@ export function ContactPage() {
     >
       <a
         href={mailtoLink()}
-        className="text-xl font-semibold break-all text-teal-800 underline underline-offset-4 hover:text-teal-900 sm:text-2xl"
+        className="text-[clamp(1.25rem,5vw,2.25rem)] font-extrabold break-all text-key-dark underline decoration-2 underline-offset-8 [font-stretch:112%] hover:decoration-4"
       >
         {profile.email}
       </a>
 
-      <dl className="mt-10 grid gap-6 sm:grid-cols-3">
+      <dl className="mt-14 grid gap-6 border-t border-line pt-8 sm:grid-cols-3">
         <div>
-          <dt className="font-medium text-gray-900">Location</dt>
-          <dd className="text-gray-700">{profile.location}</dd>
+          <dt className="font-semibold">Location</dt>
+          <dd className="text-muted">{profile.location}</dd>
         </div>
         <div>
-          <dt className="font-medium text-gray-900">Work authorization</dt>
-          <dd className="text-gray-700">{profile.workAuthorization}</dd>
+          <dt className="font-semibold">Work authorization</dt>
+          <dd className="text-muted">{profile.workAuthorization}</dd>
         </div>
         <div>
-          <dt className="font-medium text-gray-900">GitHub</dt>
+          <dt className="font-semibold">GitHub</dt>
           <dd>
-            <a
-              href={profile.github.href}
-              className="text-teal-800 underline underline-offset-4 hover:text-teal-900"
-            >
+            <a href={profile.github.href} className="text-link">
               {profile.github.label}
             </a>
           </dd>

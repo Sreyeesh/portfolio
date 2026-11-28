@@ -1,0 +1,57 @@
+import type { Project } from '../content/types'
+import { InlineList } from './InlineList'
+import { YouTubeEmbed } from './YouTubeEmbed'
+
+type ProjectEntryProps = {
+  project: Project
+}
+
+export function ProjectEntry({ project }: ProjectEntryProps) {
+  const { slug, name, summary, role, stack, highlights, links, video } = project
+
+  return (
+    <article
+      id={slug}
+      aria-labelledby={`${slug}-title`}
+      className="scroll-mt-6 border-t border-line pt-8 pb-14"
+    >
+      <header className="mb-4">
+        <h2 id={`${slug}-title`} className="text-3xl font-extrabold [font-stretch:112%]">
+          {name}
+        </h2>
+        <p className="mt-1 text-muted">{role}</p>
+      </header>
+
+      <div className="max-w-[44rem]">
+        <p className="text-lg">{summary}</p>
+
+        {video && (
+          <div className="mt-6">
+            <YouTubeEmbed video={video} />
+          </div>
+        )}
+
+        <ul className="mt-5 list-disc space-y-2 pl-5 marker:text-key">
+          {highlights.map((highlight) => (
+            <li key={highlight}>{highlight}</li>
+          ))}
+        </ul>
+
+        <h3 className="mt-6 font-semibold">Built with</h3>
+        <InlineList items={stack} label={`${name} tech stack`} />
+
+        {links.length > 0 && (
+          <ul className="mt-5 flex flex-wrap gap-x-6 gap-y-2">
+            {links.map((link) => (
+              <li key={link.href}>
+                <a href={link.href} className="text-link">
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </article>
+  )
+}

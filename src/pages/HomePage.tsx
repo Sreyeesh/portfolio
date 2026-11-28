@@ -1,31 +1,44 @@
 import { Link } from 'react-router'
 import { buttonStyles } from '../components/buttonStyles'
-import { TagList } from '../components/TagList'
-import { profile, projects } from '../content/site'
-import { useDocumentMeta } from '../lib/useDocumentMeta'
+import { CareerTimeline } from '../components/CareerTimeline'
+import { InlineList } from '../components/InlineList'
+import { Section } from '../components/Section'
+import { jobs, profile, projects } from '../content/site'
+import { careerEras } from '../lib/career'
 import { resumeUrl } from '../lib/links'
+import { useDocumentMeta } from '../lib/useDocumentMeta'
 
 export function HomePage() {
   useDocumentMeta(
     `${profile.name} | ${profile.title}`,
     'Full-stack developer building web apps with Python/Django and React/TypeScript, shipped with Docker and CI/CD. Available for full-time roles and freelance work.',
   )
+  const eras = careerEras(jobs, new Date().getFullYear())
 
   return (
     <>
-      <section aria-labelledby="intro-heading" className="mb-16">
-        <p className="font-medium text-teal-800">{profile.title}</p>
+      <section aria-labelledby="intro-heading" className="pb-16 sm:pb-20">
         <h1
           id="intro-heading"
-          className="mt-2 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl"
+          className="text-[clamp(2.75rem,9vw,5.5rem)] leading-[0.95] font-extrabold tracking-tight [font-stretch:125%]"
         >
-          {profile.name}
+          {profile.name.split(' ').map((word) => (
+            <span key={word} className="block">
+              {word}
+            </span>
+          ))}
         </h1>
-        <p className="mt-4 max-w-2xl text-xl text-gray-700">{profile.tagline}</p>
-        <p className="mt-4 text-gray-700">
+        <p className="mt-6 text-2xl font-semibold [font-stretch:112%]">{profile.title}</p>
+        <p className="mt-3 max-w-[38rem] text-lg text-muted">{profile.tagline}</p>
+
+        <div className="mt-10 max-w-[44rem]">
+          <CareerTimeline eras={eras} />
+        </div>
+
+        <p className="mt-10">
           Open to full-time roles and freelance projects. {profile.workAuthorization}.
         </p>
-        <div className="mt-8 flex flex-wrap gap-3">
+        <div className="mt-5 flex flex-wrap gap-3">
           <Link to="/projects" className={buttonStyles('primary')}>
             View projects
           </Link>
@@ -35,53 +48,41 @@ export function HomePage() {
         </div>
       </section>
 
-      <section aria-labelledby="about-heading" className="mb-16">
-        <h2 id="about-heading" className="text-2xl font-semibold text-gray-900">
-          About me
-        </h2>
-        <div className="mt-4 max-w-2xl space-y-4 text-gray-700">
+      <Section id="about" title="About me">
+        <div className="max-w-[38rem] space-y-4">
           {profile.summary.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}
         </div>
-      </section>
+      </Section>
 
-      <section aria-labelledby="projects-heading" className="mb-16">
-        <h2 id="projects-heading" className="text-2xl font-semibold text-gray-900">
-          Selected projects
-        </h2>
-        <ul className="mt-6 grid gap-4 sm:grid-cols-3">
+      <Section id="projects" title="Selected projects">
+        <ul className="max-w-[38rem] space-y-6">
           {projects.map((project) => (
-            <li key={project.slug} className="rounded-lg border border-gray-200 p-5">
-              <h3 className="font-semibold text-gray-900">
-                <Link
-                  to={`/projects#${project.slug}`}
-                  className="underline-offset-4 hover:underline"
-                >
+            <li key={project.slug}>
+              <h3 className="text-lg">
+                <Link to={`/projects#${project.slug}`} className="text-link">
                   {project.name}
                 </Link>
               </h3>
-              <p className="mt-2 text-sm text-gray-700">{project.summary}</p>
+              <p className="mt-1 text-muted">{project.summary}</p>
             </li>
           ))}
         </ul>
-      </section>
+      </Section>
 
-      <section aria-labelledby="skills-heading">
-        <h2 id="skills-heading" className="text-2xl font-semibold text-gray-900">
-          Skills
-        </h2>
-        <dl className="mt-6 space-y-5">
+      <Section id="skills" title="Skills">
+        <dl className="max-w-[38rem] space-y-4">
           {profile.skills.map((group) => (
             <div key={group.name}>
-              <dt className="mb-2 font-medium text-gray-900">{group.name}</dt>
+              <dt className="font-semibold">{group.name}</dt>
               <dd>
-                <TagList items={group.items} label={group.name} />
+                <InlineList items={group.items} label={group.name} />
               </dd>
             </div>
           ))}
         </dl>
-      </section>
+      </Section>
     </>
   )
 }

@@ -1,1 +1,85 @@
 @import 'tailwindcss';
+
+/* Design tokens. Tailwind turns each one into classes, e.g.
+   --color-ink gives text-ink, bg-ink, border-ink. */
+@theme {
+  --font-sans: 'Archivo Variable', ui-sans-serif, system-ui, sans-serif;
+
+  --color-paper: #fbfbfc;
+  --color-ink: #18202f;
+  --color-muted: #4a5468;
+  --color-line: #d8dde6;
+  /* Chroma-key green from VFX green screens. Decoration only: too light for text. */
+  --color-key: #00b140;
+  /* Darker green that passes WCAG AA for text and links on paper (6.4:1). */
+  --color-key-dark: #0a6b3a;
+
+  --animate-fill: fill 1.2s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+
+  @keyframes fill {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+}
+
+@layer base {
+  html {
+    font-size: 106.25%; /* 17px body text */
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3 {
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+
+  p,
+  li {
+    text-wrap: pretty;
+  }
+
+  /* One visible focus style for every link, button and focusable element. */
+  :focus-visible {
+    outline: 3px solid var(--color-key-dark);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-delay: 0s !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Plain-text list with commas, used for tech stacks. */
+@utility comma-list {
+  & > li {
+    display: inline;
+  }
+  & > li:not(:last-child)::after {
+    content: ', ';
+  }
+}
+
+/* Body links: underlined so they are recognizable without color. */
+@utility text-link {
+  @apply font-medium text-key-dark underline decoration-1 underline-offset-4 hover:decoration-2;
+}

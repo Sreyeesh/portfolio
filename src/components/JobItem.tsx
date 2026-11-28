@@ -10,19 +10,21 @@ export function JobItem({ job }: JobItemProps) {
   const period = `${start} – ${end ?? 'Present'}`
 
   return (
-    <li className="border-l-2 border-gray-200 pl-5">
-      <h3 className="text-lg font-semibold text-gray-900">{role}</h3>
-      <p className="text-gray-800">{company}</p>
-      <p className="text-sm text-gray-600">
-        {period} · {location}
-      </p>
-      {highlights.length > 0 && (
-        <ul className="mt-3 list-disc space-y-1 pl-5 text-gray-700">
-          {highlights.map((highlight) => (
-            <li key={highlight}>{highlight}</li>
-          ))}
-        </ul>
-      )}
+    <li className="grid gap-1 sm:grid-cols-[9rem_1fr] sm:gap-8">
+      <p className="text-sm text-muted tabular-nums sm:pt-1">{period}</p>
+      <div className="max-w-[38rem]">
+        <h3 className="text-lg font-bold">{role}</h3>
+        <p>
+          {company}, <span className="text-muted">{location}</span>
+        </p>
+        {highlights.length > 0 && (
+          <ul className="mt-3 list-disc space-y-1.5 pl-5 marker:text-key">
+            {highlights.map((highlight) => (
+              <li key={highlight}>{highlight}</li>
+            ))}
+          </ul>
+        )}
+      </div>
     </li>
   )
 }

@@ -42,6 +42,13 @@ export type Job = {
   highlights: string[]
 }
 
+export type Video = {
+  /** The ID at the end of the YouTube URL: youtu.be/PWiBo8uNvcA gives "PWiBo8uNvcA". */
+  youtubeId: string
+  /** Describes the video for screen readers. */
+  title: string
+}
+
 export type Project = {
   /** Used in URLs and as a React key, e.g. "toucan-tutoring". */
   slug: string
@@ -52,6 +59,8 @@ export type Project = {
   stack: string[]
   highlights: string[]
   links: Link[]
+  /** Optional demo video, shown under the summary. */
+  video?: Video
 }
 
 export type Service = {

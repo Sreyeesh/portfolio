@@ -55,8 +55,8 @@ Built in from the start, checked by hand and by CI.
 - [x] Contact (email link only)
 
 ## Phase 4: Styling and mobile layout
-- [ ] Base typography and colors
-- [ ] Responsive nav and layouts, mobile first
+- [x] Base typography and colors
+- [x] Responsive nav and layouts, mobile first
 
 ## Phase 5: Testing and CI/CD
 - [ ] Vitest + React Testing Library setup

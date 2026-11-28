@@ -1,5 +1,5 @@
 import { Page } from '../components/Page'
-import { ProjectCard } from '../components/ProjectCard'
+import { ProjectEntry } from '../components/ProjectEntry'
 import { projects } from '../content/site'
 
 export function ProjectsPage() {
@@ -10,11 +10,9 @@ export function ProjectsPage() {
       heading="Projects"
       intro="Production work, from a billing app I run end to end to features on a national opera's ticketing platform."
     >
-      <div className="space-y-8">
-        {projects.map((project) => (
-          <ProjectCard key={project.slug} project={project} />
-        ))}
-      </div>
+      {projects.map((project) => (
+        <ProjectEntry key={project.slug} project={project} />
+      ))}
     </Page>
   )
 }
