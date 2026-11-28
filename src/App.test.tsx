@@ -102,6 +102,16 @@ describe('experience page', () => {
   })
 })
 
+describe('contact links', () => {
+  it('links to LinkedIn', () => {
+    renderRoute('/contact')
+    const links = screen.getAllByRole('link', { name: 'Sreyeesh Garimella on LinkedIn' })
+    for (const link of links) {
+      expect(link).toHaveAttribute('href', 'https://www.linkedin.com/in/sreyeeshgarimella/')
+    }
+  })
+})
+
 describe('home page', () => {
   it('shows the career timeline with both eras', () => {
     renderRoute('/')

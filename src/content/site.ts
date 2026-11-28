@@ -18,6 +18,7 @@ export const profile: Profile = {
   location: 'Newberg, OR',
   email: 'toucan.sg@gmail.com',
   github: { label: 'github.com/Sreyeesh', href: 'https://github.com/Sreyeesh' },
+  linkedin: { label: 'LinkedIn', href: 'https://www.linkedin.com/in/sreyeeshgarimella/' },
   imdb: { label: 'Film and games credits on IMDb', href: 'https://www.imdb.com/name/nm4803281/' },
   workAuthorization: 'US citizen, no sponsorship needed',
   tagline: 'I help people understand technology through development.',
