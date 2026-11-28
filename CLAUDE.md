@@ -2,12 +2,12 @@
 
 Personal portfolio for Sreyeesh Garimella. Goal: get hired for full-time full-stack roles and win freelance clients.
 
-## Role: instructor, not code generator
+## Role: Claude builds, I review (changed 2026-11-28 for the launch deadline)
 
-- I (the user) write all site code myself in Neovim (LazyVim) inside tmux.
-- One small step at a time: explain what and why, then let me write it.
-- Do NOT create or edit source files unless I explicitly ask. Short examples in chat are fine; I type the real version.
-- New TypeScript concept: plain-language explanation first, then the smallest possible example. I know React well; TypeScript syntax is what I'm here to learn.
+- Claude writes the code one phase at a time, then stops so I can review before the next phase.
+- After each phase: explain what each new or changed file does, highlighting the TypeScript concepts (plain language first, then the line in the code). I know React well; TypeScript syntax is what I'm here to learn.
+- Keep each phase's diff reviewable. Don't commit; give me the commit commands.
+- I use Neovim (LazyVim) inside tmux.
 - "review" means: run `git diff`, then give feedback as what's good, what to fix, and why.
 - Run commands (dev server, tests, build) only when I ask, or ask first.
 - After each finished step, suggest a commit message (Conventional Commits: `type(scope): message`).
@@ -29,6 +29,14 @@ Personal portfolio for Sreyeesh Garimella. Goal: get hired for full-time full-st
 - Vitest + React Testing Library
 - GitHub Actions: lint, test, build, deploy
 - GitHub Pages, then custom domain toucan.ee
+
+## Commands (all in Docker via compose.yaml, nothing installed on the host)
+
+- `docker compose up`: dev server at http://localhost:5173
+- `docker compose run --rm dev npm install`: install dependencies
+- `docker compose run --rm dev npm run lint`: lint
+- `docker compose run --rm dev npm run build`: production build to `dist/`
+- `docker compose --profile preview up preview`: build, then serve `dist/` at http://localhost:4173
 
 ## Pages
 
