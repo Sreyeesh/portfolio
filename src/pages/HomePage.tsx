@@ -31,8 +31,9 @@ export function HomePage() {
             </span>
           ))}
         </h1>
-        <p className="mt-6 text-2xl font-semibold [font-stretch:112%]">{profile.title}</p>
-        <p className="mt-3 max-w-[38rem] text-lg text-muted">{profile.tagline}</p>
+        <p className="mt-6 max-w-[38rem] text-2xl font-semibold [font-stretch:112%]">
+          {profile.tagline}
+        </p>
 
         <div className="mt-10 max-w-[44rem]">
           <CareerTimeline eras={eras} />

@@ -20,8 +20,7 @@ export const profile: Profile = {
   github: { label: 'github.com/Sreyeesh', href: 'https://github.com/Sreyeesh' },
   imdb: { label: 'Film and games credits on IMDb', href: 'https://www.imdb.com/name/nm4803281/' },
   workAuthorization: 'US citizen, no sponsorship needed',
-  tagline:
-    'I build web applications in Python/Django and React/TypeScript, then ship and run them with Docker, CI/CD and Linux.',
+  tagline: 'I help people understand technology through development.',
   summary: [
     'Self-taught full-stack developer. I built and run ToucanTutoring, a production coaching and billing app, and contributed ticketing and payment features to opera.ee, the Estonian National Opera’s live platform.',
     'Before that, I spent 15 years in animation, VFX and games studios, including Blizzard Entertainment, Walt Disney Animation Studios and Boulder Media, writing Python tools that removed manual work for artists and production teams. I also worked as a DevOps engineer on a regulated internet voting platform.',
