@@ -1,4 +1,4 @@
-# Runs on every push and pull request: lint, test, build.
+# Runs on every push and pull request: lint, test, build, Lighthouse.
 # On pushes to main, also deploys the site to GitHub Pages.
 # Docs: https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
 name: CI
@@ -32,6 +32,14 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm run build
+      # Lighthouse on every page; fails if any score drops below lighthouserc.json.
+      - run: npx @lhci/cli@0.16.1 autorun
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: lighthouse-reports
+          path: .lighthouseci
+          retention-days: 14
 
   deploy:
     name: Deploy to GitHub Pages
@@ -53,8 +61,10 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          # The site lives at sreyeesh.github.io/portfolio/ until toucan.ee is set up.
+          # Served from sreyeesh.github.io/portfolio/ until toucan.ee is switched on.
+          # To switch: set the custom domain in Pages settings and delete these two lines.
           BASE_PATH: /portfolio/
+          SITE_URL: https://sreyeesh.github.io/portfolio
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

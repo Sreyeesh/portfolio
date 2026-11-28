@@ -1,11 +1,12 @@
 import { screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it } from 'vitest'
+import { pages } from './content/pages'
 import { navItems } from './navigation'
 import { axeViolations, renderRoute } from './test/helpers'
 
 // Every page: its URL, its h1 and the start of its tab title.
-const pages = [
+const routes = [
   { path: '/', heading: 'Sreyeesh Garimella', title: 'Sreyeesh Garimella | Full-Stack Developer' },
   { path: '/projects', heading: 'Projects', title: 'Projects |' },
   { path: '/services', heading: 'Freelance services', title: 'Freelance services |' },
@@ -14,7 +15,7 @@ const pages = [
   { path: '/no-such-page', heading: 'Page not found', title: 'Page not found |' },
 ]
 
-describe.each(pages)('page $path', ({ path, heading, title }) => {
+describe.each(routes)('page $path', ({ path, heading, title }) => {
   it('has exactly one h1 with the right text', () => {
     renderRoute(path)
     const h1s = screen.getAllByRole('heading', { level: 1 })
@@ -90,6 +91,10 @@ describe('layout', () => {
     await user.click(screen.getByRole('button', { name: 'Switch to light theme' }))
     expect(document.documentElement.dataset.theme).toBe('light')
     localStorage.clear()
+  })
+
+  it.each(navItems)('nav link $label has a title and description in pages.ts', ({ to }) => {
+    expect(Object.values(pages).map((page) => page.path)).toContain(to)
   })
 
   it.each(navItems)('nav link $label leads to a real page, not the 404', ({ to }) => {

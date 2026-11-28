@@ -1,4 +1,5 @@
 import { Page } from '../components/Page'
+import { pages } from '../content/pages'
 import { SocialLinks } from '../components/SocialLinks'
 import { profile } from '../content/site'
 import { mailtoLink } from '../lib/links'
@@ -6,8 +7,7 @@ import { mailtoLink } from '../lib/links'
 export function ContactPage() {
   return (
     <Page
-      title="Contact | Sreyeesh Garimella"
-      description="Contact Sreyeesh Garimella about full-time full-stack roles or freelance projects."
+      meta={pages.contact}
       heading="Contact"
       intro="Hiring for a full-stack role, or have a freelance project? Email is the best way to reach me."
     >

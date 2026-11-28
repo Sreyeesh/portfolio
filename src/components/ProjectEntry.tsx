@@ -40,7 +40,7 @@ export function ProjectEntry({ project }: ProjectEntryProps) {
 
         {video && (
           <div className="mt-6">
-            <YouTubeEmbed video={video} />
+            <YouTubeEmbed video={video} priority />
           </div>
         )}
 

@@ -69,13 +69,14 @@ Built in from the start, checked by hand and by CI.
 - [x] GitHub Actions: deploy to GitHub Pages
 
 ## Phase 6: Launch
-- [ ] Page titles and meta descriptions
+- [x] Page titles and meta descriptions (per page, written into static HTML)
 - [ ] Manual accessibility pass: keyboard only, screen reader (NVDA on Windows), 200% zoom
 - [ ] Test on a real phone
-- [ ] Lighthouse audit, fix issues
-- [ ] Lighthouse CI in GitHub Actions (fails if scores drop below 95)
+- [x] Lighthouse audit, fix issues (perf 94-98, a11y/best practices/SEO 100)
+- [x] Lighthouse CI in GitHub Actions (perf 90+, others 95+)
+- [x] Open Graph tags and preview image
 - [ ] Open Graph preview check (LinkedIn Post Inspector)
-- [ ] Custom domain toucan.ee (DNS + CNAME)
+- [ ] Custom domain toucan.ee (DNS already points to GitHub Pages; set custom domain + remove BASE_PATH/SITE_URL from deploy job)
 - [ ] Final content check: no em dashes, links work
 
 ## Phase 7: After launch

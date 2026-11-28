@@ -1,11 +1,10 @@
 import type { ReactNode } from 'react'
+import type { PageMeta } from '../content/pages'
 import { useDocumentMeta } from '../lib/useDocumentMeta'
 
 type PageProps = {
-  /** Browser tab title. */
-  title: string
-  /** Meta description for search results and link previews. */
-  description: string
+  /** Tab title and description, from src/content/pages.ts. */
+  meta: PageMeta
   /** The page's single h1. */
   heading: string
   intro?: string
@@ -13,8 +12,8 @@ type PageProps = {
 }
 
 /** Wrapper every page uses: sets the title and description, renders the h1. */
-export function Page({ title, description, heading, intro, children }: PageProps) {
-  useDocumentMeta(title, description)
+export function Page({ meta, heading, intro, children }: PageProps) {
+  useDocumentMeta(meta.title, meta.description)
 
   return (
     <>

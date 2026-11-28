@@ -4,16 +4,14 @@ import { CareerTimeline } from '../components/CareerTimeline'
 import { Section } from '../components/Section'
 import { SkillGroups } from '../components/SkillGroups'
 import { YouTubeEmbed } from '../components/YouTubeEmbed'
+import { pages } from '../content/pages'
 import { jobs, profile, projects, talks } from '../content/site'
 import { careerEras } from '../lib/career'
 import { resumeUrl } from '../lib/links'
 import { useDocumentMeta } from '../lib/useDocumentMeta'
 
 export function HomePage() {
-  useDocumentMeta(
-    `${profile.name} | ${profile.title}`,
-    'Full-stack developer building web apps with Python/Django and React/TypeScript, shipped with Docker and CI/CD. Available for full-time roles and freelance work.',
-  )
+  useDocumentMeta(pages.home.title, pages.home.description)
   const eras = careerEras(jobs, new Date().getFullYear())
 
   return (

@@ -1,5 +1,6 @@
 import { buttonStyles } from '../components/buttonStyles'
 import { Page } from '../components/Page'
+import { pages } from '../content/pages'
 import { Section } from '../components/Section'
 import { ServiceItem } from '../components/ServiceItem'
 import { services } from '../content/site'
@@ -27,8 +28,7 @@ const process = [
 export function ServicesPage() {
   return (
     <Page
-      title="Freelance services | Sreyeesh Garimella"
-      description="Freelance full-stack development: Django and React web apps, replacing spreadsheets with apps, CI/CD and deployment, and Python automation."
+      meta={pages.services}
       heading="Freelance services"
       intro="I help small teams replace manual work with reliable web apps and automation."
     >

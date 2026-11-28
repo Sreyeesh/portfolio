@@ -1,6 +1,7 @@
 import { buttonStyles } from '../components/buttonStyles'
 import { JobItem } from '../components/JobItem'
 import { Page } from '../components/Page'
+import { pages } from '../content/pages'
 import { Section } from '../components/Section'
 import { education, jobs, profile } from '../content/site'
 import type { JobCategory } from '../content/types'
@@ -18,8 +19,7 @@ const sectionOrder: JobCategory[] = ['software', 'studio', 'other']
 export function ExperiencePage() {
   return (
     <Page
-      title="Experience | Sreyeesh Garimella"
-      description="Work history of Sreyeesh Garimella: full-stack and DevOps roles, plus 15 years of pipeline tooling at Blizzard, Disney Animation and other studios."
+      meta={pages.experience}
       heading="Experience"
       intro="Full-stack and DevOps work today, built on 15 years of writing pipeline tools in animation, VFX and games."
     >
