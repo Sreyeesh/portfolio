@@ -23,7 +23,7 @@ export const profile: Profile = {
   workAuthorization: 'US citizen, no sponsorship needed',
   tagline: 'I help people understand technology through development.',
   summary: [
-    'Self-taught full-stack developer. I built and run ToucanTutoring, a production coaching and billing app, and contributed ticketing and payment features to opera.ee, the Estonian National Opera’s live platform.',
+    'Self-taught full-stack developer. I built and run ToucanTutoring, my own work management tool, and contributed ticketing and payment features to opera.ee, the Estonian National Opera’s live platform.',
     'Before that, I spent 15 years in animation, VFX and games studios, including Blizzard Entertainment, Walt Disney Animation Studios and Boulder Media, writing Python tools that removed manual work for artists and production teams. I also worked as a DevOps engineer on a regulated internet voting platform.',
     'I test a workflow by hand first, then build the tool that automates it.',
   ],
@@ -61,7 +61,7 @@ export const projects: Project[] = [
     slug: 'toucan-tutoring',
     name: 'ToucanTutoring',
     summary:
-      'A coaching-hours and billing web app that replaced a Notion and spreadsheet workflow with one app for client sessions, budgets and invoices.',
+      'My own work management tool, like a self-built Monday.com. It replaced a Notion and spreadsheet setup with one app where I track work, hours, budgets and invoices.',
     role: 'Designed, built and run it end to end.',
     stack: ['Django REST Framework', 'React', 'JavaScript', 'PostgreSQL', 'Docker Compose', 'GitHub Actions'],
     highlights: [
@@ -172,7 +172,7 @@ export const jobs: Job[] = [
     start: 'Jul 2022',
     category: 'software',
     highlights: [
-      'Built and run ToucanTutoring, a coaching-hours and billing web app with a Django REST Framework API, React front end and PostgreSQL database.',
+      'Built and run ToucanTutoring, my own work management tool, with a Django REST Framework API, React front end and PostgreSQL database.',
       'Set up GitHub Actions CI to run linting, tests, migration checks and builds on every change.',
       'Built Node.js backend services and Python automation tools for animation and VFX clients.',
       'Tested client game projects manually and with Playwright, Selenium and Postman, tracking defects in Jira.',
