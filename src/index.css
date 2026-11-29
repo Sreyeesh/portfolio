@@ -102,15 +102,6 @@
 }
 
 /* Plain-text list with commas, used for tech stacks. */
-@utility comma-list {
-  & > li {
-    display: inline;
-  }
-  & > li:not(:last-child)::after {
-    content: ', ';
-  }
-}
-
 /* Body links: underlined so they are recognizable without color. */
 @utility text-link {
   @apply font-medium text-key-dark underline decoration-1 underline-offset-4 hover:decoration-2;
