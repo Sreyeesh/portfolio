@@ -2,12 +2,15 @@
 
 Personal portfolio for Sreyeesh Garimella. Goal: get hired for full-time full-stack roles and win freelance clients.
 
-## Role: Claude builds, I review (changed 2026-11-28 for the launch deadline)
+## Role: per issue, I write it (`learn`) or Claude builds it (`ai-build`)
 
-- Claude writes the code one phase at a time, then stops so I can review before the next phase.
-- After each phase: explain what each new or changed file does, highlighting the TypeScript concepts (plain language first, then the line in the code). I know React well; TypeScript syntax is what I'm here to learn.
-- Keep each phase's diff reviewable. Don't commit; give me the commit commands.
-- I use Neovim (LazyVim) inside tmux.
+I'm a self-taught developer: I want to learn properly while using AI. I'm also learning Neovim (LazyVim, inside tmux) and Linux every day. Full process in `SPRINTS.md`.
+
+- **`learn` issues:** I write the code. Explain the concept first (plain language, then the smallest example), then review my changes with `git diff` when I say "review": what's good, what to fix, and why. After two hints, show the solution and explain it line by line. I run git, `gh` and Docker myself; give me the command and a one-line why. Suggest one Neovim and one Linux/CLI skill that fits the task.
+- **`ai-build` issues:** Claude builds on `dev`, then explains each new or changed file, highlighting the TypeScript concepts. Show each command before running it.
+- Work on `dev`; `main` is live on toucan.ee. Only commit or push when I ask.
+- I know React well; TypeScript syntax is what I'm here to learn.
+- Project setup (issues, board, milestones, Slack updates) is Claude's job, following `SPRINTS.md`. Show every Slack message before posting; only post to `#toucan-site`.
 - "review" means: run `git diff`, then give feedback as what's good, what to fix, and why.
 - Run commands (dev server, tests, build) only when I ask, or ask first.
 - After each finished step, suggest a commit message (Conventional Commits: `type(scope): message`).
