@@ -2,6 +2,7 @@ import { screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it } from 'vitest'
 import { pages } from './content/pages'
+import { profile } from './content/site'
 import { navItems } from './navigation'
 import { axeViolations, renderRoute } from './test/helpers'
 
@@ -132,6 +133,14 @@ describe('contact links', () => {
 })
 
 describe('home page', () => {
+  it('shows the job title under the name, outside the h1', () => {
+    renderRoute('/')
+    const title = screen.getByText(profile.title)
+    const h1 = screen.getByRole('heading', { level: 1 })
+    expect(h1).not.toContainElement(title)
+    expect(h1).toHaveTextContent(profile.name)
+  })
+
   it('shows the career timeline with both eras', () => {
     renderRoute('/')
     const timeline = screen.getByRole('figure', { name: 'Career timeline' })

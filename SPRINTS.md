@@ -52,7 +52,7 @@ I am a self-taught developer and want to learn properly while using AI. Each iss
 
 | Label | Who | How |
 |---|---|---|
-| `learn` | **Me**, in Neovim | Claude explains the concept first, I write the code, then ask for a review (`git diff`). After two hints Claude may show the solution and explain it line by line. I run git, `gh` and Docker commands myself. Each issue lists one Neovim skill and one Linux/CLI skill to practice. |
+| `learn` | **Me**, in VS Code | Claude explains the concept first, I write the code, then ask for a review (`git diff`). After two hints Claude may show the solution and explain it line by line. I run git, `gh` and Docker commands myself. Each issue lists one VS Code skill and one Linux/CLI skill to practice. |
 | `ai-build` | **Claude** | Claude builds it on `dev`, then walks me through what changed and why. I review and approve. Claude shows each command it runs with a short explanation. |
 
 Issues with neither label are content or testing work that only I can do (writing, resume, manual accessibility checks).
