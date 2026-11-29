@@ -1,10 +1,10 @@
 // Shapes of all site content. Pages import these types so TypeScript can
 // catch a missing or misspelled field before the site is built.
+// Content that lives in YAML has its types in schema.ts instead.
 
-export type Link = {
-  label: string
-  href: string
-}
+import type { Link, Video } from './schema'
+
+export type { Link, Video }
 
 export type SkillGroup = {
   name: string
@@ -44,38 +44,6 @@ export type Job = {
   end?: string
   category: JobCategory
   highlights: string[]
-}
-
-export type Video = {
-  /** The ID at the end of the YouTube URL: youtu.be/PWiBo8uNvcA gives "PWiBo8uNvcA". */
-  youtubeId: string
-  /** Describes the video for screen readers. */
-  title: string
-}
-
-export type Logo = {
-  /** Image URL. Import the file so Vite adds it to the build. */
-  src: string
-  /** Who the logo belongs to, for screen readers. */
-  alt: string
-  width: number
-  height: number
-}
-
-export type Project = {
-  /** Used in URLs and as a React key, e.g. "toucan-tutoring". */
-  slug: string
-  name: string
-  summary: string
-  /** What I did on the project. */
-  role: string
-  stack: string[]
-  highlights: string[]
-  links: Link[]
-  /** Optional demo video, shown under the summary. */
-  video?: Video
-  /** Optional client logo, shown above the project name. */
-  logo?: Logo
 }
 
 export type Talk = {

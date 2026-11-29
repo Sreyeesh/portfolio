@@ -4,6 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 import type { Plugin } from 'vite'
 import { defineConfig } from 'vitest/config'
+import { parse as parseYaml } from 'yaml'
 import { pages, type PageMeta } from './src/content/pages.ts'
 
 // The live address, used for canonical URLs, link previews and the sitemap.
@@ -56,6 +57,21 @@ function htmlForPage(template: string, page: PageMeta, isNotFound: boolean): str
  * these tags without running JavaScript. Also writes 404.html (shown for
  * unknown URLs), sitemap.xml and robots.txt.
  */
+/**
+ * Lets src/content import .yml files. Each file becomes a plain JS module at
+ * build time, so no YAML parser is shipped to the browser.
+ * Docs: https://vite.dev/guide/api-plugin#transforms
+ */
+function yamlFiles(): Plugin {
+  return {
+    name: 'yaml-files',
+    transform(code, id) {
+      if (!id.endsWith('.yml')) return null
+      return { code: `export default ${JSON.stringify(parseYaml(code))}`, map: null }
+    },
+  }
+}
+
 function staticPages(): Plugin {
   return {
     name: 'static-pages',
@@ -99,7 +115,7 @@ export default defineConfig({
   // The site is served from the root of toucan.ee. Set BASE_PATH only to host
   // it under a sub-path, e.g. BASE_PATH=/portfolio/ on a github.io project URL.
   base: process.env.BASE_PATH ?? '/',
-  plugins: [react(), tailwindcss(), staticPages()],
+  plugins: [react(), tailwindcss(), yamlFiles(), staticPages()],
   // https://vitest.dev/config/
   test: {
     environment: 'jsdom',
