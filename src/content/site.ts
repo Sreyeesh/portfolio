@@ -15,7 +15,7 @@ import type {
 export const profile: Profile = {
   name: 'Sreyeesh Garimella',
   title: 'Full-Stack Developer',
-  location: 'Newberg, OR',
+  location: 'Oregon',
   email: 'toucan.sg@gmail.com',
   github: { label: 'github.com/Sreyeesh', href: 'https://github.com/Sreyeesh' },
   linkedin: { label: 'LinkedIn', href: 'https://www.linkedin.com/in/sreyeeshgarimella/' },
@@ -176,7 +176,7 @@ export const jobs: Job[] = [
       'Set up GitHub Actions CI to run linting, tests, migration checks and builds on every change.',
       'Built Node.js backend services and Python automation tools for animation and VFX clients.',
       'Tested client game projects manually and with Playwright, Selenium and Postman, tracking defects in Jira.',
-      'Mentored contributors across 100+ game development teams since 2023 on Git workflow, Unreal Engine and production practices.',
+      'Mentored contributors across 100+ game development teams from 2023 to 2026 on Git workflow, Unreal Engine and production practices.',
       'Develop daily with Claude Code, reviewing every AI-generated change before it ships.',
     ],
   },
