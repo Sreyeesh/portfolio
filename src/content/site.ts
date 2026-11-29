@@ -1,13 +1,10 @@
 // All site content lives here. Source: docs/resume.pdf.
 // Rule: no em dashes in any text.
 
-import estoniaOperaLogo from '../assets/logos/estonia-national-opera.svg'
-
 import type {
   Education,
   Job,
   Profile,
-  Project,
   Service,
   Talk,
 } from './types'
@@ -55,58 +52,6 @@ export const profile: Profile = {
   ],
   resumeFile: 'Sreyeesh_Garimella_Resume.pdf',
 }
-
-export const projects: Project[] = [
-  {
-    slug: 'toucan-tutoring',
-    name: 'ToucanTutoring',
-    summary:
-      'My own work management tool, like a self-built Monday.com. It replaced a Notion and spreadsheet setup with one app where I track work, hours, budgets and invoices.',
-    role: 'Designed, built and run it end to end.',
-    stack: ['Django REST Framework', 'React', 'JavaScript', 'PostgreSQL', 'Docker Compose', 'GitHub Actions'],
-    highlights: [
-      'Generates client invoice PDFs from session data, with amounts calculated server-side rather than in the browser.',
-      'Warns about duplicate sessions to prevent double billing.',
-      'API secured with DRF token and Django session authentication, with admin operations restricted to staff accounts.',
-      'Tested with the Django test runner, Vitest and React Testing Library.',
-      'GitHub Actions CI runs linting, tests, migration checks and builds on every change.',
-      'Deployed with Docker Compose, with separate development and production stacks.',
-      'Secrets and backups encrypted with age, with restore drills to confirm backups work.',
-    ],
-    links: [{ label: 'Watch the demo on YouTube', href: 'https://youtu.be/PWiBo8uNvcA' }],
-    video: { youtubeId: 'PWiBo8uNvcA', title: 'ToucanTutoring demo walkthrough' },
-  },
-  {
-    slug: 'opera-ee',
-    name: 'opera.ee',
-    summary:
-      'The Estonian National Opera’s live website and ticketing platform. I contributed features as a contract developer at Thorgate.',
-    role: 'Senior full-stack developer (contract) on the Thorgate team.',
-    stack: ['Python', 'Django', 'REST APIs', 'React', 'TypeScript', 'Playwright', 'GitLab CI/CD', 'Ansible'],
-    highlights: [
-      'Contributed to the online intermission pre-order system, letting guests reserve refreshments ahead of time with Estonian bank payments.',
-      'Supported the rollout of the Koobin ticketing integration, replacing a multi-redirect booking flow with seat previews and multi-performance booking.',
-      'Tested the ticketing and payment integration with Playwright and Postman.',
-      'Fixed a Python and Ansible version conflict that was breaking the deployment pipeline.',
-    ],
-    links: [{ label: 'Visit opera.ee', href: 'https://www.opera.ee' }],
-    logo: { src: estoniaOperaLogo, alt: 'Estonian National Opera', width: 148, height: 48 },
-  },
-  {
-    slug: 'portfolio',
-    name: 'This site',
-    summary:
-      'My portfolio and CV site, built as a typed, tested and accessible React app.',
-    role: 'Designed and built it.',
-    stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Vitest', 'React Testing Library', 'GitHub Actions', 'GitHub Pages'],
-    highlights: [
-      'All content comes from one typed data file, so a missing field fails the build.',
-      'Mobile first and built to WCAG 2.2 AA, with automated accessibility tests.',
-      'GitHub Actions runs lint, tests and build, then deploys to GitHub Pages.',
-    ],
-    links: [{ label: 'Source on GitHub', href: 'https://github.com/Sreyeesh/portfolio' }],
-  },
-]
 
 export const talks: Talk[] = [
   {
