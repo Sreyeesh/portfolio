@@ -1,4 +1,4 @@
-import type { Project } from '../content/types'
+import type { Project } from '../content/schema'
 import { StackTags } from './StackTags'
 import { YouTubeEmbed } from './YouTubeEmbed'
 

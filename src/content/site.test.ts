@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { yearOf } from '../lib/career'
-import { education, jobs, profile, projects, services, talks } from './site'
+import { projects } from './projects'
+import { education, jobs, profile, services, talks } from './site'
 
 describe('site content', () => {
   it('has no em dashes anywhere', () => {
