@@ -1,5 +1,5 @@
 import type { Project } from '../content/types'
-import { InlineList } from './InlineList'
+import { StackTags } from './StackTags'
 import { YouTubeEmbed } from './YouTubeEmbed'
 
 type ProjectEntryProps = {
@@ -51,7 +51,7 @@ export function ProjectEntry({ project }: ProjectEntryProps) {
         </ul>
 
         <h3 className="mt-6 font-semibold">Built with</h3>
-        <InlineList items={stack} label={`${name} tech stack`} />
+        <StackTags items={stack} label={`${name} tech stack`} />
 
         {links.length > 0 && (
           <ul className="mt-5 flex flex-wrap gap-x-6 gap-y-2">
