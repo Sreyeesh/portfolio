@@ -1,7 +1,7 @@
 import { useId } from 'react'
-import { Link } from 'react-router'
 import type { Service } from '../content/types'
 import { Icon } from './Icon'
+import { TransitionLink } from './TransitionLink'
 
 type ServiceItemProps = {
   service: Service
@@ -37,7 +37,7 @@ export function ServiceItem({ service }: ServiceItemProps) {
         <ul aria-labelledby={proofId} className="mt-2 flex flex-wrap gap-2">
           {proof.map((item) => (
             <li key={item.to}>
-              <Link
+              <TransitionLink
                 to={item.to}
                 className="inline-flex min-h-11 items-center gap-1.5 rounded-md border border-line px-3 text-sm font-medium transition hover:-translate-y-0.5 hover:border-key active:scale-95"
               >
@@ -45,7 +45,7 @@ export function ServiceItem({ service }: ServiceItemProps) {
                 <span aria-hidden="true" className="text-key-dark">
                   →
                 </span>
-              </Link>
+              </TransitionLink>
             </li>
           ))}
         </ul>
