@@ -257,6 +257,12 @@ export const jobs: Job[] = [
 
 export const education: Education[] = [
   {
+    school: 'Codecademy',
+    credential: 'Full-Stack Engineer career path',
+    years: 'In progress',
+    inProgress: true,
+  },
+  {
     school: 'California State University, Northridge',
     credential: 'Art, Animation',
     years: '2010 to 2012',
@@ -265,10 +271,5 @@ export const education: Education[] = [
     school: 'College of the Canyons',
     credential: 'Associate of Arts, Animation',
     years: '2007 to 2010',
-  },
-  {
-    school: 'Codecademy',
-    credential: 'Full-Stack Engineer career path',
-    years: 'In progress',
   },
 ]
