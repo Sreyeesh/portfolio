@@ -55,10 +55,22 @@ export type Talk = {
   summary?: string
 }
 
+/** Icons a service card can show. Each must also exist in the Icon component. */
+export type ServiceIcon = 'table' | 'code' | 'pipeline' | 'zap'
+
+/** A link to work on this site that proves a service, e.g. a project. */
+export type ServiceProof = {
+  label: string
+  /** A path on this site, e.g. "/projects#opera-ee". */
+  to: string
+}
+
 export type Service = {
   title: string
+  icon: ServiceIcon
   description: string
   deliverables: string[]
+  proof: ServiceProof[]
 }
 
 export type Education = {

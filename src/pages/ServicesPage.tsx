@@ -31,24 +31,34 @@ export function ServicesPage() {
       meta={pages.services}
       heading="Freelance services"
       intro="I help small teams replace manual work with reliable web apps and automation."
+      actions={
+        <a href={mailtoLink('Freelance project')} className={buttonStyles('primary')}>
+          Email me about a project
+        </a>
+      }
     >
-      <ul className="grid gap-x-10 gap-y-12 pb-16 sm:grid-cols-2">
+      <ul className="grid gap-6 pb-16 sm:grid-cols-2">
         {services.map((service) => (
           <ServiceItem key={service.title} service={service} />
         ))}
       </ul>
 
-      <Section id="process" title="How I work">
-        <ol className="max-w-[38rem] space-y-6">
+      <Section id="process" title="How I work" variant="stacked">
+        {/* Phones: steps stacked, joined by a vertical line.
+            Wider screens: four columns, joined by a horizontal line. */}
+        <ol className="grid gap-8 sm:grid-cols-4 sm:gap-6">
           {process.map((step, index) => (
-            <li key={step.title} className="grid grid-cols-[2.5rem_1fr]">
+            <li
+              key={step.title}
+              className="relative grid grid-cols-[2.75rem_1fr] gap-x-4 after:absolute after:top-12 after:bottom-[-1.75rem] after:left-[1.3rem] after:w-0.5 after:bg-line last:after:hidden sm:block sm:after:top-[1.3rem] sm:after:right-[-1.25rem] sm:after:bottom-auto sm:after:left-14 sm:after:h-0.5 sm:after:w-auto"
+            >
               <span
                 aria-hidden="true"
-                className="text-2xl leading-none font-extrabold text-key-dark [font-stretch:125%]"
+                className="flex size-11 items-center justify-center rounded-full border-2 border-key-dark bg-paper text-lg font-extrabold text-key-dark [font-stretch:125%]"
               >
                 {index + 1}
               </span>
-              <div>
+              <div className="sm:mt-4">
                 <h3 className="font-bold">{step.title}</h3>
                 <p className="mt-1 text-muted">{step.text}</p>
               </div>

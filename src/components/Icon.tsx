@@ -10,6 +10,10 @@ export type IconName =
   | 'close'
   | 'sun'
   | 'moon'
+  | 'table'
+  | 'code'
+  | 'pipeline'
+  | 'zap'
 
 // SVG paths. GitHub and LinkedIn are the official marks (filled);
 // email and resume are outline icons.
@@ -74,6 +78,44 @@ const paths: Record<IconName, ReactNode> = {
       strokeLinecap="round"
       strokeLinejoin="round"
       d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"
+    />
+  ),
+  // Service icons (outline style, like email and resume).
+  // A grid: spreadsheets turned into an app.
+  table: (
+    <g fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
+      <rect width="18" height="18" x="3" y="3" rx="2" />
+      <path d="M3 9h18M3 15h18M9 3v18" />
+    </g>
+  ),
+  // Angle brackets: code.
+  code: (
+    <path
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      d="m16 18 6-6-6-6M8 6l-6 6 6 6"
+    />
+  ),
+  // Two connected nodes: a build and deploy pipeline.
+  pipeline: (
+    <g fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
+      <circle cx="6" cy="6" r="3" />
+      <circle cx="18" cy="18" r="3" />
+      <path d="M6 9v3a6 6 0 0 0 6 6h3" />
+    </g>
+  ),
+  // A lightning bolt: automation.
+  zap: (
+    <path
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"
     />
   ),
   // A document with a download arrow.
