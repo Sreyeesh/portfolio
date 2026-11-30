@@ -1,6 +1,7 @@
 import { Link } from 'react-router'
 import { buttonStyles } from '../components/buttonStyles'
 import { CareerTimeline } from '../components/CareerTimeline'
+import { ProjectCarousel } from '../components/ProjectCarousel'
 import { Section } from '../components/Section'
 import { SkillGroups } from '../components/SkillGroups'
 import { YouTubeEmbed } from '../components/YouTubeEmbed'
@@ -63,18 +64,7 @@ export function HomePage() {
       </Section>
 
       <Section id="projects" title="Selected projects">
-        <ul className="max-w-[38rem] space-y-6">
-          {projects.map((project) => (
-            <li key={project.slug}>
-              <h3 className="text-lg">
-                <Link to={`/projects#${project.slug}`} className="text-link">
-                  {project.name}
-                </Link>
-              </h3>
-              <p className="mt-1 text-muted">{project.summary}</p>
-            </li>
-          ))}
-        </ul>
+        <ProjectCarousel projects={projects} />
       </Section>
 
       <Section id="talks" title="Talks">
