@@ -1,5 +1,5 @@
-import { Link } from 'react-router'
 import { buttonStyles } from '../components/buttonStyles'
+import { TransitionLink } from '../components/TransitionLink'
 import { Page } from '../components/Page'
 import { pages } from '../content/pages'
 
@@ -10,9 +10,9 @@ export function NotFoundPage() {
       heading="Page not found"
       intro="The page you are looking for does not exist or has moved."
     >
-      <Link to="/" className={buttonStyles('primary')}>
+      <TransitionLink to="/" className={buttonStyles('primary')}>
         Go to the home page
-      </Link>
+      </TransitionLink>
     </Page>
   )
 }
