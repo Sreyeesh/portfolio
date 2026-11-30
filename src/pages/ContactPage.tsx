@@ -22,7 +22,7 @@ export function ContactPage() {
         <SocialLinks size="lg" />
       </div>
 
-      <dl className="mt-14 grid gap-6 border-t border-line pt-8 sm:grid-cols-2">
+      <dl className="mt-16 grid gap-6 border-t border-line pt-12 sm:grid-cols-2">
         <div>
           <dt className="font-semibold">Location</dt>
           <dd className="text-muted">{profile.location}</dd>

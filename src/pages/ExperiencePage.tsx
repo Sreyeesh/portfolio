@@ -23,7 +23,7 @@ export function ExperiencePage() {
       heading="Experience"
       intro="Full-stack and DevOps work today, built on 15 years of writing pipeline tools in animation, VFX and games."
     >
-      <div className="pb-14">
+      <div className="pb-20 sm:pb-28">
         <a href={resumeUrl} download className={buttonStyles('primary')}>
           Download resume (PDF)
         </a>
