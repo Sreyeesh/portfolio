@@ -1,0 +1,7 @@
+{
+  // Use the project's TypeScript (node_modules) instead of the version built
+  // into VS Code, so the editor shows the same errors as `npm run build`.
+  "typescript.tsdk": "node_modules/typescript/lib",
+  // Ask once to switch to that version when a TypeScript file is opened.
+  "typescript.enablePromptUseWorkspaceTsdk": true
+}
