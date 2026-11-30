@@ -24,7 +24,8 @@ const toneClasses: Record<GlanceTone, string> = {
 const valueClasses: Record<GlanceSize, string> = {
   large: 'text-[clamp(3rem,8vw,5rem)]',
   wide: 'text-[clamp(1.5rem,3.5vw,2rem)]',
-  small: 'text-[clamp(1.75rem,4vw,2.25rem)]',
+  // Small tiles are narrow on desktop: sized so a single word like "opera.ee" fits.
+  small: 'text-[clamp(1.5rem,3vw,1.75rem)]',
 }
 
 /**
