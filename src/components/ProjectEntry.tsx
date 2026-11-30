@@ -15,7 +15,7 @@ export function ProjectEntry({ project }: ProjectEntryProps) {
       aria-labelledby={`${slug}-title`}
       className="scroll-mt-6 border-t border-line pt-12 pb-20 sm:pt-16 sm:pb-28"
     >
-      <header className="mb-4">
+      <header data-reveal="" className="mb-4">
         <h2 id={`${slug}-title`} className="text-[clamp(1.875rem,5vw,2.75rem)] leading-tight font-extrabold tracking-tight [font-stretch:112%]">
           {/* With a logo, the logo is the heading. Its alt text is what screen
               readers and search engines get as the heading text. */}
@@ -35,7 +35,7 @@ export function ProjectEntry({ project }: ProjectEntryProps) {
         <p className="mt-1 text-muted">{role}</p>
       </header>
 
-      <div className="max-w-[44rem]">
+      <div data-reveal="1" className="max-w-[44rem]">
         <p className="text-lg">{summary}</p>
 
         {video && (

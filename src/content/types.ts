@@ -77,4 +77,6 @@ export type Education = {
   school: string
   credential: string
   years: string
+  /** Still studying: shown with a filled "current" dot on the timeline. */
+  inProgress?: boolean
 }

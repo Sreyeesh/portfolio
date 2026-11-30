@@ -1,12 +1,13 @@
 import { buttonStyles } from '../components/buttonStyles'
 import { Page } from '../components/Page'
+import { ProcessSteps, type ProcessStep } from '../components/ProcessSteps'
 import { pages } from '../content/pages'
 import { Section } from '../components/Section'
 import { ServiceItem } from '../components/ServiceItem'
 import { services } from '../content/site'
 import { mailtoLink } from '../lib/links'
 
-const process = [
+const process: ProcessStep[] = [
   {
     title: 'Understand the workflow',
     text: 'I walk through how you work today and test the process by hand before writing code.',
@@ -44,31 +45,7 @@ export function ServicesPage() {
       </ul>
 
       <Section id="process" title="How I work" variant="stacked">
-        {/* Phones: steps stacked, joined by a vertical line.
-            Wider screens: four columns, joined by a horizontal line.
-            Hover (devices that can hover only): the step's circle and text
-            float up, the circle fills, and the title and the line to the
-            next step turn green. The line itself stays put, so it still
-            meets the next circle. */}
-        <ol className="grid gap-8 sm:grid-cols-4 sm:gap-6">
-          {process.map((step, index) => (
-            <li
-              key={step.title}
-              className="group relative grid grid-cols-[2.75rem_1fr] gap-x-4 after:absolute after:transition-colors hover:after:bg-key after:top-12 after:bottom-[-1.75rem] after:left-[1.3rem] after:w-0.5 after:bg-line last:after:hidden sm:block sm:after:top-[1.3rem] sm:after:right-[-1.25rem] sm:after:bottom-auto sm:after:left-14 sm:after:h-0.5 sm:after:w-auto"
-            >
-              <span
-                aria-hidden="true"
-                className="flex size-11 items-center justify-center rounded-full border-2 border-key-dark bg-paper text-lg font-extrabold text-key-dark transition duration-300 group-hover:-translate-y-1.5 group-hover:scale-110 group-hover:bg-key-dark group-hover:text-paper group-hover:shadow-lg group-hover:shadow-key/30 [font-stretch:125%]"
-              >
-                {index + 1}
-              </span>
-              <div className="transition duration-300 group-hover:-translate-y-1.5 sm:mt-4">
-                <h3 className="font-bold transition-colors group-hover:text-key-dark">{step.title}</h3>
-                <p className="mt-1 text-muted">{step.text}</p>
-              </div>
-            </li>
-          ))}
-        </ol>
+        <ProcessSteps steps={process} />
       </Section>
 
       <section
