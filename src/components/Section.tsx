@@ -14,14 +14,14 @@ type SectionProps = {
 
 export function Section({ id, title, variant = 'split', children }: SectionProps) {
   const layout =
-    variant === 'split' ? 'grid gap-4 sm:grid-cols-[11rem_1fr] sm:gap-10' : 'grid gap-6'
+    variant === 'split' ? 'grid gap-4 sm:grid-cols-[13rem_1fr] sm:gap-12' : 'grid gap-8'
 
   return (
     <section
       aria-labelledby={`${id}-heading`}
-      className={`border-t border-line pt-8 pb-14 ${layout}`}
+      className={`border-t border-line pt-12 pb-20 sm:pt-16 sm:pb-28 ${layout}`}
     >
-      <h2 id={`${id}-heading`} className="text-xl font-bold [font-stretch:112%]">
+      <h2 id={`${id}-heading`} className="text-2xl leading-tight font-bold tracking-tight [font-stretch:112%] sm:text-[1.75rem]">
         {title}
       </h2>
       {/* min-w-0: grid items default to "at least as wide as my content", so a
