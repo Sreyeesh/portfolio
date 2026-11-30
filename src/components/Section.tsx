@@ -24,7 +24,10 @@ export function Section({ id, title, variant = 'split', children }: SectionProps
       <h2 id={`${id}-heading`} className="text-xl font-bold [font-stretch:112%]">
         {title}
       </h2>
-      <div>{children}</div>
+      {/* min-w-0: grid items default to "at least as wide as my content", so a
+          sideways-scrolling child (the project carousel) would stretch the
+          page past the screen. This lets it shrink and scroll instead. */}
+      <div className="min-w-0">{children}</div>
     </section>
   )
 }

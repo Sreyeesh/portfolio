@@ -46,7 +46,7 @@
     height: 48
 
 - slug: portfolio
-  name: This site
+  name: toucan.ee
   summary: My portfolio and CV site, built as a typed, tested and accessible React app.
   role: Designed and built it.
   stack: [React, TypeScript, Vite, Tailwind CSS, Vitest, React Testing Library, GitHub Actions, GitHub Pages]

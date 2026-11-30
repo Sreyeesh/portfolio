@@ -141,6 +141,26 @@ describe('home page', () => {
     expect(h1).toHaveTextContent(profile.name)
   })
 
+  it('shows each project as a card linking to its section on the Projects page', () => {
+    renderRoute('/')
+    const section = screen.getByRole('region', { name: 'Selected projects' })
+    const link = within(section).getByRole('link', { name: 'ToucanTutoring' })
+    expect(link).toHaveAttribute('href', '/projects#toucan-tutoring')
+  })
+
+  it('marks the first project as current, then jumps to a project with its dot', async () => {
+    const user = userEvent.setup()
+    renderRoute('/')
+    const section = screen.getByRole('region', { name: 'Selected projects' })
+    const dot = (name: string) => within(section).getByRole('button', { name: `Show ${name}` })
+
+    expect(dot('ToucanTutoring')).toHaveAttribute('aria-current', 'true')
+
+    await user.click(dot('toucan.ee'))
+    expect(dot('toucan.ee')).toHaveAttribute('aria-current', 'true')
+    expect(within(section).getByText('Project 3 of 3: toucan.ee')).toBeInTheDocument()
+  })
+
   it('shows the career timeline with both eras', () => {
     renderRoute('/')
     const timeline = screen.getByRole('figure', { name: 'Career timeline' })
