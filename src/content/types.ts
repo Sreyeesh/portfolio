@@ -80,3 +80,23 @@ export type Education = {
   /** Still studying: shown with a filled "current" dot on the timeline. */
   inProgress?: boolean
 }
+
+/** Bento tile footprint on wide screens: 2x2, 2x1 or 1x1 grid cells. */
+export type GlanceSize = 'large' | 'wide' | 'small'
+
+/** Tile colours: page surface, dark (inverted) or brand green. */
+export type GlanceTone = 'plain' | 'inverse' | 'accent'
+
+/** One fact in the home page "At a glance" bento grid. */
+export type GlanceTile = {
+  /** The big number or phrase, e.g. "15 years". */
+  value: string
+  /** What the value means, e.g. "in animation, VFX and games". */
+  label: string
+  /** Optional smaller line under the label. */
+  detail?: string
+  size: GlanceSize
+  tone?: GlanceTone
+  /** Optional path on this site; the whole tile becomes a link. */
+  to?: string
+}

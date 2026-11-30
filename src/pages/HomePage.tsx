@@ -1,3 +1,4 @@
+import { BentoGrid } from '../components/BentoGrid'
 import { buttonStyles } from '../components/buttonStyles'
 import { TransitionLink } from '../components/TransitionLink'
 import { CareerTimeline } from '../components/CareerTimeline'
@@ -7,7 +8,7 @@ import { SkillGroups } from '../components/SkillGroups'
 import { YouTubeEmbed } from '../components/YouTubeEmbed'
 import { pages } from '../content/pages'
 import { projects } from '../content/projects'
-import { jobs, profile, talks } from '../content/site'
+import { glance, jobs, profile, talks } from '../content/site'
 import { careerEras } from '../lib/career'
 import { resumeUrl } from '../lib/links'
 import { useDocumentMeta } from '../lib/useDocumentMeta'
@@ -54,6 +55,10 @@ export function HomePage() {
           </a>
         </div>
       </section>
+
+      <Section id="glance" title="At a glance" variant="stacked">
+        <BentoGrid tiles={glance} />
+      </Section>
 
       <Section id="about" title="About me">
         <div className="max-w-[38rem] space-y-4">

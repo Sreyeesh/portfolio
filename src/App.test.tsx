@@ -227,3 +227,15 @@ describe('contact page', () => {
     )
   })
 })
+
+describe('home page at a glance', () => {
+  it('shows the bento tiles, with linked tiles pointing to the right pages', () => {
+    renderRoute('/')
+    const section = screen.getByRole('region', { name: 'At a glance' })
+    expect(within(section).getAllByRole('listitem').length).toBeGreaterThanOrEqual(6)
+    expect(
+      within(section).getByRole('link', { name: '15 years in animation, VFX and games' }),
+    ).toHaveAttribute('href', '/experience#studio-heading')
+    expect(within(section).getByText('100+')).toBeInTheDocument()
+  })
+})
