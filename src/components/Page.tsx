@@ -8,11 +8,13 @@ type PageProps = {
   /** The page's single h1. */
   heading: string
   intro?: string
+  /** Optional buttons or links shown under the intro, e.g. a call to action. */
+  actions?: ReactNode
   children: ReactNode
 }
 
 /** Wrapper every page uses: sets the title and description, renders the h1. */
-export function Page({ meta, heading, intro, children }: PageProps) {
+export function Page({ meta, heading, intro, actions, children }: PageProps) {
   useDocumentMeta(meta.title, meta.description)
 
   return (
@@ -22,6 +24,7 @@ export function Page({ meta, heading, intro, children }: PageProps) {
           {heading}
         </h1>
         {intro && <p className="mt-4 max-w-[38rem] text-lg text-muted">{intro}</p>}
+        {actions && <div className="mt-6 flex flex-wrap gap-3">{actions}</div>}
       </header>
       {children}
     </>

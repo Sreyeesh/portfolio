@@ -132,6 +132,27 @@ describe('contact links', () => {
   })
 })
 
+describe('services page', () => {
+  it('offers an email call to action before the services list', () => {
+    renderRoute('/services')
+    const [first] = screen.getAllByRole('link', { name: 'Email me about a project' })
+    expect(first.getAttribute('href')).toMatch(/^mailto:/)
+    const firstService = screen.getByRole('heading', { name: 'Replace spreadsheets with an app' })
+    // DOCUMENT_POSITION_FOLLOWING: the service heading comes after the button.
+    expect(first.compareDocumentPosition(firstService) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+  })
+
+  it('links each service to the work that proves it', () => {
+    renderRoute('/services')
+    const card = screen.getByRole('heading', { name: 'CI/CD and deployment' }).closest('li')!
+    const proof = within(card).getByRole('list', { name: 'See it in' })
+    expect(within(proof).getByRole('link', { name: 'opera.ee' })).toHaveAttribute(
+      'href',
+      '/projects#opera-ee',
+    )
+  })
+})
+
 describe('home page', () => {
   it('shows the job title under the name, outside the h1', () => {
     renderRoute('/')
