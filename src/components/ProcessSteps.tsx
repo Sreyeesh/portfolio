@@ -9,8 +9,11 @@ type ProcessStepsProps = {
   steps: ProcessStep[]
 }
 
-/** Matches phones and tablets: screens you touch, with no mouse to hover. */
-const TOUCH_ONLY = '(hover: none)'
+/**
+ * Matches phones and tablets: no connected input can hover. A touchscreen
+ * laptop with a mouse or trackpad does not match, so it keeps CSS hover.
+ */
+const TOUCH_ONLY = '(any-hover: none)'
 
 /**
  * The "How I work" timeline.
