@@ -3,6 +3,7 @@
 
 import type {
   Education,
+  GlanceTile,
   Job,
   Profile,
   Service,
@@ -271,5 +272,47 @@ export const education: Education[] = [
     school: 'College of the Canyons',
     credential: 'Associate of Arts, Animation',
     years: '2007 to 2010',
+  },
+]
+
+// Home page "At a glance" tiles. Every fact also appears in the resume or
+// elsewhere on this site (profile summary, jobs, talks, projects).
+export const glance: GlanceTile[] = [
+  {
+    value: '15 years',
+    label: 'in animation, VFX and games',
+    detail: 'Pipeline tools at Blizzard Entertainment, Walt Disney Animation Studios and Boulder Media.',
+    size: 'large',
+    tone: 'inverse',
+    to: '/experience#studio-heading',
+  },
+  { value: 'Since 2022', label: 'building full-stack web apps', size: 'small' },
+  { value: '100+', label: 'game development teams mentored', size: 'small', tone: 'accent' },
+  {
+    value: 'PyCon',
+    label: 'Estonia 2025 speaker',
+    detail: 'Python in the Film Industry',
+    size: 'small',
+    to: '/#talks-heading',
+  },
+  {
+    value: 'WCAG 2.2 AA',
+    label: 'accessible, tested sites',
+    size: 'small',
+    to: '/projects#portfolio',
+  },
+  {
+    value: 'Django · React · TypeScript',
+    label: 'Full-stack, from database to deploy',
+    detail: 'PostgreSQL, Docker and GitHub Actions',
+    size: 'wide',
+    to: '/projects',
+  },
+  {
+    value: 'US citizen',
+    label: 'No sponsorship needed',
+    detail: 'Oregon, Pacific Time',
+    size: 'wide',
+    to: '/contact',
   },
 ]
