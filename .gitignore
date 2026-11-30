@@ -26,3 +26,6 @@ dist-ssr
 
 # Lighthouse CI reports
 .lighthouseci
+
+# Job applications (tailored resumes, cover letters): personal, never commit.
+docs/applications/
