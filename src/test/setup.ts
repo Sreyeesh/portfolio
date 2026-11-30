@@ -7,6 +7,7 @@ import { afterEach, vi } from 'vitest'
 // functions are missing. Replace them with no-op mocks.
 window.scrollTo = vi.fn() as unknown as typeof window.scrollTo
 Element.prototype.scrollIntoView = vi.fn()
+Element.prototype.scrollTo = vi.fn() as unknown as typeof Element.prototype.scrollTo
 
 // Unmount whatever the previous test rendered.
 afterEach(() => {
