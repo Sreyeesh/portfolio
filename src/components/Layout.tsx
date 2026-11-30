@@ -1,5 +1,6 @@
-import { useEffect, useRef } from 'react'
+import { useLayoutEffect, useRef } from 'react'
 import { Outlet, useLocation } from 'react-router'
+import { useScrollReveal } from '../lib/useScrollReveal'
 import { Footer } from './Footer'
 import { Header } from './Header'
 
@@ -11,8 +12,9 @@ export function Layout() {
   // On page change: scroll to the top and move keyboard focus to the main
   // content, so screen reader users hear the new page instead of staying on
   // the link they clicked. For links like /projects#opera-ee, scroll to that
-  // section instead.
-  useEffect(() => {
+  // section instead. A layout effect, so it runs before the browser paints
+  // and before useScrollReveal below measures what's on screen.
+  useLayoutEffect(() => {
     const pathChanged = previousPath.current !== pathname
     previousPath.current = pathname
 
@@ -28,6 +30,8 @@ export function Layout() {
       mainRef.current?.focus({ preventScroll: true })
     }
   }, [pathname, hash])
+
+  useScrollReveal(pathname)
 
   return (
     <div className="flex min-h-svh flex-col">

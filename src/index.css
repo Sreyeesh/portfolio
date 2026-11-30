@@ -135,6 +135,42 @@
   }
 }
 
+/* Scroll reveal (Apple style), driven by src/lib/useScrollReveal.ts.
+   Elements with data-reveal start transparent and offset, then glide into
+   place over about a second each time they scroll into view (the hook adds
+   data-revealed), rising from below or dropping from above.
+   data-reveal="1" / "2" wait a little longer, so a heading comes in first,
+   then its content. The hidden state only applies once the hook has added
+   .js-reveal to <html>, and never with reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  /* The transition is only on the shown state, so hiding is instant and
+     only the reveal animates. */
+  .js-reveal [data-reveal][data-revealed] {
+    transition:
+      opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+      translate 1.1s cubic-bezier(0.16, 1, 0.3, 1),
+      scale 1.1s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .js-reveal [data-reveal]:not([data-revealed]) {
+    opacity: 0;
+    translate: 0 4.5rem;
+    scale: 0.97;
+  }
+  /* Scrolling back up: it left through the top, so it drops in from above. */
+  .js-reveal [data-reveal][data-reveal-from='above']:not([data-revealed]) {
+    translate: 0 -4.5rem;
+  }
+  /* data-reveal="1", and every second card in a grid (the right column on
+     desktop), comes in a beat after its neighbour. */
+  .js-reveal [data-reveal='1'][data-revealed],
+  .js-reveal li[data-reveal][data-revealed]:nth-child(even) {
+    transition-delay: 150ms;
+  }
+  .js-reveal [data-reveal='2'][data-revealed] {
+    transition-delay: 300ms;
+  }
+}
+
 /* Body links: underlined so they are recognizable without color. */
 @utility text-link {
   @apply font-medium text-key-dark underline decoration-1 underline-offset-4 hover:decoration-2;

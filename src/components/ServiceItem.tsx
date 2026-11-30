@@ -14,7 +14,7 @@ export function ServiceItem({ service }: ServiceItemProps) {
   const proofId = useId()
 
   return (
-    <li className="flex flex-col rounded-lg border border-line bg-surface p-5 sm:p-6">
+    <li data-reveal="" className="flex flex-col rounded-lg border border-line bg-surface p-5 sm:p-6">
       <span className="flex size-11 items-center justify-center rounded-md bg-paper text-key-dark">
         <Icon name={icon} />
       </span>
