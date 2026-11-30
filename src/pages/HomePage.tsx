@@ -18,7 +18,7 @@ export function HomePage() {
 
   return (
     <>
-      <section aria-labelledby="intro-heading" className="pb-16 sm:pb-20">
+      <section aria-labelledby="intro-heading" className="pb-20 sm:pb-32">
         <h1
           id="intro-heading"
           className="text-[clamp(2.75rem,9vw,5.5rem)] leading-[0.95] font-extrabold tracking-tight [font-stretch:125%]"
