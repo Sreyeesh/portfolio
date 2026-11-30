@@ -11,4 +11,14 @@ describe('StackTags', () => {
 
     expect(items.map((item) => item.textContent)).toEqual(['React', 'TypeScript', 'Docker'])
   })
+
+  it('shows only the first `max` items plus a count of the rest', () => {
+    render(<StackTags items={['A', 'B', 'C', 'D', 'E']} label="Demo tech stack" max={3} />)
+
+    const list = screen.getByRole('list', { name: 'Demo tech stack' })
+    const items = within(list).getAllByRole('listitem')
+
+    expect(items).toHaveLength(4)
+    expect(items[3]).toHaveTextContent('and 2 more')
+  })
 })
