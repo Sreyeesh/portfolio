@@ -114,7 +114,7 @@ export function ProjectCarousel({ projects }: ProjectCarouselProps) {
           >
             <span
               aria-hidden="true"
-              className={`size-2.5 rounded-full transition-colors ${
+              className={`size-2.5 rounded-full transition group-active:scale-150 ${
                 index === current ? 'bg-key-dark' : 'bg-line group-hover:bg-muted'
               }`}
             />

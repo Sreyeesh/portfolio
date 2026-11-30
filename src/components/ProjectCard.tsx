@@ -17,7 +17,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
   const { slug, name, role, summary, stack } = project
 
   return (
-    <article className="group relative h-full rounded-lg border border-line bg-surface p-5 transition-colors hover:border-key has-[a:focus-visible]:outline-3 has-[a:focus-visible]:outline-offset-3 has-[a:focus-visible]:outline-key-dark">
+    <article className="group relative h-full rounded-lg border border-line bg-surface p-5 transition hover:-translate-y-0.5 hover:border-key hover:shadow-lg active:scale-[0.98] has-[a:focus-visible]:outline-3 has-[a:focus-visible]:outline-offset-3 has-[a:focus-visible]:outline-key-dark">
       <h3 className="flex items-start justify-between gap-4 text-lg font-bold [font-stretch:112%]">
         <Link
           to={`/projects#${slug}`}
