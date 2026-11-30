@@ -296,10 +296,10 @@ export const glance: GlanceTile[] = [
     to: '/#talks-heading',
   },
   {
-    value: 'WCAG 2.2 AA',
-    label: 'accessible, tested sites',
+    value: 'opera.ee',
+    label: 'Features for the Estonian National Opera’s live platform',
     size: 'small',
-    to: '/projects#portfolio',
+    to: '/projects#opera-ee',
   },
   {
     value: 'Django · React · TypeScript',
@@ -309,10 +309,15 @@ export const glance: GlanceTile[] = [
     to: '/projects',
   },
   {
-    value: 'US citizen',
-    label: 'No sponsorship needed',
-    detail: 'Oregon, Pacific Time',
-    size: 'wide',
-    to: '/contact',
+    value: 'Built & run',
+    label: 'ToucanTutoring, my own work management tool',
+    size: 'small',
+    to: '/projects#toucan-tutoring',
+  },
+  {
+    value: 'Internet voting',
+    label: 'DevOps on a regulated platform',
+    size: 'small',
+    to: '/experience#software-heading',
   },
 ]
