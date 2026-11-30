@@ -215,3 +215,15 @@ describe('home page', () => {
     }
   })
 })
+
+describe('contact page', () => {
+  it('offers a pre-filled email for each kind of visitor', () => {
+    renderRoute('/contact')
+    expect(screen.getByRole('link', { name: 'Email about a role' }).getAttribute('href')).toMatch(
+      /subject=Full-time%20role$/,
+    )
+    expect(screen.getByRole('link', { name: 'Email about a project' }).getAttribute('href')).toMatch(
+      /subject=Freelance%20project$/,
+    )
+  })
+})
