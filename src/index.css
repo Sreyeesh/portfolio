@@ -104,7 +104,37 @@
   }
 }
 
-/* Plain-text list with commas, used for tech stacks. */
+/* Page transitions (View Transitions API, started by TransitionLink.tsx).
+   The old page fades out, the new one fades up; the
+   header has its own view-transition-name, so it stays still.
+   Docs: https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API */
+@keyframes page-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-old(root) {
+    animation: page-out 150ms ease-in both;
+  }
+  ::view-transition-new(root) {
+    animation: page-in 300ms cubic-bezier(0.2, 0.8, 0.2, 1) 60ms both;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none;
+  }
+}
+
 /* Body links: underlined so they are recognizable without color. */
 @utility text-link {
   @apply font-medium text-key-dark underline decoration-1 underline-offset-4 hover:decoration-2;

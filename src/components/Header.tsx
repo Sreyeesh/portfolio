@@ -1,7 +1,7 @@
 import { useRef, useState, type KeyboardEvent } from 'react'
-import { NavLink } from 'react-router'
 import { profile } from '../content/site'
 import { navItems } from '../navigation'
+import { TransitionLink } from './TransitionLink'
 import { Icon } from './Icon'
 import { ThemeToggle } from './ThemeToggle'
 
@@ -21,17 +21,17 @@ export function Header() {
   }
 
   return (
-    <header className="border-b border-line" onKeyDown={handleKeyDown}>
+    <header className="border-b border-line [view-transition-name:site-header]" onKeyDown={handleKeyDown}>
       <div className="mx-auto flex max-w-4xl flex-wrap items-center justify-between px-4 py-3 sm:px-6 sm:py-4">
-        {/* The site name is the Home link. NavLink marks it aria-current on "/". */}
-        <NavLink
+        {/* The site name is the Home link. TransitionLink (a NavLink) marks it aria-current on "/". */}
+        <TransitionLink
           to="/"
           end
           onClick={closeMenu}
           className="order-1 inline-flex min-h-11 items-center text-lg font-extrabold [font-stretch:125%]"
         >
           {profile.name}
-        </NavLink>
+        </TransitionLink>
 
         {/* Theme toggle and (on phones) the menu button. `order` keeps these on
             the first row on phones and puts them after the nav on desktop. */}
@@ -58,10 +58,10 @@ export function Header() {
           <ul className="flex flex-col border-t border-line py-2 sm:-mx-2.5 sm:flex-row sm:border-0 sm:py-0">
             {navItems.map((item) => (
               <li key={item.to}>
-                {/* NavLink adds aria-current="page" to the active link. */}
-                <NavLink
+                {/* TransitionLink (a NavLink) adds aria-current="page" to the active link. */}
+                <TransitionLink
                   to={item.to}
-                  onClick={closeMenu}
+                          onClick={closeMenu}
                   className={({ isActive }) =>
                     `flex min-h-12 items-center text-lg underline-offset-8 sm:inline-flex sm:min-h-11 sm:px-2.5 sm:text-base ${
                       isActive
@@ -71,7 +71,7 @@ export function Header() {
                   }
                 >
                   {item.label}
-                </NavLink>
+                </TransitionLink>
               </li>
             ))}
           </ul>

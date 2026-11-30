@@ -13,10 +13,10 @@ export function ProjectEntry({ project }: ProjectEntryProps) {
     <article
       id={slug}
       aria-labelledby={`${slug}-title`}
-      className="scroll-mt-6 border-t border-line pt-8 pb-14"
+      className="scroll-mt-6 border-t border-line pt-12 pb-20 sm:pt-16 sm:pb-28"
     >
       <header className="mb-4">
-        <h2 id={`${slug}-title`} className="text-3xl font-extrabold [font-stretch:112%]">
+        <h2 id={`${slug}-title`} className="text-[clamp(1.875rem,5vw,2.75rem)] leading-tight font-extrabold tracking-tight [font-stretch:112%]">
           {/* With a logo, the logo is the heading. Its alt text is what screen
               readers and search engines get as the heading text. */}
           {logo ? (

@@ -1,5 +1,5 @@
-import { Link } from 'react-router'
 import { buttonStyles } from '../components/buttonStyles'
+import { TransitionLink } from '../components/TransitionLink'
 import { CareerTimeline } from '../components/CareerTimeline'
 import { ProjectCarousel } from '../components/ProjectCarousel'
 import { Section } from '../components/Section'
@@ -18,7 +18,7 @@ export function HomePage() {
 
   return (
     <>
-      <section aria-labelledby="intro-heading" className="pb-16 sm:pb-20">
+      <section aria-labelledby="intro-heading" className="pb-20 sm:pb-32">
         <h1
           id="intro-heading"
           className="text-[clamp(2.75rem,9vw,5.5rem)] leading-[0.95] font-extrabold tracking-tight [font-stretch:125%]"
@@ -46,9 +46,9 @@ export function HomePage() {
           Open to full-time roles and freelance projects. {profile.workAuthorization}.
         </p>
         <div className="mt-5 flex flex-wrap gap-3">
-          <Link to="/projects" className={buttonStyles('primary')}>
+          <TransitionLink to="/projects" className={buttonStyles('primary')}>
             View projects
-          </Link>
+          </TransitionLink>
           <a href={resumeUrl} download className={buttonStyles('secondary')}>
             Download resume (PDF)
           </a>

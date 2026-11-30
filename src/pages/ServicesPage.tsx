@@ -37,7 +37,7 @@ export function ServicesPage() {
         </a>
       }
     >
-      <ul className="grid gap-6 pb-16 sm:grid-cols-2">
+      <ul className="grid gap-6 pb-20 sm:grid-cols-2 sm:pb-28">
         {services.map((service) => (
           <ServiceItem key={service.title} service={service} />
         ))}
@@ -45,21 +45,25 @@ export function ServicesPage() {
 
       <Section id="process" title="How I work" variant="stacked">
         {/* Phones: steps stacked, joined by a vertical line.
-            Wider screens: four columns, joined by a horizontal line. */}
+            Wider screens: four columns, joined by a horizontal line.
+            Hover (devices that can hover only): the step's circle and text
+            float up, the circle fills, and the title and the line to the
+            next step turn green. The line itself stays put, so it still
+            meets the next circle. */}
         <ol className="grid gap-8 sm:grid-cols-4 sm:gap-6">
           {process.map((step, index) => (
             <li
               key={step.title}
-              className="relative grid grid-cols-[2.75rem_1fr] gap-x-4 after:absolute after:top-12 after:bottom-[-1.75rem] after:left-[1.3rem] after:w-0.5 after:bg-line last:after:hidden sm:block sm:after:top-[1.3rem] sm:after:right-[-1.25rem] sm:after:bottom-auto sm:after:left-14 sm:after:h-0.5 sm:after:w-auto"
+              className="group relative grid grid-cols-[2.75rem_1fr] gap-x-4 after:absolute after:transition-colors hover:after:bg-key after:top-12 after:bottom-[-1.75rem] after:left-[1.3rem] after:w-0.5 after:bg-line last:after:hidden sm:block sm:after:top-[1.3rem] sm:after:right-[-1.25rem] sm:after:bottom-auto sm:after:left-14 sm:after:h-0.5 sm:after:w-auto"
             >
               <span
                 aria-hidden="true"
-                className="flex size-11 items-center justify-center rounded-full border-2 border-key-dark bg-paper text-lg font-extrabold text-key-dark [font-stretch:125%]"
+                className="flex size-11 items-center justify-center rounded-full border-2 border-key-dark bg-paper text-lg font-extrabold text-key-dark transition duration-300 group-hover:-translate-y-1.5 group-hover:scale-110 group-hover:bg-key-dark group-hover:text-paper group-hover:shadow-lg group-hover:shadow-key/30 [font-stretch:125%]"
               >
                 {index + 1}
               </span>
-              <div className="sm:mt-4">
-                <h3 className="font-bold">{step.title}</h3>
+              <div className="transition duration-300 group-hover:-translate-y-1.5 sm:mt-4">
+                <h3 className="font-bold transition-colors group-hover:text-key-dark">{step.title}</h3>
                 <p className="mt-1 text-muted">{step.text}</p>
               </div>
             </li>
@@ -71,7 +75,7 @@ export function ServicesPage() {
         aria-labelledby="start-heading"
         className="rounded-lg bg-ink px-6 py-10 text-paper sm:px-10"
       >
-        <h2 id="start-heading" className="text-2xl font-extrabold [font-stretch:112%]">
+        <h2 id="start-heading" className="text-[clamp(1.75rem,4vw,2.5rem)] leading-tight font-extrabold tracking-tight [font-stretch:112%]">
           Have a project in mind?
         </h2>
         <p className="mt-2 max-w-[38rem] text-line">
