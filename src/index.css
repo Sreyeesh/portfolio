@@ -54,6 +54,9 @@
   html {
     font-size: 106.25%; /* 17px body text */
     -webkit-text-size-adjust: 100%;
+    /* Hide the grey box mobile browsers flash on tap; links and buttons
+       show their own pressed (active:) state instead. */
+    -webkit-tap-highlight-color: transparent;
   }
 
   /* Smooth scrolling for in-page jumps, only if the visitor hasn't asked

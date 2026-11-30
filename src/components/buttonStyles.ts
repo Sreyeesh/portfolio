@@ -1,7 +1,7 @@
 type ButtonVariant = 'primary' | 'secondary' | 'inverse'
 
 const base =
-  'inline-flex min-h-12 items-center justify-center rounded-md px-6 py-2 font-semibold transition-colors'
+  'inline-flex min-h-12 items-center justify-center rounded-md px-6 py-2 font-semibold transition active:scale-[0.97]'
 
 const variants: Record<ButtonVariant, string> = {
   primary: 'bg-ink text-paper hover:bg-key-dark',
