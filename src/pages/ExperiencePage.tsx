@@ -3,6 +3,7 @@ import { JobItem } from '../components/JobItem'
 import { Page } from '../components/Page'
 import { pages } from '../content/pages'
 import { Section } from '../components/Section'
+import { TimelineItem } from '../components/TimelineItem'
 import { education, jobs, profile } from '../content/site'
 import type { JobCategory } from '../content/types'
 import { resumeUrl } from '../lib/links'
@@ -57,17 +58,14 @@ export function ExperiencePage() {
       })}
 
       <Section id="education" title="Education and training" variant="stacked">
-        <ul className="space-y-5">
+        <ol className="space-y-10">
           {education.map((item) => (
-            <li key={item.school} className="grid gap-1 sm:grid-cols-[9rem_1fr] sm:gap-8">
-              <p className="text-sm text-muted sm:pt-1">{item.years}</p>
-              <div>
-                <h3 className="font-bold">{item.school}</h3>
-                <p>{item.credential}</p>
-              </div>
-            </li>
+            <TimelineItem key={item.school} period={item.years} current={item.inProgress}>
+              <h3 className="text-lg font-bold">{item.school}</h3>
+              <p>{item.credential}</p>
+            </TimelineItem>
           ))}
-        </ul>
+        </ol>
       </Section>
     </Page>
   )

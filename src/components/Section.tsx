@@ -21,13 +21,15 @@ export function Section({ id, title, variant = 'split', children }: SectionProps
       aria-labelledby={`${id}-heading`}
       className={`border-t border-line pt-12 pb-20 sm:pt-16 sm:pb-28 ${layout}`}
     >
-      <h2 id={`${id}-heading`} className="text-2xl leading-tight font-bold tracking-tight [font-stretch:112%] sm:text-[1.75rem]">
+      <h2 id={`${id}-heading`} data-reveal="" className="text-2xl leading-tight font-bold tracking-tight [font-stretch:112%] sm:text-[1.75rem]">
         {title}
       </h2>
       {/* min-w-0: grid items default to "at least as wide as my content", so a
           sideways-scrolling child (the project carousel) would stretch the
           page past the screen. This lets it shrink and scroll instead. */}
-      <div className="min-w-0">{children}</div>
+      <div data-reveal="1" className="min-w-0">
+        {children}
+      </div>
     </section>
   )
 }
