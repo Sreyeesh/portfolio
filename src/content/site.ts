@@ -298,6 +298,7 @@ export const glance: GlanceTile[] = [
   {
     value: 'opera.ee',
     label: 'Features for the Estonian National Opera’s live platform',
+    detail: 'Senior full-stack developer at Thorgate',
     size: 'small',
     to: '/projects#opera-ee',
   },
@@ -311,13 +312,7 @@ export const glance: GlanceTile[] = [
   {
     value: 'Built & run',
     label: 'ToucanTutoring, my own work management tool',
-    size: 'small',
+    size: 'wide',
     to: '/projects#toucan-tutoring',
-  },
-  {
-    value: 'Internet voting',
-    label: 'DevOps on a regulated platform',
-    size: 'small',
-    to: '/experience#software-heading',
   },
 ]
