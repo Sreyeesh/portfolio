@@ -67,7 +67,20 @@ export const talks: Talk[] = [
 
 export const services: Service[] = [
   {
+    title: 'Replace spreadsheets with an app',
+    icon: 'table',
+    description:
+      'Turn a manual workflow in spreadsheets, Notion or email into one app that does the tracking and calculations for you.',
+    deliverables: [
+      'Walkthrough of your current process',
+      'App built around how your team actually works',
+      'Reports and PDF exports, such as invoices',
+    ],
+    proof: [{ label: 'ToucanTutoring', to: '/projects#toucan-tutoring' }],
+  },
+  {
     title: 'Full-stack web apps',
+    icon: 'code',
     description:
       'Custom web applications with a Django or Node.js backend and a React front end, from first version to production.',
     deliverables: [
@@ -76,19 +89,14 @@ export const services: Service[] = [
       'Login and role-based access',
       'Automated tests',
     ],
-  },
-  {
-    title: 'Replace spreadsheets with an app',
-    description:
-      'Turn a manual workflow in spreadsheets, Notion or email into one app that does the tracking and calculations for you.',
-    deliverables: [
-      'Walkthrough of your current process',
-      'App built around how your team actually works',
-      'Reports and PDF exports, such as invoices',
+    proof: [
+      { label: 'ToucanTutoring', to: '/projects#toucan-tutoring' },
+      { label: 'opera.ee', to: '/projects#opera-ee' },
     ],
   },
   {
     title: 'CI/CD and deployment',
+    icon: 'pipeline',
     description:
       'Set up automated testing and deployment so every change is checked and shipped the same way.',
     deliverables: [
@@ -96,9 +104,14 @@ export const services: Service[] = [
       'Docker and Docker Compose setup',
       'Encrypted secrets and tested backups',
     ],
+    proof: [
+      { label: 'opera.ee', to: '/projects#opera-ee' },
+      { label: 'toucan.ee', to: '/projects#portfolio' },
+    ],
   },
   {
     title: 'Automation and Python tools',
+    icon: 'zap',
     description:
       'Scripts and internal tools that remove repetitive manual work, built on 15 years of pipeline tooling in VFX and games.',
     deliverables: [
@@ -106,6 +119,7 @@ export const services: Service[] = [
       'Reporting and monitoring tools',
       'Documentation your team can follow',
     ],
+    proof: [{ label: 'Studio pipeline tools', to: '/experience#studio-heading' }],
   },
 ]
 
