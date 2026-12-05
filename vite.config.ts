@@ -8,7 +8,7 @@ import { parse as parseYaml } from 'yaml'
 import { pages, type PageMeta } from './src/content/pages.ts'
 
 // The live address, used for canonical URLs, link previews and the sitemap.
-const siteUrl = (process.env.SITE_URL ?? 'https://toucan.ee').replace(/\/$/, '')
+const siteUrl = (process.env.SITE_URL ?? 'https://sreyeeshgarimella.com').replace(/\/$/, '')
 
 /** Makes text safe to put inside an HTML attribute. */
 function escapeHtml(text: string): string {
@@ -112,7 +112,7 @@ function staticPages(): Plugin {
 
 // https://vite.dev/config/
 export default defineConfig({
-  // The site is served from the root of toucan.ee. Set BASE_PATH only to host
+  // The site is served from the root of sreyeeshgarimella.com. Set BASE_PATH only to host
   // it under a sub-path, e.g. BASE_PATH=/portfolio/ on a github.io project URL.
   base: process.env.BASE_PATH ?? '/',
   plugins: [react(), tailwindcss(), yamlFiles(), staticPages()],
