@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Sreyeesh Garimella, Full-Stack Developer</title>
+<!--
+  Resume source. Builds public/Sreyeesh_Garimella_Resume.pdf (the site download) and docs/resume.pdf.
+  Rebuild after any change: ./docs/resume/build.sh
+  Rules: facts must match the site content in src/content/, no em dashes.
+-->
+<style>
+  @font-face {
+    font-family: 'Archivo';
+    src: url('archivo.woff2') format('woff2');
+    font-weight: 100 900;
+    font-stretch: 62% 125%;
+  }
+  @page { size: Letter; margin: 13mm 15mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Liberation Sans', Arial, sans-serif;
+    font-size: 9.6pt;
+    line-height: 1.38;
+    color: #18202f;
+  }
+  h1, h2, .role { font-family: 'Archivo', 'Liberation Sans', sans-serif; }
+  h1 { margin: 0; font-size: 22pt; font-weight: 800; font-stretch: 115%; letter-spacing: -0.01em; }
+  .title { margin: 1px 0 4px; font-size: 11pt; font-weight: 700; color: #0a6b3a; }
+  .contact { margin: 0; color: #4a5468; }
+  .contact a { color: inherit; text-decoration: none; }
+  h2 {
+    margin: 11px 0 4px;
+    padding-bottom: 2px;
+    font-size: 10.5pt;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    border-bottom: 1.5px solid #18202f;
+    break-after: avoid;
+  }
+  p { margin: 0 0 4px; }
+  .job { margin-top: 7px; break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; gap: 12px; }
+  .role { font-weight: 800; font-size: 10pt; }
+  .meta { color: #4a5468; white-space: nowrap; }
+  ul { margin: 2px 0 0; padding-left: 15px; }
+  li { margin: 1px 0; }
+  li::marker { color: #0a6b3a; }
+  .skills { display: grid; grid-template-columns: 7.6em 1fr; gap: 2px 10px; margin: 0; }
+  .skills dt { font-weight: 700; }
+  .skills dd { margin: 0; }
+  .compact .job { margin-top: 3px; }
+  .compact li { margin: 0; }
+  a { color: #0a6b3a; }
+</style>
+</head>
+<body>
+  <h1>Sreyeesh Garimella</h1>
+  <p class="title">Full-Stack Developer</p>
+  <p class="contact">
+    Newberg, OR &nbsp;|&nbsp; toucan.sg@gmail.com &nbsp;|&nbsp;
+    <a href="https://sreyeeshgarimella.com">sreyeeshgarimella.com</a> &nbsp;|&nbsp;
+    <a href="https://www.linkedin.com/in/sreyeeshgarimella/">linkedin.com/in/sreyeeshgarimella</a> &nbsp;|&nbsp;
+    <a href="https://github.com/Sreyeesh">github.com/Sreyeesh</a> &nbsp;|&nbsp;
+    US citizen, no sponsorship needed
+  </p>
+
+  <h2>Summary</h2>
+  <p>
+    Self-taught full-stack developer who builds web applications in Python/Django and React/TypeScript,
+    then ships and runs them with Docker, CI/CD and Linux. Built and run ToucanTutoring, a production work
+    management and billing app, and contributed ticketing and payment features to opera.ee, the Estonian
+    National Opera’s live platform. Before that, 15 years in animation, VFX and games studios, including
+    Blizzard Entertainment, Walt Disney Animation Studios and Boulder Media, writing Python tools that removed
+    manual work for artists and production teams, plus DevOps engineering on a regulated internet voting
+    platform. I test a workflow by hand first, then build the tool that automates it.
+  </p>
+
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Languages</dt><dd>Python · TypeScript · JavaScript · SQL · Bash · HTML · CSS</dd>
+    <dt>Frontend</dt><dd>React · Vite · Tailwind CSS</dd>
+    <dt>Backend</dt><dd>Django · Django REST Framework · Flask · Node.js · REST APIs · PostgreSQL</dd>
+    <dt>DevOps</dt><dd>Docker · Docker Compose · GitHub Actions · GitLab CI/CD · Ansible · AWS · Linux · Grafana · ELK Stack</dd>
+    <dt>Testing</dt><dd>Pytest · Vitest · React Testing Library · Playwright · Postman</dd>
+    <dt>Practices</dt><dd>Git · Code review · Agile/Scrum · Jira · Confluence · AI-assisted development (Claude Code)</dd>
+  </dl>
+
+  <h2>Work Experience</h2>
+
+  <div class="job">
+    <div class="job-head">
+      <span><span class="role">Full-Stack Developer</span>, Toucan Studios OÜ / SG Production OÜ</span>
+      <span class="meta">Jul 2022 – Present · Remote</span>
+    </div>
+    <ul>
+      <li>Built and run ToucanTutoring, a work management and billing web app with a Django REST Framework API, React front end and PostgreSQL database.</li>
+      <li>Replaced a Notion and spreadsheet billing workflow with one app that tracks client sessions, budgets and invoices.</li>
+      <li>Generated client invoice PDFs from session data, with amounts calculated server-side rather than in the browser, and added duplicate-session warnings to prevent double billing.</li>
+      <li>Secured the API with DRF token and Django session authentication, restricting admin operations to staff accounts.</li>
+      <li>Tested with the Django test runner, Vitest and React Testing Library, and reviewed every pull request before release.</li>
+      <li>Set up GitHub Actions CI to run linting, tests, migration checks and builds on every change; deployed with Docker Compose using separate development and production stacks.</li>
+      <li>Encrypted secrets and backups with age, and ran restore drills to confirm backups actually work.</li>
+      <li>Built Node.js backend services and Python automation tools for animation and VFX clients.</li>
+      <li>Tested client game projects manually and with Playwright, Selenium and Postman, tracking defects in Jira.</li>
+      <li>Mentored contributors across 100+ game development teams from 2023 to 2026 on Git workflow, Unreal Engine and production practices.</li>
+      <li>Develop daily with Claude Code, reviewing every AI-generated change before it ships.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <span><span class="role">Senior Full-Stack Developer (Part-time Contract)</span>, Thorgate</span>
+      <span class="meta">Mar 2026 – Apr 2026 · Tallinn, Estonia</span>
+    </div>
+    <ul>
+      <li>Built features for opera.ee, the Estonian National Opera’s live website and ticketing platform, using Python/Django, REST APIs and React with TypeScript.</li>
+      <li>Contributed to the online intermission pre-order system, letting guests reserve refreshments ahead of time with Estonian bank payments.</li>
+      <li>Supported the rollout of the Koobin ticketing integration, replacing a multi-redirect booking flow with seat previews and multi-performance booking.</li>
+      <li>Tested the ticketing and payment integration with Playwright and Postman, tracking defects in Jira.</li>
+      <li>Shipped releases through GitLab CI/CD with Docker executors and Ansible deployments to test and production.</li>
+      <li>Fixed a Python and Ansible version conflict that was breaking the deployment pipeline, restoring the release path.</li>
+      <li>Delivered in Agile Scrum sprints with code review, Jira and Confluence.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <span><span class="role">DevOps Engineer</span>, Smartmatic-Cybernetica Centre of Excellence for Internet Voting</span>
+      <span class="meta">Jan 2024 – Aug 2024 · Tartu, Estonia</span>
+    </div>
+    <ul>
+      <li>Built and maintained GitLab CI pipelines for automated build, test and deployment.</li>
+      <li>Automated configuration and deployments with Ansible playbooks and Bash scripts.</li>
+      <li>Containerized services with Docker to keep test and production environments consistent.</li>
+      <li>Managed AWS infrastructure as code inside a secure, regulated environment.</li>
+      <li>Monitored services with Grafana dashboards and traced incidents to root cause with the ELK Stack.</li>
+      <li>Reviewed infrastructure and deployment changes under formal change control before release.</li>
+    </ul>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="job">
+    <div class="job-head">
+      <span><span class="role">sreyeeshgarimella.com</span>, portfolio site · <a href="https://github.com/Sreyeesh/portfolio">github.com/Sreyeesh/portfolio</a></span>
+    </div>
+    <ul>
+      <li>React, TypeScript and Vite, styled with Tailwind CSS; content validated at build time with Zod schemas.</li>
+      <li>Tested with Vitest, React Testing Library and automated axe accessibility checks on every page.</li>
+      <li>GitHub Actions runs lint, tests, build and Lighthouse CI on every pull request, then deploys to GitHub Pages.</li>
+    </ul>
+  </div>
+
+  <h2>Earlier Experience: Animation, VFX and Games</h2>
+  <p><em>Contract roles, as is standard in studio production. Python and Bash tool-building in every role.</em></p>
+  <div class="compact">
+    <div class="job"><div class="job-head"><span><span class="role">Production Show Technician (In-Game Cinematics)</span>, Blizzard Entertainment</span><span class="meta">May 2021 – Nov 2021 · Remote</span></div>
+      <ul><li>Built Python and Bash reporting and triage tools for Deadline and Tractor render queues that removed hours of daily manual work.</li></ul></div>
+    <div class="job"><div class="job-head"><span><span class="role">Render Wrangler</span>, Boulder Media</span><span class="meta">Nov 2019 – Jan 2021 · Dublin, Ireland</span></div>
+      <ul><li>Wrote Python and Bash tools for scheduling, reporting and automation across a 200+ node Linux render fleet.</li></ul></div>
+    <div class="job"><div class="job-head"><span><span class="role">Assistant Technical Director</span>, Walt Disney Animation Studios</span><span class="meta">Jul 2019 – Aug 2019 · Burbank, CA</span></div>
+      <ul><li>Wrote Python and Bash scripts to automate shot setup and repetitive pipeline tasks for artists.</li></ul></div>
+    <div class="job"><div class="job-head"><span><span class="role">Pipeline Technical Director</span>, Encore</span><span class="meta">Dec 2018 – Feb 2019 · Burbank, CA</span></div>
+      <ul><li>Automated asset tracking in ShotGrid and ftrack and integrated SQL databases with internal tools.</li></ul></div>
+    <div class="job"><div class="job-head"><span><span class="role">Render Wrangler</span>, FuseFX</span><span class="meta">Aug 2018 – Dec 2018 · Los Angeles, CA</span></div>
+      <ul><li>Built Python and Bash tools to automate render farm monitoring and job coordination across on-premise, AWS and GCP capacity.</li></ul></div>
+    <div class="job"><div class="job-head"><span><span class="role">Render Wrangler</span>, CoSA VFX</span><span class="meta">Dec 2016 – Aug 2018 · Los Angeles, CA</span></div>
+      <ul><li>Built Python and Bash tools to automate Linux compute node administration and render monitoring.</li></ul></div>
+    <div class="job"><div class="job-head"><span><span class="role">Production Support and Technical Roles</span>, Various Studios</span><span class="meta">2007 – 2016 · Los Angeles, CA</span></div></div>
+  </div>
+
+  <h2>Education and Training</h2>
+  <p>California State University, Northridge · Art, Animation · 2010 – 2012</p>
+  <p>College of the Canyons · Associate of Arts, Animation · 2007 – 2010</p>
+  <p>Codecademy · Full-Stack Engineer career path · In progress</p>
+</body>
+</html>
