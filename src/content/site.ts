@@ -13,7 +13,7 @@ import type {
 export const profile: Profile = {
   name: 'Sreyeesh Garimella',
   title: 'Full-Stack Developer',
-  location: 'Oregon',
+  location: 'Newberg, OR',
   email: 'toucan.sg@gmail.com',
   github: { label: 'github.com/Sreyeesh', href: 'https://github.com/Sreyeesh' },
   linkedin: { label: 'LinkedIn', href: 'https://www.linkedin.com/in/sreyeeshgarimella/' },
