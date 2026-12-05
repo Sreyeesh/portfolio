@@ -169,17 +169,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    role: 'Care Coordinator',
-    company: 'Essential Services LLC',
-    location: 'McMinnville, OR',
-    start: 'Sep 2026',
-    category: 'other',
-    highlights: [
-      'Coordinate services between clients, case managers and up to 20 direct support staff.',
-      'Keep client and staff records current in Monday.com and route issues to Operations, Payroll, HR and Compliance.',
-    ],
-  },
-  {
     role: 'Production Show Technician (In-Game Cinematics)',
     company: 'Blizzard Entertainment',
     location: 'Remote',
