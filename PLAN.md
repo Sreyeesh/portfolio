@@ -77,6 +77,7 @@ Built in from the start, checked by hand and by CI.
 - [x] Open Graph tags and preview image
 - [ ] Open Graph preview check (LinkedIn Post Inspector)
 - [x] Custom domain toucan.ee, HTTPS enforced
+- [x] Move to sreyeeshgarimella.com, toucan.ee redirects there
 - [ ] Final content check: no em dashes, links work
 
 ## Phase 7: After launch

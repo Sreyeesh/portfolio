@@ -8,7 +8,7 @@ I'm a self-taught developer: I want to learn properly while using AI. My daily e
 
 - **`learn` issues:** I write the code. Explain the concept first (plain language, then the smallest example), then review my changes with `git diff` when I say "review": what's good, what to fix, and why. After two hints, show the solution and explain it line by line. I run git, `gh` and Docker myself; give me the command and a one-line why. Suggest one VS Code and one Linux/CLI skill that fits the task.
 - **`ai-build` issues:** Claude builds on `dev`, then explains each new or changed file, highlighting the TypeScript concepts. Show each command before running it.
-- Work on `dev`; `main` is live on toucan.ee. Only commit or push when I ask.
+- Work on `dev`; `main` is live on sreyeeshgarimella.com. Only commit or push when I ask.
 - I know React well; TypeScript syntax is what I'm here to learn.
 - Project setup (issues, board, milestones, Slack updates) is Claude's job, following `SPRINTS.md`. Show every Slack message before posting; only post to `#toucan-site`.
 - "review" means: run `git diff`, then give feedback as what's good, what to fix, and why.
@@ -31,7 +31,7 @@ I'm a self-taught developer: I want to learn properly while using AI. My daily e
 - Tailwind CSS (chosen for hireability in freelance and job listings, and speed)
 - Vitest + React Testing Library
 - GitHub Actions: lint, test, build, deploy
-- GitHub Pages, then custom domain toucan.ee
+- GitHub Pages, then custom domain sreyeeshgarimella.com
 
 ## Commands (all in Docker via compose.yaml, nothing installed on the host)
 
@@ -45,7 +45,7 @@ I'm a self-taught developer: I want to learn properly while using AI. My daily e
 ## Deploy
 
 - Push to `main`: GitHub Actions (`.github/workflows/ci.yml`) runs lint, tests, build and Lighthouse CI (`lighthouserc.json`: performance 90+, others 95+), then deploys to GitHub Pages.
-- Live at https://toucan.ee (custom domain in the repo's Pages settings, HTTPS enforced; DNS at Elkdata points to GitHub Pages). sreyeesh.github.io/portfolio redirects there.
+- Live at https://sreyeeshgarimella.com (custom domain in the repo's Pages settings, HTTPS enforced; DNS at Cloudflare, every record DNS only, points to GitHub Pages). toucan.ee, the old address, redirects to the same page here through the `Sreyeesh/toucan-ee-redirect` Pages site, and its DNS stays at Elkdata because it also carries email.
 - Page titles and descriptions live in `src/content/pages.ts`. `vite.config.ts` reads it to write one HTML file per page with link-preview tags, plus `sitemap.xml` and `robots.txt`.
 - If a deploy fails for GitHub-side reasons, start a fresh run: `gh workflow run ci.yml --ref main`.
 

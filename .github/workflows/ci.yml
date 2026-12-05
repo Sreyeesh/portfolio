@@ -1,5 +1,5 @@
 # Runs on every push and pull request: lint, test, build, Lighthouse.
-# On pushes to main, also deploys the site to GitHub Pages at https://toucan.ee.
+# On pushes to main, also deploys the site to GitHub Pages at https://sreyeeshgarimella.com.
 # Docs: https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
 name: CI
 

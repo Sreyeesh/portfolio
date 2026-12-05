@@ -107,7 +107,7 @@ export const services: Service[] = [
     ],
     proof: [
       { label: 'opera.ee', to: '/projects#opera-ee' },
-      { label: 'toucan.ee', to: '/projects#portfolio' },
+      { label: 'sreyeeshgarimella.com', to: '/projects#portfolio' },
     ],
   },
   {
