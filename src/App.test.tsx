@@ -177,9 +177,9 @@ describe('home page', () => {
 
     expect(dot('ToucanTutoring')).toHaveAttribute('aria-current', 'true')
 
-    await user.click(dot('toucan.ee'))
-    expect(dot('toucan.ee')).toHaveAttribute('aria-current', 'true')
-    expect(within(section).getByText('Project 3 of 3: toucan.ee')).toBeInTheDocument()
+    await user.click(dot('sreyeeshgarimella.com'))
+    expect(dot('sreyeeshgarimella.com')).toHaveAttribute('aria-current', 'true')
+    expect(within(section).getByText('Project 3 of 3: sreyeeshgarimella.com')).toBeInTheDocument()
   })
 
   it('shows the career timeline with both eras', () => {

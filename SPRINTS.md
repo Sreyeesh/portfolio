@@ -1,6 +1,6 @@
 # Sprints
 
-How work on toucan.ee is planned, built and shipped.
+How work on sreyeeshgarimella.com is planned, built and shipped.
 
 - **Backlog and board:** [toucan.ee project board](https://github.com/users/Sreyeesh/projects/43)
 - **Issues:** [github.com/Sreyeesh/portfolio/issues](https://github.com/Sreyeesh/portfolio/issues)
@@ -67,11 +67,11 @@ Type labels: `feature`, `content`, `bug`, `chore`. Ideas added during review car
 | **Sprint** | Planned for this sprint | Picked at sprint planning |
 | **In Progress** | Being worked on | Work starts (only 1 or 2 at a time) |
 | **Review** | Pull request open | PR from `dev` to `main` is opened |
-| **Done** | Live on toucan.ee | PR is merged and the deploy succeeded |
+| **Done** | Live on sreyeeshgarimella.com | PR is merged and the deploy succeeded |
 
 ## Branches and releases
 
-- Work happens on `dev`. `main` is what is live on toucan.ee.
+- Work happens on `dev`. `main` is what is live on sreyeeshgarimella.com.
 - To ship: open a pull request from `dev` to `main`. CI runs lint, tests, build and Lighthouse.
 - Merging to `main` deploys to GitHub Pages automatically.
 - If a deploy fails for GitHub-side reasons, start a fresh run: `gh workflow run ci.yml --ref main`.
