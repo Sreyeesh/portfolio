@@ -162,6 +162,15 @@ describe('home page', () => {
     expect(h1).toHaveTextContent(profile.name)
   })
 
+  it('shows my photo in the hero, with alt text and a sharp version for high-density screens', () => {
+    renderRoute('/')
+    // Found through its h1: jsdom has no CSS, so it names the hero region
+    // "SreyeeshGarimella" (no space between the two block lines).
+    const hero = screen.getByRole('heading', { level: 1 }).closest('section')!
+    const photo = within(hero).getByRole('img', { name: profile.photo.alt })
+    expect(photo).toHaveAttribute('srcset', expect.stringContaining('800w'))
+  })
+
   it('shows each project as a card linking to its section on the Projects page', () => {
     renderRoute('/')
     const section = screen.getByRole('region', { name: 'Selected projects' })

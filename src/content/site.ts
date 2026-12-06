@@ -9,10 +9,19 @@ import type {
   Service,
   Talk,
 } from './types'
+import photo400 from '../assets/photos/pycon-400.webp'
+import photo800 from '../assets/photos/pycon-800.webp'
 
 export const profile: Profile = {
   name: 'Sreyeesh Garimella',
   title: 'Full-Stack Developer',
+  photo: {
+    sources: [
+      { src: photo400, width: 400 },
+      { src: photo800, width: 800 },
+    ],
+    alt: 'Sreyeesh Garimella speaking on stage at PyCon Estonia 2025',
+  },
   location: 'Newberg, OR',
   email: 'toucan.sg@gmail.com',
   github: { label: 'github.com/Sreyeesh', href: 'https://github.com/Sreyeesh' },
