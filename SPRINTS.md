@@ -53,7 +53,7 @@ I am a self-taught developer and want to learn properly while using AI. Each iss
 | Label | Who | How |
 |---|---|---|
 | `learn` | **Me**, in VS Code | Claude explains the concept first, I write the code, then ask for a review (`git diff`). After two hints Claude may show the solution and explain it line by line. I run git, `gh` and Docker commands myself. Each issue lists one VS Code skill and one Linux/CLI skill to practice. |
-| `ai-build` | **Claude** | Claude builds it on `dev`, then walks me through what changed and why. I review and approve. Claude shows each command it runs with a short explanation. |
+| `ai-build` | **Claude** | Claude builds it on a feature branch, then walks me through what changed and why. I review and approve. Claude shows each command it runs with a short explanation. |
 
 Issues with neither label are content or testing work that only I can do (writing, resume, manual accessibility checks).
 
@@ -66,13 +66,25 @@ Type labels: `feature`, `content`, `bug`, `chore`. Ideas added during review car
 | **Backlog** | Not planned yet | Issue is created |
 | **Sprint** | Planned for this sprint | Picked at sprint planning |
 | **In Progress** | Being worked on | Work starts (only 1 or 2 at a time) |
-| **Review** | Pull request open | PR from `dev` to `main` is opened |
+| **Review** | Pull request open | PR from the feature branch into `dev` is opened |
 | **Done** | Live on sreyeeshgarimella.com | PR is merged and the deploy succeeded |
 
 ## Branches and releases
 
-- Work happens on `dev`. `main` is what is live on sreyeeshgarimella.com.
-- To ship: open a pull request from `dev` to `main`. CI runs lint, tests, build and Lighthouse.
+Feature branches off `dev`, a simplified version of [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow) with `dev` as the integration branch:
+
+```
+feat/hero-photo ──PR──▶ dev ──PR──▶ main ──▶ sreyeeshgarimella.com
+```
+
+- Never commit directly to `dev` or `main`. `main` is what is live on sreyeeshgarimella.com.
+- One short branch per issue, made from an up-to-date `dev`, named by type: `feat/…`, `fix/…`, `content/…`, `chore/…` (e.g. `feat/hero-photo`).
+  ```
+  git switch dev && git pull
+  git switch -c feat/hero-photo
+  ```
+- When the issue is done: push the branch and open a pull request into `dev`. CI runs lint, tests, build and Lighthouse on it. Merge, then delete the branch.
+- To ship: open a pull request from `dev` to `main`.
 - Merging to `main` deploys to GitHub Pages automatically.
 - If a deploy fails for GitHub-side reasons, start a fresh run: `gh workflow run ci.yml --ref main`.
 

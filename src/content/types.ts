@@ -11,9 +11,25 @@ export type SkillGroup = {
   items: string[]
 }
 
+/** One file of a responsive photo, with its width in pixels. */
+export type PhotoSource = {
+  src: string
+  width: number
+}
+
+/** A square photo in several sizes, so each screen downloads only what it needs. */
+export type Photo = {
+  /** Smallest first. All files must be square. */
+  sources: PhotoSource[]
+  /** Read by screen readers, and shown if the image fails to load. */
+  alt: string
+}
+
 export type Profile = {
   name: string
   title: string
+  /** Shown next to the name at the top of the home page. */
+  photo: Photo
   location: string
   email: string
   github: Link
