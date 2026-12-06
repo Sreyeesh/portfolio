@@ -3,14 +3,14 @@
 Paste into Upwork by hand. **1:1 with LinkedIn and the site:** every line here is copied from
 `docs/linkedin.md` (title, overview, experience) or from the site content (`src/content/site.ts` services,
 `src/content/projects.yml` projects). When one of those changes, change this file the same way.
-Only differences, both forced by Upwork: the title is cut at 70 characters, and the overview has no link
-(Upwork does not allow contact details or outside links there; links go in Portfolio items).
+No differences: the LinkedIn headline was shortened to fit Upwork's 70-character title, and the
+LinkedIn About has no link because Upwork does not allow one in the overview.
 
 TO FILL IN MYSELF: fixed prices for the Project Catalog offers.
 
 ## Title (70 characters max)
 
-Same as the LinkedIn headline, up to Upwork's limit:
+Same as the LinkedIn headline:
 
 Full-Stack Developer | Python, Django, React, TypeScript, PostgreSQL
 
@@ -40,11 +40,11 @@ Open to full-time roles and freelance projects. US citizen, no sponsorship neede
 
 ## Skills (15, in this order)
 
-Same order as LinkedIn's top skills, then the site's skill list:
+Same 15, same order, as the LinkedIn Skills section:
 
 Python · Django · React · TypeScript · PostgreSQL · Django REST Framework · JavaScript · Node.js · REST APIs · MySQL · Docker · GitHub Actions · GitLab CI/CD · AWS · Playwright
 
-## Portfolio (one project each, text from the site's Projects page)
+## Portfolio (the same 4 items as LinkedIn Featured and Projects)
 
 ### ToucanTutoring
 - **Role:** Designed, built and run it end to end.
@@ -77,6 +77,12 @@ Python · Django · React · TypeScript · PostgreSQL · Django REST Framework �
   - GitHub Actions runs lint, tests and build, then deploys to GitHub Pages.
 - **Skills:** React, TypeScript, Vite, Tailwind CSS, Vitest, React Testing Library, GitHub Actions, GitHub Pages
 - **Links:** https://sreyeeshgarimella.com and https://github.com/Sreyeesh/portfolio
+
+### PyCon Estonia 2025: Python in the Film Industry
+- **Role:** Speaker.
+- **Description:** My talk at PyCon Estonia 2025, Python in the Film Industry.
+- **Skills:** Python
+- **Link:** https://www.youtube.com/watch?v=D588wFHuzZo
 
 ## Project Catalog (the site's four Services, same titles and deliverables)
 

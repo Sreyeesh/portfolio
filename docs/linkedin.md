@@ -3,12 +3,14 @@
 Paste into LinkedIn by hand. Source of truth is `docs/resume/resume.html`: when a fact changes there, change it here too.
 Rules: only things I actually did, no em dashes, no mentoring or coaching. Target: full-stack roles.
 Built from my LinkedIn export of December 2026, cleaned up and aligned with the resume.
+**1:1 with `docs/upwork.md`:** headline, About, skills, projects, services, experience, education,
+certifications and languages are word for word the same on LinkedIn and Upwork.
 
 ## Intro (the box at the top)
 
-**Headline** (220 characters max):
+**Headline** (same as the Upwork title, which has a 70-character limit):
 
-Full-Stack Developer | Python, Django, React, TypeScript, PostgreSQL | Docker, CI/CD, AWS | US citizen
+Full-Stack Developer | Python, Django, React, TypeScript, PostgreSQL
 
 **Location:** Portland, Oregon Metropolitan Area (keep as is)
 
@@ -18,11 +20,11 @@ Full-Stack Developer | Python, Django, React, TypeScript, PostgreSQL | Docker, C
 - **Address:** remove the street address. City and state in the intro is enough, and it is visible to connections.
 - Keep phone and email as they are.
 
-## Top skills (pick 5, in this order)
+## Skills (the same 15 as Upwork, in this order)
 
-Python · Django · React · TypeScript · PostgreSQL
+Python · Django · React · TypeScript · PostgreSQL · Django REST Framework · JavaScript · Node.js · REST APIs · MySQL · Docker · GitHub Actions · GitLab CI/CD · AWS · Playwright
 
-Also add to the Skills section (all used for real work): Django REST Framework, Flask, Node.js, REST APIs, MySQL, JavaScript, SQL, Bash, Docker, Docker Compose, GitHub Actions, GitLab CI/CD, Ansible, Terraform, AWS, Google Cloud Platform (GCP), CloudFormation, Linux, Grafana, ELK Stack, Pytest, Vitest, React Testing Library, Playwright, Postman, Git, Jira, Confluence.
+Pin the first five as **Top skills**. Remove any other skills so the list matches Upwork.
 
 ## About
 
@@ -37,13 +39,64 @@ Before software, I spent 15 years in animation, VFX and games at studios includi
 I learned all of it on the job. I do the work by hand until I understand it, then I automate it. I develop daily with Claude Code and review every AI-generated change before it ships.
 
 Open to full-time roles and freelance projects. US citizen, no sponsorship needed.
-Portfolio: https://sreyeeshgarimella.com
 
-## Featured
+## Featured and Projects (the same 4 items as the Upwork Portfolio)
 
-- sreyeeshgarimella.com (portfolio)
-- ToucanTutoring demo: https://youtu.be/PWiBo8uNvcA
-- PyCon Estonia 2025 talk, Python in the Film Industry: https://www.youtube.com/watch?v=D588wFHuzZo
+Add each to **Featured** as a link, and to the **Projects** section with this title, role and description.
+
+### ToucanTutoring
+- **Role:** Designed, built and run it end to end.
+- **Link:** https://youtu.be/PWiBo8uNvcA (demo video)
+- **Description:**
+
+My own work management tool, like a self-built Monday.com. It replaced a Notion and spreadsheet setup with one app where I track work, hours, budgets and invoices.
+
+- Generates client invoice PDFs from session data, with amounts calculated server-side rather than in the browser.
+- Warns about duplicate sessions to prevent double billing.
+- API secured with DRF token and Django session authentication, with admin operations restricted to staff accounts.
+- Tested with the Django test runner, Vitest and React Testing Library.
+- GitHub Actions CI runs linting, tests, migration checks and builds on every change.
+- Deployed with Docker Compose, with separate development and production stacks.
+- Secrets and backups encrypted with age, with restore drills to confirm backups work.
+
+### opera.ee
+- **Role:** Senior full-stack developer (contract) on the Thorgate team.
+- **Link:** https://www.opera.ee
+- **Description:**
+
+The Estonian National Opera's live website and ticketing platform. I contributed features as a contract developer at Thorgate.
+
+- Contributed to the online intermission pre-order system, letting guests reserve refreshments ahead of time with Estonian bank payments.
+- Integrated external ticketing and payment provider APIs, including Koobin, into the platform's REST API layer within the existing PostgreSQL data model, replacing a multi-redirect booking flow with seat previews and multi-performance booking.
+- Tested the ticketing and payment integration with Playwright and Postman.
+- Fixed a Python and Ansible version conflict that was breaking the deployment pipeline.
+
+### sreyeeshgarimella.com
+- **Role:** Designed and built it.
+- **Links:** https://sreyeeshgarimella.com and https://github.com/Sreyeesh/portfolio
+- **Description:**
+
+My portfolio and CV site, built as a typed, tested and accessible React app.
+
+- All content comes from one typed data file, so a missing field fails the build.
+- Mobile first and built to WCAG 2.2 AA, with automated accessibility tests.
+- GitHub Actions runs lint, tests and build, then deploys to GitHub Pages.
+
+### PyCon Estonia 2025: Python in the Film Industry
+- **Role:** Speaker.
+- **Link:** https://www.youtube.com/watch?v=D588wFHuzZo
+- **Description:**
+
+My talk at PyCon Estonia 2025, Python in the Film Industry.
+
+## Services (the same 4 as the Upwork Project Catalog and the site's Services page)
+
+Add in LinkedIn's **Services** section (Open to, then Providing services), each with its description.
+
+1. **Replace spreadsheets with an app:** Turn a manual workflow in spreadsheets, Notion or email into one app that does the tracking and calculations for you.
+2. **Full-stack web apps:** Custom web applications with a Django or Node.js backend and a React front end, from first version to production.
+3. **CI/CD and deployment:** Set up automated testing and deployment so every change is checked and shipped the same way.
+4. **Automation and Python tools:** Scripts and internal tools that remove repetitive manual work, built on 15 years of pipeline tooling in VFX and games.
 
 ## Experience
 
@@ -148,8 +201,11 @@ Remove the second "California State University, Northridge · Art/Art Studies, G
 
 ## Licenses and certifications
 
-Keep the existing five, and add:
-
+- Build Front End Web Apps from Scratch
+- Introduction to Python 3 Programming
+- Front End web development basics with React.js
+- Programming with Python
+- Introduction to CSS Training
 - Codecademy · Full-Stack Engineer career path · In progress
 
 ## Languages
