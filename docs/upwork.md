@@ -5,7 +5,7 @@ instead of employers: clients buy a result, so lead with the problem I solve, th
 Rules: only things I actually did, no em dashes, no mentoring or coaching.
 Upwork does not allow contact details (email, phone, outside links) in the overview: links go in Portfolio items.
 
-TO FILL IN MYSELF: hourly rate, and fixed prices for the Project Catalog offers.
+TO FILL IN MYSELF: fixed prices for the Project Catalog offers.
 
 ## Title (70 characters max)
 
@@ -13,7 +13,7 @@ Full-Stack Developer: Django & React Apps That Replace Spreadsheets
 
 ## Hourly rate
 
-TO FILL IN. Tip: look at the profiles of 5 to 10 Upwork freelancers with a similar stack (Django, React, PostgreSQL) and similar years of experience, then set mine in that range. It can be raised later.
+$75 per hour. Upwork shows clients this rate; its service fee comes out of what I receive.
 
 ## Overview
 
