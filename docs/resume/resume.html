@@ -68,10 +68,10 @@
 
   <h2>Summary</h2>
   <p>
-    Self-taught full-stack developer who builds web applications in Python/Django and React/TypeScript,
-    then ships and runs them with Docker, CI/CD and Linux. Built and run ToucanTutoring, a production work
-    management and billing app, and contributed ticketing and payment features to opera.ee, the Estonian
-    National Opera’s live platform. Before that, 15 years in animation, VFX and games studios, including
+    Self-taught full-stack developer who builds production web applications end to end, from PostgreSQL
+    and Django REST APIs to React and TypeScript front ends, then ships and runs them with Docker, CI/CD
+    and Linux. Built and run ToucanTutoring, a production work management and billing app, and built
+    ticketing and payment features for opera.ee, the Estonian National Opera’s live platform. Before that, 15 years in animation, VFX and games studios, including
     Blizzard Entertainment, Walt Disney Animation Studios and Boulder Media, writing Python tools that removed
     manual work for artists and production teams, plus DevOps engineering on a regulated internet voting
     platform. I test a workflow by hand first, then build the tool that automates it.
@@ -95,16 +95,14 @@
       <span class="meta">Jul 2022 – Present · Remote</span>
     </div>
     <ul>
-      <li>Built and run ToucanTutoring, a work management and billing web app with a Django REST Framework API, React front end and PostgreSQL database.</li>
+      <li>Designed, built and deployed ToucanTutoring end to end, a work management and billing web app with a PostgreSQL database, Django REST Framework API and React front end, and run it in production.</li>
       <li>Replaced a Notion and spreadsheet billing workflow with one app that tracks client sessions, budgets and invoices.</li>
       <li>Generated client invoice PDFs from session data, with amounts calculated server-side rather than in the browser, and added duplicate-session warnings to prevent double billing.</li>
       <li>Secured the API with DRF token and Django session authentication, restricting admin operations to staff accounts.</li>
-      <li>Tested with the Django test runner, Vitest and React Testing Library, and reviewed every pull request before release.</li>
+      <li>Wrote automated tests with the Django test runner, Vitest and React Testing Library, and reviewed every pull request before release.</li>
       <li>Set up GitHub Actions CI to run linting, tests, migration checks and builds on every change; deployed with Docker Compose using separate development and production stacks.</li>
       <li>Encrypted secrets and backups with age, and ran restore drills to confirm backups actually work.</li>
       <li>Built Node.js backend services and Python automation tools for animation and VFX clients.</li>
-      <li>Tested client game projects manually and with Playwright, Selenium and Postman, tracking defects in Jira.</li>
-      <li>Mentored contributors across 100+ game development teams from 2023 to 2026 on Git workflow, Unreal Engine and production practices.</li>
       <li>Develop daily with Claude Code, reviewing every AI-generated change before it ships.</li>
     </ul>
   </div>
@@ -115,10 +113,10 @@
       <span class="meta">Mar 2026 – Apr 2026 · Tallinn, Estonia</span>
     </div>
     <ul>
-      <li>Built features for opera.ee, the Estonian National Opera’s live website and ticketing platform, using Python/Django, REST APIs and React with TypeScript.</li>
+      <li>Built front-end and back-end features in the existing production codebase of opera.ee, the Estonian National Opera’s live website and ticketing platform, using Python/Django, REST APIs and React with TypeScript.</li>
       <li>Contributed to the online intermission pre-order system, letting guests reserve refreshments ahead of time with Estonian bank payments.</li>
-      <li>Supported the rollout of the Koobin ticketing integration, replacing a multi-redirect booking flow with seat previews and multi-performance booking.</li>
-      <li>Tested the ticketing and payment integration with Playwright and Postman, tracking defects in Jira.</li>
+      <li>Supported the rollout of the Koobin third-party ticketing integration, replacing a multi-redirect booking flow with seat previews and multi-performance booking.</li>
+      <li>Tested the ticketing and payment integration end to end with Playwright and at the API level with Postman, tracking defects in Jira.</li>
       <li>Shipped releases through GitLab CI/CD with Docker executors and Ansible deployments to test and production.</li>
       <li>Fixed a Python and Ansible version conflict that was breaking the deployment pipeline, restoring the release path.</li>
       <li>Delivered in Agile Scrum sprints with code review, Jira and Confluence.</li>
@@ -151,6 +149,9 @@
       <li>GitHub Actions runs lint, tests, build and Lighthouse CI on every pull request, then deploys to GitHub Pages.</li>
     </ul>
   </div>
+
+  <h2>Talks</h2>
+  <p>PyCon Estonia 2025 · Python in the Film Industry</p>
 
   <h2>Earlier Experience: Animation, VFX and Games</h2>
   <p><em>Contract roles, as is standard in studio production. Python and Bash tool-building in every role.</em></p>

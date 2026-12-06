@@ -9,17 +9,26 @@ import type {
   Service,
   Talk,
 } from './types'
+import photo400 from '../assets/photos/pycon-400.webp'
+import photo800 from '../assets/photos/pycon-800.webp'
 
 export const profile: Profile = {
   name: 'Sreyeesh Garimella',
   title: 'Full-Stack Developer',
+  photo: {
+    sources: [
+      { src: photo400, width: 400 },
+      { src: photo800, width: 800 },
+    ],
+    alt: 'Sreyeesh Garimella speaking on stage at PyCon Estonia 2025',
+  },
   location: 'Newberg, OR',
   email: 'toucan.sg@gmail.com',
   github: { label: 'github.com/Sreyeesh', href: 'https://github.com/Sreyeesh' },
   linkedin: { label: 'LinkedIn', href: 'https://www.linkedin.com/in/sreyeeshgarimella/' },
   imdb: { label: 'Film and games credits on IMDb', href: 'https://www.imdb.com/name/nm4803281/' },
   workAuthorization: 'US citizen, no sponsorship needed',
-  tagline: 'I help people understand technology through development.',
+  tagline: 'I build web apps in Python/Django and React/TypeScript, then ship and run them.',
   summary: [
     'Self-taught full-stack developer. I built and run ToucanTutoring, my own work management tool, and contributed ticketing and payment features to opera.ee, the Estonian National Opera’s live platform.',
     'Before that, I spent 15 years in animation, VFX and games studios, including Blizzard Entertainment, Walt Disney Animation Studios and Boulder Media, writing Python tools that removed manual work for artists and production teams. I also worked as a DevOps engineer on a regulated internet voting platform.',
@@ -132,11 +141,9 @@ export const jobs: Job[] = [
     start: 'Jul 2022',
     category: 'software',
     highlights: [
-      'Built and run ToucanTutoring, my own work management tool, with a Django REST Framework API, React front end and PostgreSQL database.',
+      'Designed, built and deployed ToucanTutoring end to end, my own work management tool, with a PostgreSQL database, Django REST Framework API and React front end, and run it in production.',
       'Set up GitHub Actions CI to run linting, tests, migration checks and builds on every change.',
       'Built Node.js backend services and Python automation tools for animation and VFX clients.',
-      'Tested client game projects manually and with Playwright, Selenium and Postman, tracking defects in Jira.',
-      'Mentored contributors across 100+ game development teams from 2023 to 2026 on Git workflow, Unreal Engine and production practices.',
       'Develop daily with Claude Code, reviewing every AI-generated change before it ships.',
     ],
   },
@@ -148,7 +155,7 @@ export const jobs: Job[] = [
     end: 'Apr 2026',
     category: 'software',
     highlights: [
-      'Built features for opera.ee, the Estonian National Opera’s live website and ticketing platform, using Python/Django, REST APIs and React with TypeScript.',
+      'Built front-end and back-end features in the existing production codebase of opera.ee, the Estonian National Opera’s live website and ticketing platform, using Python/Django, REST APIs and React with TypeScript.',
       'Shipped releases through GitLab CI/CD with Docker executors and Ansible deployments to test and production.',
       'Delivered in Agile Scrum sprints with code review, Jira and Confluence.',
     ],
@@ -275,8 +282,13 @@ export const glance: GlanceTile[] = [
     tone: 'inverse',
     to: '/experience#studio-heading',
   },
-  { value: 'Since 2022', label: 'building full-stack web apps', size: 'small' },
-  { value: '100+', label: 'game development teams mentored', size: 'small', tone: 'accent' },
+  { value: 'Since 2022', label: 'building full-stack web apps', size: 'small', tone: 'accent' },
+  {
+    value: 'DevOps',
+    label: 'on a regulated internet voting platform',
+    size: 'small',
+    to: '/experience#software-heading',
+  },
   {
     value: 'PyCon',
     label: 'Estonia 2025 speaker',
