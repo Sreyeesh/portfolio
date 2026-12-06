@@ -28,15 +28,13 @@ Pin the first five as **Top skills**. Remove any other skills so the list matche
 
 ## About
 
-I build production web applications end to end: PostgreSQL and Django REST APIs on the back end, React and TypeScript on the front end, shipped with Docker and CI/CD.
+I build production web applications end to end: Django REST APIs and PostgreSQL on the back end, React and TypeScript on the front end, shipped with Docker and CI/CD.
 
-I built and run ToucanTutoring, my own work management and billing app. It replaced a Notion and spreadsheet workflow with one app that tracks sessions, budgets and invoices, generates invoice PDFs with amounts calculated server-side, and warns about duplicate sessions to prevent double billing. It is tested with the Django test runner, Vitest and React Testing Library, and runs on Docker with GitHub Actions CI, encrypted backups and tested restores.
+I built and run ToucanTutoring, my own work management and billing app. It tracks sessions, budgets and invoices, generates invoice PDFs server-side and warns about duplicate sessions to prevent double billing. It is tested with the Django test runner and Vitest, and runs on Docker with GitHub Actions CI.
 
-As a contract developer at Thorgate, I built full-stack features for the Estonian National Opera's live ticketing and payments platform, and integrated external ticketing and payment provider APIs into its REST API layer.
+As a contract developer at Thorgate, I built full-stack features for the Estonian National Opera's ticketing and payments platform.
 
-Before software, I spent 15 years in animation, VFX and games at studios including Blizzard Entertainment, Walt Disney Animation Studios, Boulder Media and FuseFX, writing Python and Bash tools that removed manual work and running Linux render fleets across on-premise and cloud capacity. I also worked as a DevOps engineer on a regulated internet voting platform.
-
-I learned all of it on the job. I do the work by hand until I understand it, then I automate it. I develop daily with Claude Code and review every AI-generated change before it ships.
+Before software, I spent 15 years in animation, VFX and games at Blizzard Entertainment, Walt Disney Animation Studios, Boulder Media and FuseFX, writing Python and Bash tools and running Linux render fleets. I also worked as a DevOps engineer on a regulated internet voting platform.
 
 Open to full-time roles and freelance projects. US citizen, no sponsorship needed.
 
@@ -133,12 +131,12 @@ Skills: Django · React · TypeScript · PostgreSQL · Playwright · GitLab CI/C
 ### DevOps Engineer · Smartmatic-Cybernetica Centre of Excellence for Internet Voting
 Jan 2024 to Aug 2024 · Tartu, Estonia
 
-- Built and maintained GitLab CI pipelines for automated build, test and deployment, cutting manual deployment steps.
-- Automated configuration and deployments with Ansible playbooks and Bash scripts, reducing configuration drift.
+- Built and maintained GitLab CI pipelines for automated build, test and deployment.
+- Automated configuration and deployments with Ansible playbooks and Bash scripts.
 - Containerized services with Docker to keep test and production environments consistent.
-- Managed AWS infrastructure as code with CloudFormation inside a secure, regulated environment, making changes repeatable and auditable.
+- Managed AWS infrastructure as code with CloudFormation inside a secure, regulated environment.
 - Monitored services with Grafana and traced incidents to root cause with the ELK Stack.
-- Reviewed infrastructure, deployment and automation changes before release, under formal change control and security controls.
+- Reviewed infrastructure and deployment changes under formal change control before release.
 
 Skills: GitLab CI/CD · Ansible · Docker · AWS · CloudFormation · Grafana · ELK Stack
 
@@ -149,15 +147,12 @@ Title fix: remove the repeated " — Blizzard Entertainment" (it also has an em 
 
 - Built Python and Bash tools for job triage, monitoring and automation across Deadline and Tractor render queues, cutting manual triage time.
 - Administered a distributed Linux compute environment across cloud and on-premise infrastructure, optimizing cloud usage to reduce rendering costs.
-- Triaged job and pipeline failures as first-line responder under tight deadlines, keeping cinematic production on schedule.
 
 ### Render Wrangler · Boulder Media
 Nov 2019 to Jan 2021 · County Dublin, Ireland
 
-- Owned availability and monitoring of a 200+ node Linux render fleet across physical machines, virtual machines and cloud, using Grafana to track fleet health.
-- Wrote Python and Bash tools for fleet automation, job scheduling and reporting, cutting manual scheduling work.
+- Wrote Python and Bash tools for fleet automation, job scheduling and reporting across a 200+ node Linux render fleet.
 - Optimized cloud burst capacity to reduce rendering costs during peak production.
-- Turned repeat incidents into preventive fixes by reporting failure patterns to the technical team.
 
 ### Assistant Technical Director · Walt Disney Animation Studios
 Jul 2019 to Aug 2019 · Burbank, California
