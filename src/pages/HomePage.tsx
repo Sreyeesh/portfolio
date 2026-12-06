@@ -2,6 +2,7 @@ import { BentoGrid } from '../components/BentoGrid'
 import { buttonStyles } from '../components/buttonStyles'
 import { TransitionLink } from '../components/TransitionLink'
 import { CareerTimeline } from '../components/CareerTimeline'
+import { ProfilePhoto } from '../components/ProfilePhoto'
 import { ProjectCarousel } from '../components/ProjectCarousel'
 import { Section } from '../components/Section'
 import { SkillGroups } from '../components/SkillGroups'
@@ -20,24 +21,32 @@ export function HomePage() {
   return (
     <>
       <section aria-labelledby="intro-heading" className="pb-20 sm:pb-32">
-        <h1
-          id="intro-heading"
-          className="text-[clamp(2.75rem,9vw,5.5rem)] leading-[0.95] font-extrabold tracking-tight [font-stretch:125%]"
-        >
-          {profile.name.split(' ').map((word) => (
-            // The trailing space keeps the words apart for screen readers and
-            // search engines; `block` puts each word on its own line visually.
-            <span key={word} className="block">
-              {word}{' '}
-            </span>
-          ))}
-        </h1>
-        <p className="mt-4 text-xl font-semibold tracking-wide text-muted uppercase">
-          {profile.title}
-        </p>
-        <p className="mt-6 max-w-[38rem] text-2xl font-semibold [font-stretch:112%]">
-          {profile.tagline}
-        </p>
+        {/* Phones: photo above the name. From lg up: name left, photo right.
+            The photo comes after the text in the HTML, so screen readers hear
+            the name first; `order-first` only changes where it is drawn. */}
+        <div className="grid items-center gap-8 lg:grid-cols-[1fr_16rem] lg:gap-12">
+          <div>
+            <h1
+              id="intro-heading"
+              className="text-[clamp(2.75rem,9vw,5.5rem)] leading-[0.95] font-extrabold tracking-tight [font-stretch:125%]"
+            >
+              {profile.name.split(' ').map((word) => (
+                // The trailing space keeps the words apart for screen readers and
+                // search engines; `block` puts each word on its own line visually.
+                <span key={word} className="block">
+                  {word}{' '}
+                </span>
+              ))}
+            </h1>
+            <p className="mt-4 text-xl font-semibold tracking-wide text-muted uppercase">
+              {profile.title}
+            </p>
+            <p className="mt-6 max-w-[38rem] text-2xl font-semibold [font-stretch:112%]">
+              {profile.tagline}
+            </p>
+          </div>
+          <ProfilePhoto photo={profile.photo} className="order-first size-44 lg:order-none lg:size-64" />
+        </div>
 
         <div className="mt-10 max-w-[44rem]">
           <CareerTimeline eras={eras} />
