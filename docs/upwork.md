@@ -1,107 +1,108 @@
 # Upwork profile text
 
-Paste into Upwork by hand. Same facts as `docs/resume/resume.html` and `docs/linkedin.md`, written for clients
-instead of employers: clients buy a result, so lead with the problem I solve, then the proof.
-Rules: only things I actually did, no em dashes, no mentoring or coaching.
-Upwork does not allow contact details (email, phone, outside links) in the overview: links go in Portfolio items.
+Paste into Upwork by hand. **1:1 with LinkedIn and the site:** every line here is copied from
+`docs/linkedin.md` (title, overview, experience) or from the site content (`src/content/site.ts` services,
+`src/content/projects.yml` projects). When one of those changes, change this file the same way.
+Only differences, both forced by Upwork: the title is cut at 70 characters, and the overview has no link
+(Upwork does not allow contact details or outside links there; links go in Portfolio items).
 
 TO FILL IN MYSELF: fixed prices for the Project Catalog offers.
 
 ## Title (70 characters max)
 
-Full-Stack Developer: Django & React Apps That Replace Spreadsheets
+Same as the LinkedIn headline, up to Upwork's limit:
+
+Full-Stack Developer | Python, Django, React, TypeScript, PostgreSQL
 
 ## Hourly rate
 
-$75 per hour. Upwork shows clients this rate; its service fee comes out of what I receive.
+$75 per hour. Upwork's service fee comes out of what I receive.
+
+## Location
+
+Oregon, United States (set it: the profile currently shows "…").
 
 ## Overview
 
-(Only the first two lines show before "more", so they carry the pitch.)
+Same as the LinkedIn About, without the portfolio link:
 
-Still running your business on spreadsheets, Notion or email? I build web apps that replace that manual work with one tool that does the tracking and calculations for you.
+I build production web applications end to end: PostgreSQL and Django REST APIs on the back end, React and TypeScript on the front end, shipped with Docker and CI/CD.
 
-I did exactly that for my own work: ToucanTutoring replaced a Notion and spreadsheet setup with one app that tracks sessions, hours, budgets and invoices, and generates invoice PDFs with amounts calculated on the server. I designed, built and run it in production.
+I built and run ToucanTutoring, my own work management and billing app. It replaced a Notion and spreadsheet workflow with one app that tracks sessions, budgets and invoices, generates invoice PDFs with amounts calculated server-side, and warns about duplicate sessions to prevent double billing. It is tested with the Django test runner, Vitest and React Testing Library, and runs on Docker with GitHub Actions CI, encrypted backups and tested restores.
 
-What I can build for you:
-• Custom web apps with a Django or Node.js back end and a React front end
-• REST APIs and PostgreSQL databases, with login and role-based access
-• Automated tests, CI/CD pipelines and Docker deployments, so every change is checked and shipped the same way
-• Python and Bash automation that removes repetitive work
+As a contract developer at Thorgate, I built full-stack features for opera.ee, the Estonian National Opera's live ticketing and payments platform, and integrated external ticketing and payment provider APIs into its REST API layer.
 
-Experience:
-• Built ticketing and payment features for opera.ee, the Estonian National Opera's live platform, including third-party ticketing and payment API integrations
-• DevOps engineer on a regulated internet voting platform: GitLab CI, Ansible, Docker and AWS
-• 15 years writing Python tools at studios including Blizzard Entertainment, Walt Disney Animation Studios and Boulder Media
+Before software, I spent 15 years in animation, VFX and games at studios including Blizzard Entertainment, Walt Disney Animation Studios, Boulder Media and FuseFX, writing Python and Bash tools that removed manual work and running Linux render fleets across on-premise and cloud capacity. I also worked as a DevOps engineer on a regulated internet voting platform.
 
-How I work: I start with a walkthrough of your current process, then build the app around how your team actually works, with automated tests and documentation your team can follow.
+I learned all of it on the job. I do the work by hand until I understand it, then I automate it. I develop daily with Claude Code and review every AI-generated change before it ships.
 
-US citizen based in Oregon, working in Pacific Time.
+Open to full-time roles and freelance projects. US citizen, no sponsorship needed.
 
-## Skills (up to 15, in this order)
+## Skills (15, in this order)
 
-Python · Django · Django REST Framework · React · TypeScript · JavaScript · PostgreSQL · REST API · Node.js · Docker · GitHub Actions · CI/CD · AWS · Automation · Web Application
+Same order as LinkedIn's top skills, then the site's skill list:
 
-## Portfolio (add each as a project)
+Python · Django · React · TypeScript · PostgreSQL · Django REST Framework · JavaScript · Node.js · REST APIs · MySQL · Docker · GitHub Actions · GitLab CI/CD · AWS · Playwright
 
-### 1. ToucanTutoring: work management and billing app
-- **Role:** Designed, built and run it end to end
-- **Description:** Replaced a Notion and spreadsheet setup with one app that tracks work, hours, budgets and invoices. Generates invoice PDFs with amounts calculated server-side, warns about duplicate sessions to prevent double billing, and restricts admin operations to staff accounts. Tested with the Django test runner, Vitest and React Testing Library; GitHub Actions CI on every change; deployed with Docker Compose.
-- **Skills:** Django REST Framework, React, PostgreSQL, Docker, GitHub Actions
-- **Media:** demo video https://youtu.be/PWiBo8uNvcA (plus 2 or 3 screenshots without real client data)
+## Portfolio (one project each, text from the site's Projects page)
 
-### 2. opera.ee: Estonian National Opera ticketing platform
-- **Role:** Senior full-stack developer (contract, via Thorgate)
-- **Description:** Built front-end and back-end features for the Opera's live website and ticketing platform. Integrated external ticketing and payment provider APIs, including Koobin, replacing a multi-redirect booking flow with seat previews and multi-performance booking. Contributed to the online intermission pre-order system with Estonian bank payments. Tested the integration with Playwright and Postman.
-- **Skills:** Django, React, TypeScript, REST API, Playwright
+### ToucanTutoring
+- **Role:** Designed, built and run it end to end.
+- **Description:** My own work management tool, like a self-built Monday.com. It replaced a Notion and spreadsheet setup with one app where I track work, hours, budgets and invoices.
+  - Generates client invoice PDFs from session data, with amounts calculated server-side rather than in the browser.
+  - Warns about duplicate sessions to prevent double billing.
+  - API secured with DRF token and Django session authentication, with admin operations restricted to staff accounts.
+  - Tested with the Django test runner, Vitest and React Testing Library.
+  - GitHub Actions CI runs linting, tests, migration checks and builds on every change.
+  - Deployed with Docker Compose, with separate development and production stacks.
+  - Secrets and backups encrypted with age, with restore drills to confirm backups work.
+- **Skills:** Django REST Framework, React, JavaScript, PostgreSQL, Docker Compose, GitHub Actions
+- **Media:** demo video https://youtu.be/PWiBo8uNvcA
+
+### opera.ee
+- **Role:** Senior full-stack developer (contract) on the Thorgate team.
+- **Description:** The Estonian National Opera's live website and ticketing platform. I contributed features as a contract developer at Thorgate.
+  - Contributed to the online intermission pre-order system, letting guests reserve refreshments ahead of time with Estonian bank payments.
+  - Integrated external ticketing and payment provider APIs, including Koobin, into the platform's REST API layer within the existing PostgreSQL data model, replacing a multi-redirect booking flow with seat previews and multi-performance booking.
+  - Tested the ticketing and payment integration with Playwright and Postman.
+  - Fixed a Python and Ansible version conflict that was breaking the deployment pipeline.
+- **Skills:** Python, Django, REST APIs, React, TypeScript, Playwright, GitLab CI/CD, Ansible
 - **Link:** https://www.opera.ee
 
-### 3. sreyeeshgarimella.com: portfolio site
-- **Role:** Designed and built it
-- **Description:** A typed, tested and accessible React app. Content is validated at build time, every page has automated accessibility checks, and GitHub Actions runs lint, tests, build and Lighthouse before each deploy.
-- **Skills:** React, TypeScript, Vite, Tailwind CSS, Vitest, GitHub Actions
+### sreyeeshgarimella.com
+- **Role:** Designed and built it.
+- **Description:** My portfolio and CV site, built as a typed, tested and accessible React app.
+  - All content comes from one typed data file, so a missing field fails the build.
+  - Mobile first and built to WCAG 2.2 AA, with automated accessibility tests.
+  - GitHub Actions runs lint, tests and build, then deploys to GitHub Pages.
+- **Skills:** React, TypeScript, Vite, Tailwind CSS, Vitest, React Testing Library, GitHub Actions, GitHub Pages
 - **Links:** https://sreyeeshgarimella.com and https://github.com/Sreyeesh/portfolio
 
-## Project Catalog (fixed-price offers clients can buy directly)
+## Project Catalog (the site's four Services, same titles and deliverables)
 
-Prices: TO FILL IN. Each offer can have three tiers (Starter, Standard, Advanced).
+Prices: TO FILL IN.
 
-1. **I will replace your spreadsheet workflow with a custom web app**
-   Walkthrough of your current process, an app built around how your team works, and reports or PDF exports such as invoices.
-2. **I will set up CI/CD and Docker deployment for your web app**
-   GitHub Actions or GitLab CI pipeline running lint, tests and builds on every change, plus a Docker Compose setup with separate development and production stacks.
-3. **I will automate a repetitive task with Python**
-   A Python or Bash script or small internal tool that removes manual work, with documentation your team can follow.
+1. **Replace spreadsheets with an app**
+   Turn a manual workflow in spreadsheets, Notion or email into one app that does the tracking and calculations for you.
+   Includes: walkthrough of your current process · app built around how your team actually works · reports and PDF exports, such as invoices.
+2. **Full-stack web apps**
+   Custom web applications with a Django or Node.js backend and a React front end, from first version to production.
+   Includes: REST API and PostgreSQL database · React and TypeScript front end · login and role-based access · automated tests.
+3. **CI/CD and deployment**
+   Set up automated testing and deployment so every change is checked and shipped the same way.
+   Includes: GitHub Actions or GitLab CI pipelines · Docker and Docker Compose setup · encrypted secrets and tested backups.
+4. **Automation and Python tools**
+   Scripts and internal tools that remove repetitive manual work, built on 15 years of pipeline tooling in VFX and games.
+   Includes: Python and Bash automation · reporting and monitoring tools · documentation your team can follow.
 
 ## Employment history
 
-Same roles and dates as the resume:
-- Full-Stack Developer, Toucan Studios OÜ / SG Production OÜ (Jul 2022 to Present)
-- Senior Full-Stack Developer (Part-time Contract), Thorgate (Mar 2026 to Apr 2026)
-- DevOps Engineer, Smartmatic-Cybernetica Centre of Excellence for Internet Voting (Jan 2024 to Aug 2024)
-- Production Show Technician (In-Game Cinematics), Blizzard Entertainment (May 2021 to Nov 2021)
-- Render Wrangler, Boulder Media (Nov 2019 to Jan 2021)
-- Assistant Technical Director, Walt Disney Animation Studios (Jul 2019 to Aug 2019)
-- Pipeline Technical Director, Encore (Dec 2018 to Feb 2019)
-- Render Wrangler, FuseFX (Aug 2018 to Dec 2018)
-- Render Wrangler, CoSA VFX (Dec 2016 to Aug 2018)
+Copy each role from the **Experience** section of `docs/linkedin.md` unchanged: same titles, dates and bullets.
 
-## Education and certifications
+## Education, certifications and languages
 
-- California State University, Northridge · Art, Animation · 2010 to 2012
-- College of the Canyons · Associate of Arts, Animation · 2007 to 2010
-- Codecademy · Full-Stack Engineer career path · In progress
+Copy from `docs/linkedin.md` unchanged.
 
-## Languages
+## Before anything else
 
-English (Native or bilingual) · Telugu (Native or bilingual)
-
-## Specialized profiles (optional, up to 2 extra)
-
-Upwork lets me add focused profiles that clients see when they search a category:
-1. **Web development (main profile):** everything above.
-2. **DevOps:** title "DevOps Engineer: CI/CD, Docker, Ansible & AWS", leading with the Smartmatic-Cybernetica and opera.ee pipeline work and the CI/CD Project Catalog offer.
-
-## Video introduction (optional, 60 to 90 seconds)
-
-Who I am, the problem I solve (manual work in spreadsheets), one example (ToucanTutoring), and an invitation to message me.
+Verify your identity (the "Verify your identity" link next to your name). Unverified profiles rank lower and clients trust them less.
