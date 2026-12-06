@@ -45,7 +45,7 @@ export const profile: Profile = {
     },
     {
       name: 'Backend',
-      items: ['Django', 'Django REST Framework', 'Flask', 'Node.js', 'REST APIs', 'PostgreSQL'],
+      items: ['Django', 'Django REST Framework', 'Flask', 'Node.js', 'REST APIs', 'PostgreSQL', 'MySQL'],
     },
     {
       name: 'Testing',
@@ -53,7 +53,7 @@ export const profile: Profile = {
     },
     {
       name: 'DevOps and Cloud',
-      items: ['Docker', 'Docker Compose', 'GitHub Actions', 'GitLab CI/CD', 'Ansible', 'AWS', 'Linux'],
+      items: ['Docker', 'Docker Compose', 'GitHub Actions', 'GitLab CI/CD', 'Ansible', 'Terraform', 'AWS', 'Linux'],
     },
     {
       name: 'Ways of working',
@@ -171,7 +171,7 @@ export const jobs: Job[] = [
       'Built and maintained GitLab CI pipelines for automated build, test and deployment.',
       'Automated configuration and deployments with Ansible playbooks and Bash scripts.',
       'Containerized services with Docker to keep test and production environments consistent.',
-      'Managed AWS infrastructure as code inside a secure, regulated environment.',
+      'Managed AWS infrastructure as code with CloudFormation inside a secure, regulated environment.',
       'Monitored services with Grafana and traced incidents to root cause with the ELK Stack.',
     ],
   },
