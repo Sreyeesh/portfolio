@@ -141,7 +141,7 @@ export const jobs: Job[] = [
     start: 'Jul 2022',
     category: 'software',
     highlights: [
-      'Built and run ToucanTutoring, my own work management tool, with a Django REST Framework API, React front end and PostgreSQL database.',
+      'Designed, built and deployed ToucanTutoring end to end, my own work management tool, with a PostgreSQL database, Django REST Framework API and React front end, and run it in production.',
       'Set up GitHub Actions CI to run linting, tests, migration checks and builds on every change.',
       'Built Node.js backend services and Python automation tools for animation and VFX clients.',
       'Develop daily with Claude Code, reviewing every AI-generated change before it ships.',
@@ -155,7 +155,7 @@ export const jobs: Job[] = [
     end: 'Apr 2026',
     category: 'software',
     highlights: [
-      'Built features for opera.ee, the Estonian National Opera’s live website and ticketing platform, using Python/Django, REST APIs and React with TypeScript.',
+      'Built front-end and back-end features in the existing production codebase of opera.ee, the Estonian National Opera’s live website and ticketing platform, using Python/Django, REST APIs and React with TypeScript.',
       'Shipped releases through GitLab CI/CD with Docker executors and Ansible deployments to test and production.',
       'Delivered in Agile Scrum sprints with code review, Jira and Confluence.',
     ],
