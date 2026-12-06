@@ -32,7 +32,7 @@ I build production web applications end to end: PostgreSQL and Django REST APIs 
 
 I built and run ToucanTutoring, my own work management and billing app. It replaced a Notion and spreadsheet workflow with one app that tracks sessions, budgets and invoices, generates invoice PDFs with amounts calculated server-side, and warns about duplicate sessions to prevent double billing. It is tested with the Django test runner, Vitest and React Testing Library, and runs on Docker with GitHub Actions CI, encrypted backups and tested restores.
 
-As a contract developer at Thorgate, I built full-stack features for opera.ee, the Estonian National Opera's live ticketing and payments platform, and integrated external ticketing and payment provider APIs into its REST API layer.
+As a contract developer at Thorgate, I built full-stack features for the Estonian National Opera's live ticketing and payments platform, and integrated external ticketing and payment provider APIs into its REST API layer.
 
 Before software, I spent 15 years in animation, VFX and games at studios including Blizzard Entertainment, Walt Disney Animation Studios, Boulder Media and FuseFX, writing Python and Bash tools that removed manual work and running Linux render fleets across on-premise and cloud capacity. I also worked as a DevOps engineer on a regulated internet voting platform.
 
@@ -49,7 +49,7 @@ Add each to **Featured** as a link, and to the **Projects** section with this ti
 - **Link:** https://youtu.be/PWiBo8uNvcA (demo video)
 - **Description:**
 
-My own work management tool, like a self-built Monday.com. It replaced a Notion and spreadsheet setup with one app where I track work, hours, budgets and invoices.
+My own work management tool, like a self-built Monday. It replaced a Notion and spreadsheet setup with one app where I track work, hours, budgets and invoices.
 
 - Generates client invoice PDFs from session data, with amounts calculated server-side rather than in the browser.
 - Warns about duplicate sessions to prevent double billing.
@@ -100,19 +100,19 @@ Add in LinkedIn's **Services** section (Open to, then Providing services), each 
 
 ## Experience
 
+Each description is under 1,000 characters, Upwork's limit for employment descriptions.
+
 ### Full-Stack Developer · Toucan Studios OÜ / SG Production OÜ
 Jul 2022 to Present · Remote · Self-employed
 
 Title change: "Full Stack Engineer" becomes "Full-Stack Developer", to match the resume and site.
 
-- Designed, built and deployed ToucanTutoring end to end, a work management and billing web app with a PostgreSQL database, Django REST Framework API and React front end, and run it in production.
-- Replaced a Notion and spreadsheet billing workflow with one app that tracks client sessions, budgets and invoices.
-- Generated client invoice PDFs from session data, with amounts calculated server-side, and added duplicate-session warnings to prevent double billing.
-- Secured the API with DRF token and Django session authentication, restricting admin operations to staff accounts.
-- Wrote automated tests with the Django test runner, Vitest and React Testing Library, and reviewed every pull request before release.
-- Run it with Docker Compose (separate development and production stacks), GitHub Actions CI (lint, tests, migration checks, build), and age-encrypted secrets and backups with tested restore drills.
-- Built Node.js backend services and Python automation tools for animation and VFX clients, and managed cloud rendering on AWS and Google Cloud.
-- Develop daily with Claude Code, reviewing every AI-generated change before it ships.
+- Built and run ToucanTutoring, a work management and billing web app with PostgreSQL, Django REST Framework and React.
+- Replaced a Notion and spreadsheet workflow with one app for sessions, budgets and invoices.
+- Generated invoice PDFs server-side, with duplicate-session warnings to prevent double billing.
+- Tested with the Django test runner, Vitest and React Testing Library.
+- Deployed with Docker Compose and GitHub Actions CI, with encrypted backups and tested restores.
+- Built Node.js services and Python tools for animation and VFX clients.
 
 Skills: Django REST Framework · React · PostgreSQL · Docker · GitHub Actions
 
@@ -121,13 +121,12 @@ Mar 2026 to Apr 2026 · Tallinn, Estonia · Contract
 
 Title change: add "(Part-time Contract)", so the two months reads as a contract, not a short job.
 
-- Built and shipped full-stack features for opera.ee, the Estonian National Opera's live ticketing and payments platform, using Python/Django and REST APIs on the back end and React with TypeScript on the front end.
-- Integrated external ticketing and payment provider APIs, including Koobin, into the platform's REST API layer within the existing PostgreSQL data model, replacing a multi-redirect booking flow with seat previews and multi-performance booking.
-- Contributed to the online intermission pre-order system, letting guests reserve refreshments ahead of time with Estonian bank payments.
-- Tested the ticketing and payment integration end to end with Playwright and at the API level with Postman, tracking defects in Jira.
-- Deployed releases through GitLab CI/CD with Docker executors and Ansible deployments across test and production.
-- Diagnosed a pipeline-breaking Python and Ansible version conflict through root cause analysis on failed CI jobs, restoring the release path.
-- Delivered in Agile Scrum sprints with code review, Jira and Confluence, using Claude and Codex for AI-assisted development and review.
+- Built full-stack features for the Estonian National Opera's ticketing and payments platform with Python/Django, React and TypeScript.
+- Integrated ticketing and payment provider APIs, including Koobin, replacing a multi-redirect booking flow with seat previews.
+- Contributed to the intermission pre-order system with Estonian bank payments.
+- Tested the integration with Playwright and Postman.
+- Deployed through GitLab CI/CD with Docker and Ansible.
+- Fixed a pipeline-breaking Python and Ansible version conflict.
 
 Skills: Django · React · TypeScript · PostgreSQL · Playwright · GitLab CI/CD · Ansible
 

@@ -30,7 +30,7 @@ I build production web applications end to end: PostgreSQL and Django REST APIs 
 
 I built and run ToucanTutoring, my own work management and billing app. It replaced a Notion and spreadsheet workflow with one app that tracks sessions, budgets and invoices, generates invoice PDFs with amounts calculated server-side, and warns about duplicate sessions to prevent double billing. It is tested with the Django test runner, Vitest and React Testing Library, and runs on Docker with GitHub Actions CI, encrypted backups and tested restores.
 
-As a contract developer at Thorgate, I built full-stack features for opera.ee, the Estonian National Opera's live ticketing and payments platform, and integrated external ticketing and payment provider APIs into its REST API layer.
+As a contract developer at Thorgate, I built full-stack features for the Estonian National Opera's live ticketing and payments platform, and integrated external ticketing and payment provider APIs into its REST API layer.
 
 Before software, I spent 15 years in animation, VFX and games at studios including Blizzard Entertainment, Walt Disney Animation Studios, Boulder Media and FuseFX, writing Python and Bash tools that removed manual work and running Linux render fleets across on-premise and cloud capacity. I also worked as a DevOps engineer on a regulated internet voting platform.
 
@@ -48,7 +48,7 @@ Python · Django · React · TypeScript · PostgreSQL · Django REST Framework �
 
 ### ToucanTutoring
 - **Role:** Designed, built and run it end to end.
-- **Description:** My own work management tool, like a self-built Monday.com. It replaced a Notion and spreadsheet setup with one app where I track work, hours, budgets and invoices.
+- **Description:** My own work management tool, like a self-built Monday. It replaced a Notion and spreadsheet setup with one app where I track work, hours, budgets and invoices.
   - Generates client invoice PDFs from session data, with amounts calculated server-side rather than in the browser.
   - Warns about duplicate sessions to prevent double billing.
   - API secured with DRF token and Django session authentication, with admin operations restricted to staff accounts.
