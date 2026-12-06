@@ -89,12 +89,14 @@ My talk at PyCon Estonia 2025, Python in the Film Industry.
 
 ## Services (the same 4 as the Upwork Project Catalog and the site's Services page)
 
-Add in LinkedIn's **Services** section (Open to, then Providing services), each with its description.
+Open to, then Providing services.
 
-1. **Replace spreadsheets with an app:** Turn a manual workflow in spreadsheets, Notion or email into one app that does the tracking and calculations for you.
-2. **Full-stack web apps:** Custom web applications with a Django or Node.js backend and a React front end, from first version to production.
-3. **CI/CD and deployment:** Set up automated testing and deployment so every change is checked and shipped the same way.
-4. **Automation and Python tools:** Scripts and internal tools that remove repetitive manual work, built on 15 years of pipeline tooling in VFX and games.
+- **Services provided** (pick from LinkedIn's list): Web Development, Application Development, Software Development, Database Development, Cloud Application Development
+- **Location:** Newberg, Oregon, with "I can work remotely" ticked
+- **Pricing:** starting at $75 per hour, same as Upwork
+- **About** (500 characters max, this is 483):
+
+Full-stack developer with 15 years of building production tools in animation, VFX and games, at studios including Walt Disney Animation Studios and Blizzard Entertainment. I build Python and Django backends, REST APIs and React front ends, and ship them with Docker and CI/CD. I can replace a spreadsheet workflow with a web app, build a full-stack app from scratch, set up CI/CD and deployment, or automate repetitive work with Python. US citizen, based in Oregon, working remotely.
 
 ## Experience
 
