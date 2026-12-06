@@ -8,20 +8,21 @@ How work on sreyeeshgarimella.com is planned, built and shipped.
 
 ## Sprint rhythm
 
-Sprints are two weeks long and run Monday to Friday of the following week.
+Sprints are one week long and run Monday to Friday. Sprint 1 was the only two-week sprint.
 
 | Sprint | Dates | Planning | Review and retro |
 |---|---|---|---|
-| Sprint 1 | Nov 30 to Dec 11, 2026 | Mon Nov 30 | Fri Dec 11 |
-| Sprint 2 | Dec 14 to Dec 25, 2026 (light, holidays) | Mon Dec 14 | Thu Dec 24 |
+| Sprint 1 | Nov 30 to Dec 11, 2026 (two weeks) | Mon Nov 30 | Fri Dec 11 |
+| Sprint 2 | Dec 14 to Dec 18, 2026 | Mon Dec 14 | Fri Dec 18 |
+| Sprint 3 | Dec 21 to Dec 25, 2026 (light, holidays) | Mon Dec 21 | Thu Dec 24 |
 
 Each sprint is a GitHub milestone. Its description holds the dates and the sprint goal.
 
 ### Capacity
 
-About 2 to 4 hours per week next to a full-time job, so **4 to 8 hours per sprint**. Plan to the middle of that range and leave room for life.
+About **2 to 4 hours per sprint** (one week) next to a full-time job. Plan to the middle of that range and leave room for life.
 
-### Sprint planning (first Monday, about 20 minutes)
+### Sprint planning (Monday, about 20 minutes)
 
 1. Review the Backlog column, top first. The backlog is kept in priority order.
 2. Pick issues up to capacity, using the size labels below.
@@ -29,7 +30,7 @@ About 2 to 4 hours per week next to a full-time job, so **4 to 8 hours per sprin
 4. Write a one-line sprint goal in the milestone description.
 5. Post the sprint start update to `#toucan-site` (see Slack below).
 
-### Review and retro (last Friday, about 15 minutes)
+### Review and retro (Friday, about 15 minutes)
 
 1. Check what is in **Done**. Close finished issues and the milestone.
 2. Anything unfinished moves to the next sprint's milestone (or back to Backlog).
@@ -44,7 +45,7 @@ Sizes are **my hours** (writing code, reviewing, writing content, testing), not 
 |---|---|
 | `size: S` | Up to 2 hours |
 | `size: M` | 2 to 5 hours |
-| `size: L` | 5 to 10 hours. Split it before it enters a sprint if possible. |
+| `size: L` | 5 to 10 hours. Bigger than a one-week sprint: always split it first. |
 
 ## Who writes the code
 
