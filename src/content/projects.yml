@@ -33,7 +33,7 @@
   stack: [Python, Django, REST APIs, React, TypeScript, Playwright, GitLab CI/CD, Ansible]
   highlights:
     - Contributed to the online intermission pre-order system, letting guests reserve refreshments ahead of time with Estonian bank payments.
-    - Supported the rollout of the Koobin ticketing integration, replacing a multi-redirect booking flow with seat previews and multi-performance booking.
+    - Integrated external ticketing and payment provider APIs, including Koobin, into the platform’s REST API layer within the existing PostgreSQL data model, replacing a multi-redirect booking flow with seat previews and multi-performance booking.
     - Tested the ticketing and payment integration with Playwright and Postman.
     - Fixed a Python and Ansible version conflict that was breaking the deployment pipeline.
   links:
