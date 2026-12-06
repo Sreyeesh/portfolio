@@ -39,6 +39,9 @@ jobs:
         with:
           name: lighthouse-reports
           path: .lighthouseci
+          # .lighthouseci starts with a dot, so it counts as hidden and is
+          # skipped unless this is on: https://github.com/actions/upload-artifact#uploading-hidden-files
+          include-hidden-files: true
           retention-days: 14
 
   deploy:
