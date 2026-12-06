@@ -24,17 +24,15 @@ Oregon, United States (set it: the profile currently shows "…").
 
 ## Overview
 
-Same as the LinkedIn About, without the portfolio link:
+Same as the LinkedIn About, word for word (977 characters, under Upwork's limit):
 
-I build production web applications end to end: PostgreSQL and Django REST APIs on the back end, React and TypeScript on the front end, shipped with Docker and CI/CD.
+I build production web applications end to end: Django REST APIs and PostgreSQL on the back end, React and TypeScript on the front end, shipped with Docker and CI/CD.
 
-I built and run ToucanTutoring, my own work management and billing app. It replaced a Notion and spreadsheet workflow with one app that tracks sessions, budgets and invoices, generates invoice PDFs with amounts calculated server-side, and warns about duplicate sessions to prevent double billing. It is tested with the Django test runner, Vitest and React Testing Library, and runs on Docker with GitHub Actions CI, encrypted backups and tested restores.
+I built and run ToucanTutoring, my own work management and billing app. It tracks sessions, budgets and invoices, generates invoice PDFs server-side and warns about duplicate sessions to prevent double billing. It is tested with the Django test runner and Vitest, and runs on Docker with GitHub Actions CI.
 
-As a contract developer at Thorgate, I built full-stack features for the Estonian National Opera's live ticketing and payments platform, and integrated external ticketing and payment provider APIs into its REST API layer.
+As a contract developer at Thorgate, I built full-stack features for the Estonian National Opera's ticketing and payments platform.
 
-Before software, I spent 15 years in animation, VFX and games at studios including Blizzard Entertainment, Walt Disney Animation Studios, Boulder Media and FuseFX, writing Python and Bash tools that removed manual work and running Linux render fleets across on-premise and cloud capacity. I also worked as a DevOps engineer on a regulated internet voting platform.
-
-I learned all of it on the job. I do the work by hand until I understand it, then I automate it. I develop daily with Claude Code and review every AI-generated change before it ships.
+Before software, I spent 15 years in animation, VFX and games at Blizzard Entertainment, Walt Disney Animation Studios, Boulder Media and FuseFX, writing Python and Bash tools and running Linux render fleets. I also worked as a DevOps engineer on a regulated internet voting platform.
 
 Open to full-time roles and freelance projects. US citizen, no sponsorship needed.
 
