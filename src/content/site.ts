@@ -144,7 +144,6 @@ export const jobs: Job[] = [
       'Built and run ToucanTutoring, my own work management tool, with a Django REST Framework API, React front end and PostgreSQL database.',
       'Set up GitHub Actions CI to run linting, tests, migration checks and builds on every change.',
       'Built Node.js backend services and Python automation tools for animation and VFX clients.',
-      'Tested client game projects manually and with Playwright, Selenium and Postman, tracking defects in Jira.',
       'Develop daily with Claude Code, reviewing every AI-generated change before it ships.',
     ],
   },
