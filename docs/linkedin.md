@@ -36,7 +36,7 @@ Before software, I spent 15 years in animation, VFX and games at studios includi
 
 I learned all of it on the job. I do the work by hand until I understand it, then I automate it. I develop daily with Claude Code and review every AI-generated change before it ships.
 
-Open to full-time full-stack roles in the US. US citizen, no sponsorship needed.
+Open to full-time roles and freelance projects. US citizen, no sponsorship needed.
 Portfolio: https://sreyeeshgarimella.com
 
 ## Featured
