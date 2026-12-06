@@ -141,10 +141,12 @@ export const jobs: Job[] = [
     start: 'Jul 2022',
     category: 'software',
     highlights: [
-      'Designed, built and deployed ToucanTutoring end to end, my own work management tool, with a PostgreSQL database, Django REST Framework API and React front end, and run it in production.',
-      'Set up GitHub Actions CI to run linting, tests, migration checks and builds on every change.',
-      'Built Node.js backend services and Python automation tools for animation and VFX clients.',
-      'Develop daily with Claude Code, reviewing every AI-generated change before it ships.',
+      'Built and run ToucanTutoring, a work management and billing web app with PostgreSQL, Django REST Framework and React.',
+      'Replaced a Notion and spreadsheet workflow with one app for sessions, budgets and invoices.',
+      'Generated invoice PDFs server-side, with duplicate-session warnings to prevent double billing.',
+      'Tested with the Django test runner, Vitest and React Testing Library.',
+      'Deployed with Docker Compose and GitHub Actions CI, with encrypted backups and tested restores.',
+      'Built Node.js services and Python tools for animation and VFX clients.',
     ],
   },
   {
@@ -155,9 +157,12 @@ export const jobs: Job[] = [
     end: 'Apr 2026',
     category: 'software',
     highlights: [
-      'Built front-end and back-end features in the existing production codebase of opera.ee, the Estonian National Opera’s live website and ticketing platform, using Python/Django, REST APIs and React with TypeScript.',
-      'Shipped releases through GitLab CI/CD with Docker executors and Ansible deployments to test and production.',
-      'Delivered in Agile Scrum sprints with code review, Jira and Confluence.',
+      'Built full-stack features for the Estonian National Opera’s ticketing and payments platform with Python/Django, React and TypeScript.',
+      'Integrated ticketing and payment provider APIs, including Koobin, replacing a multi-redirect booking flow with seat previews.',
+      'Contributed to the intermission pre-order system with Estonian bank payments.',
+      'Tested the integration with Playwright and Postman.',
+      'Deployed through GitLab CI/CD with Docker and Ansible.',
+      'Fixed a pipeline-breaking Python and Ansible version conflict.',
     ],
   },
   {
@@ -173,6 +178,7 @@ export const jobs: Job[] = [
       'Containerized services with Docker to keep test and production environments consistent.',
       'Managed AWS infrastructure as code with CloudFormation inside a secure, regulated environment.',
       'Monitored services with Grafana and traced incidents to root cause with the ELK Stack.',
+      'Reviewed infrastructure and deployment changes under formal change control before release.',
     ],
   },
   {
@@ -183,7 +189,8 @@ export const jobs: Job[] = [
     end: 'Nov 2021',
     category: 'studio',
     highlights: [
-      'Built Python and Bash reporting and triage tools for Deadline and Tractor render queues that removed hours of daily manual work.',
+      'Built Python and Bash tools for job triage, monitoring and automation across Deadline and Tractor render queues, cutting manual triage time.',
+      'Administered a distributed Linux compute environment across cloud and on-premise infrastructure, optimizing cloud usage to reduce rendering costs.',
     ],
   },
   {
@@ -194,7 +201,8 @@ export const jobs: Job[] = [
     end: 'Jan 2021',
     category: 'studio',
     highlights: [
-      'Wrote Python and Bash tools for scheduling, reporting and automation across a 200+ node Linux render fleet.',
+      'Wrote Python and Bash tools for fleet automation, job scheduling and reporting across a 200+ node Linux render fleet.',
+      'Optimized cloud burst capacity to reduce rendering costs during peak production.',
     ],
   },
   {
@@ -206,6 +214,7 @@ export const jobs: Job[] = [
     category: 'studio',
     highlights: [
       'Wrote Python and Bash scripts to automate shot setup and repetitive pipeline tasks for artists.',
+      'Troubleshot pipeline, tool and render failures across departments to keep shots moving.',
     ],
   },
   {
@@ -216,7 +225,8 @@ export const jobs: Job[] = [
     end: 'Feb 2019',
     category: 'studio',
     highlights: [
-      'Automated asset tracking in ShotGrid and ftrack and integrated SQL databases with internal tools.',
+      'Built Python and Bash tools to automate asset tracking in ShotGrid and ftrack and Deadline/Tractor job submission.',
+      'Integrated SQL databases with production-tracking workflows and internal tools, improving data consistency.',
     ],
   },
   {
@@ -227,7 +237,8 @@ export const jobs: Job[] = [
     end: 'Dec 2018',
     category: 'studio',
     highlights: [
-      'Built Python and Bash tools to automate render farm monitoring and job coordination across on-premise, AWS and GCP capacity.',
+      'Built Python and Bash tools to automate compute monitoring and job coordination.',
+      'Coordinated rendering on AWS and GCP alongside on-premise capacity, placing jobs against deadline and cost to reduce cloud spend.',
     ],
   },
   {
@@ -239,6 +250,7 @@ export const jobs: Job[] = [
     category: 'studio',
     highlights: [
       'Built Python and Bash tools to automate Linux compute node administration and render monitoring.',
+      'Managed queue efficiency, job priority and resource use, resolving or escalating failures to minimize artist downtime.',
     ],
   },
   {
@@ -248,7 +260,9 @@ export const jobs: Job[] = [
     start: '2007',
     end: '2016',
     category: 'studio',
-    highlights: [],
+    highlights: [
+      'Administered Linux systems supporting production and pipeline workflows, and wrote early Python and Bash automation tools.',
+    ],
   },
 ]
 
