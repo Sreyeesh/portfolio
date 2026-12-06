@@ -22,6 +22,7 @@ I'm a self-taught developer: I want to learn properly while using AI. My daily e
 ## Content rules
 
 - Source of truth for all content: `docs/resume.pdf`.
+- Site, resume, LinkedIn (`docs/linkedin.md`) and Upwork (`docs/upwork.md`) say the same thing 1:1. When one changes, change all of them in the same branch.
 - No em dashes anywhere in site content.
 - Contact: email link only, no form.
 
