@@ -245,6 +245,8 @@ describe('home page at a glance', () => {
     expect(
       within(section).getByRole('link', { name: '15 years in animation, VFX and games' }),
     ).toHaveAttribute('href', '/experience#studio-heading')
-    expect(within(section).getByText('100+')).toBeInTheDocument()
+    expect(within(section).getByText('Since 2022')).toBeInTheDocument()
+    // The site is about development, not mentoring.
+    expect(within(section).queryByText(/mentored/i)).not.toBeInTheDocument()
   })
 })
