@@ -1,0 +1,39 @@
+# Home page "At a glance" tiles. Every fact also appears in the resume or
+# elsewhere on this site (profile summary, jobs, talks, projects).
+# Checked by GlanceTileSchema in schema.ts. No em dashes.
+# size: large (2x2), wide (2x1) or small (1x1). tone: plain, inverse or accent.
+# to: optional path on this site; the whole tile becomes a link.
+
+- value: 15 years
+  label: in animation, VFX and games
+  detail: Pipeline tools at Blizzard Entertainment, Walt Disney Animation Studios and Boulder Media.
+  size: large
+  tone: inverse
+  to: /experience#studio-heading
+- value: Since 2022
+  label: building full-stack web apps
+  size: small
+  tone: accent
+- value: DevOps
+  label: on a regulated internet voting platform
+  size: small
+  to: /experience#software-heading
+- value: PyCon
+  label: Estonia 2025 speaker
+  detail: Python in the Film Industry
+  size: small
+  to: /#talks-heading
+- value: opera.ee
+  label: Features for the Estonian National Opera’s live platform
+  detail: Senior full-stack developer at Thorgate
+  size: small
+  to: /projects#opera-ee
+- value: Django · React · TypeScript
+  label: Full-stack, from database to deploy
+  detail: PostgreSQL, Docker and GitHub Actions
+  size: wide
+  to: /projects
+- value: Built & run
+  label: ToucanTutoring, my own work management tool
+  size: wide
+  to: /projects#toucan-tutoring

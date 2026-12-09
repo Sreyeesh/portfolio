@@ -1,0 +1,9 @@
+# Talks shown on the home page.
+# Checked by TalkSchema in schema.ts. Source: docs/resume.pdf. No em dashes.
+
+- title: Python in the Film Industry
+  event: PyCon Estonia
+  year: 2025
+  video:
+    youtubeId: D588wFHuzZo
+    title: "PyCon Estonia 2025: Python in the Film Industry by Sreyeesh Garimella"
