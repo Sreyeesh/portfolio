@@ -1,0 +1,55 @@
+# My profile, shown across the site.
+# Checked by ProfileSchema in schema.ts. Source: docs/resume.pdf. No em dashes.
+
+name: Sreyeesh Garimella
+title: Full-Stack Developer
+# file is a key into photoFiles in schema.ts, since YAML can't import images.
+photo:
+  file: pycon
+  alt: Sreyeesh Garimella speaking on stage at PyCon Estonia 2025
+location: Newberg, OR
+email: toucan.sg@gmail.com
+
+github:
+  label: github.com/Sreyeesh
+  href: https://github.com/Sreyeesh
+linkedin:
+  label: LinkedIn
+  href: https://www.linkedin.com/in/sreyeeshgarimella/
+imdb:
+  label: Film and games credits on IMDb
+  href: https://www.imdb.com/name/nm4803281/
+
+workAuthorization: US citizen, no sponsorship needed
+tagline: I build web apps in Python/Django and React/TypeScript, then ship and run them.
+
+# One item per paragraph.
+summary:
+  - >-
+    Self-taught full-stack developer. I built and run ToucanTutoring, my own
+    work management tool, and contributed ticketing and payment features to
+    opera.ee, the Estonian National Opera’s live platform.
+  - >-
+    Before that, I spent 15 years in animation, VFX and games studios,
+    including Blizzard Entertainment, Walt Disney Animation Studios and Boulder
+    Media, writing Python tools that removed manual work for artists and
+    production teams. I also worked as a DevOps engineer on a regulated
+    internet voting platform.
+  - I test a workflow by hand first, then build the tool that automates it.
+
+skills:
+  - name: Languages
+    items: [Python, TypeScript, JavaScript, SQL, Bash, HTML, CSS]
+  - name: Frontend
+    items: [React, Vite, Tailwind CSS]
+  - name: Backend
+    items: [Django, Django REST Framework, Flask, Node.js, REST APIs, PostgreSQL, MySQL]
+  - name: Testing
+    items: [Pytest, Vitest, React Testing Library, Playwright, Postman]
+  - name: DevOps and Cloud
+    items: [Docker, Docker Compose, GitHub Actions, GitLab CI/CD, Ansible, Terraform, AWS, Linux]
+  - name: Ways of working
+    items: [Git, Jira, Agile/Scrum, Code review, AI-assisted development (Claude Code)]
+
+# File name inside public/.
+resumeFile: Sreyeesh_Garimella_Resume.pdf

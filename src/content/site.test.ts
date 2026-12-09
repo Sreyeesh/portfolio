@@ -1,11 +1,11 @@
 import { describe, expect, it } from 'vitest'
 import { yearOf } from '../lib/career'
 import { projects } from './projects'
-import { education, jobs, profile, services, talks } from './site'
+import { education, glance, jobs, profile, services, talks } from './site'
 
 describe('site content', () => {
   it('has no em dashes anywhere', () => {
-    const allText = JSON.stringify({ profile, projects, services, jobs, education, talks })
+    const allText = JSON.stringify({ profile, projects, services, jobs, education, talks, glance })
     expect(allText).not.toContain('—')
   })
 

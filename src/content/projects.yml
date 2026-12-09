@@ -51,7 +51,7 @@
   role: Designed and built it.
   stack: [React, TypeScript, Vite, Tailwind CSS, Vitest, React Testing Library, GitHub Actions, GitHub Pages]
   highlights:
-    - All content comes from one typed data file, so a missing field fails the build.
+    - All content lives in YAML files checked by Zod schemas, so a typo or missing field fails the build.
     - Mobile first and built to WCAG 2.2 AA, with automated accessibility tests.
     - GitHub Actions runs lint, tests and build, then deploys to GitHub Pages.
   links:
