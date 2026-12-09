@@ -70,7 +70,7 @@ Python · Django · React · TypeScript · PostgreSQL · Django REST Framework �
 ### sreyeeshgarimella.com
 - **Role:** Designed and built it.
 - **Description:** My portfolio and CV site, built as a typed, tested and accessible React app.
-  - All content comes from one typed data file, so a missing field fails the build.
+  - All content lives in YAML files checked by Zod schemas, so a typo or missing field fails the build.
   - Mobile first and built to WCAG 2.2 AA, with automated accessibility tests.
   - GitHub Actions runs lint, tests and build, then deploys to GitHub Pages.
 - **Skills:** React, TypeScript, Vite, Tailwind CSS, Vitest, React Testing Library, GitHub Actions, GitHub Pages
