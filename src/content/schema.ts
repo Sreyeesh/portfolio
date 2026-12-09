@@ -1,5 +1,6 @@
 // Zod schemas for content that lives in YAML files.
-// Each schema checks the data when it loads, and its TypeScript type is
+// Each schema checks the data when it loads (strictObject also rejects
+// unknown or misspelled keys), and its TypeScript type is
 // derived from it with z.infer, so the check and the type can never disagree.
 // Uses zod/mini, Zod's small build for browser bundles: same checks, but
 // helpers are functions (z.optional(x)) instead of methods (x.optional()).
@@ -10,13 +11,13 @@ import estoniaOperaLogo from '../assets/logos/estonia-national-opera.svg'
 import pycon400 from '../assets/photos/pycon-400.webp'
 import pycon800 from '../assets/photos/pycon-800.webp'
 
-export const LinkSchema = z.object({
+export const LinkSchema = z.strictObject({
   label: z.string(),
   href: z.string(),
 })
 export type Link = z.infer<typeof LinkSchema>
 
-export const VideoSchema = z.object({
+export const VideoSchema = z.strictObject({
   /** The ID at the end of the YouTube URL: youtu.be/PWiBo8uNvcA gives "PWiBo8uNvcA". */
   youtubeId: z.string(),
   /** Describes the video for screen readers. */
@@ -32,7 +33,7 @@ const logoFiles: Record<z.infer<typeof LogoFileSchema>, string> = {
 }
 
 export const LogoSchema = z.pipe(
-  z.object({
+  z.strictObject({
     /** Key into logoFiles above. */
     file: LogoFileSchema,
     /** Who the logo belongs to, for screen readers. */
@@ -45,7 +46,7 @@ export const LogoSchema = z.pipe(
 )
 export type Logo = z.infer<typeof LogoSchema>
 
-export const ProjectSchema = z.object({
+export const ProjectSchema = z.strictObject({
   /** Used in URLs and as a React key, e.g. "toucan-tutoring". */
   slug: z.string(),
   name: z.string(),
@@ -62,7 +63,7 @@ export const ProjectSchema = z.object({
 })
 export type Project = z.infer<typeof ProjectSchema>
 
-export const SkillGroupSchema = z.object({
+export const SkillGroupSchema = z.strictObject({
   name: z.string(),
   items: z.array(z.string()),
 })
@@ -82,7 +83,7 @@ const photoFiles: Record<z.infer<typeof PhotoFileSchema>, PhotoSource[]> = {
 }
 
 export const PhotoSchema = z.pipe(
-  z.object({
+  z.strictObject({
     /** Key into photoFiles above. */
     file: PhotoFileSchema,
     /** Read by screen readers, and shown if the image fails to load. */
@@ -93,7 +94,7 @@ export const PhotoSchema = z.pipe(
 )
 export type Photo = z.infer<typeof PhotoSchema>
 
-export const ProfileSchema = z.object({
+export const ProfileSchema = z.strictObject({
   name: z.string(),
   title: z.string(),
   /** Shown next to the name at the top of the home page. */
@@ -116,7 +117,7 @@ export const ProfileSchema = z.object({
 })
 export type Profile = z.infer<typeof ProfileSchema>
 
-export const TalkSchema = z.object({
+export const TalkSchema = z.strictObject({
   title: z.string(),
   event: z.string(),
   year: z.number(),
@@ -131,14 +132,14 @@ export const ServiceIconSchema = z.enum(['table', 'code', 'pipeline', 'zap'])
 export type ServiceIcon = z.infer<typeof ServiceIconSchema>
 
 /** A link to work on this site that proves a service, e.g. a project. */
-export const ServiceProofSchema = z.object({
+export const ServiceProofSchema = z.strictObject({
   label: z.string(),
   /** A path on this site, e.g. "/projects#opera-ee". */
   to: z.string(),
 })
 export type ServiceProof = z.infer<typeof ServiceProofSchema>
 
-export const ServiceSchema = z.object({
+export const ServiceSchema = z.strictObject({
   title: z.string(),
   icon: ServiceIconSchema,
   description: z.string(),
@@ -151,7 +152,7 @@ export type Service = z.infer<typeof ServiceSchema>
 export const JobCategorySchema = z.enum(['software', 'studio', 'other'])
 export type JobCategory = z.infer<typeof JobCategorySchema>
 
-export const JobSchema = z.object({
+export const JobSchema = z.strictObject({
   role: z.string(),
   company: z.string(),
   location: z.string(),
@@ -164,7 +165,7 @@ export const JobSchema = z.object({
 })
 export type Job = z.infer<typeof JobSchema>
 
-export const EducationSchema = z.object({
+export const EducationSchema = z.strictObject({
   school: z.string(),
   credential: z.string(),
   years: z.string(),
@@ -182,7 +183,7 @@ export const GlanceToneSchema = z.enum(['plain', 'inverse', 'accent'])
 export type GlanceTone = z.infer<typeof GlanceToneSchema>
 
 /** One fact in the home page "At a glance" bento grid. */
-export const GlanceTileSchema = z.object({
+export const GlanceTileSchema = z.strictObject({
   /** The big number or phrase, e.g. "15 years". */
   value: z.string(),
   /** What the value means, e.g. "in animation, VFX and games". */

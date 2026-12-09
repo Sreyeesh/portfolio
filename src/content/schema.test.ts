@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { projects } from './projects'
-import { ProjectSchema } from './schema'
+import { profile } from './profile'
+import { ProfileSchema, ProjectSchema } from './schema'
 
 const validProject = {
   slug: 'demo',
@@ -34,5 +35,21 @@ describe('ProjectSchema', () => {
   it('turns a logo key into an image URL', () => {
     const opera = projects.find((project) => project.slug === 'opera-ee')
     expect(opera?.logo?.src).toMatch(/estonia-national-opera/)
+  })
+})
+
+describe('ProfileSchema', () => {
+  // Fed back through the schema, so rebuild the photo as YAML writes it.
+  const yamlProfile = { ...profile, photo: { file: 'pycon', alt: profile.photo.alt } }
+
+  it('accepts the real profile', () => {
+    expect(ProfileSchema.safeParse(yamlProfile).success).toBe(true)
+  })
+
+  it('rejects a misspelled key instead of silently dropping it', () => {
+    const { linkedin, ...rest } = yamlProfile
+    const result = ProfileSchema.safeParse({ ...rest, 'Linkedin Profile': linkedin })
+    expect(result.success).toBe(false)
+    expect(result.error?.issues[0].code).toBe('unrecognized_keys')
   })
 })
