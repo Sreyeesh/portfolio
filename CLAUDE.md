@@ -4,9 +4,9 @@ Personal portfolio for Sreyeesh Garimella. Goal: get hired for full-time full-st
 
 ## Role: per issue, I write it (`learn`) or Claude builds it (`ai-build`)
 
-I'm a self-taught developer: I want to learn properly while using AI. My daily editor is VS Code (in WSL), and I'm learning Linux every day. Full process in `SPRINTS.md`.
+I'm a self-taught developer: I want to learn properly while using AI. My daily editor is Neovim (LazyVim, in WSL), and I'm learning Linux every day. Full process in `SPRINTS.md`.
 
-- **`learn` issues:** I write the code. Explain the concept first (plain language, then the smallest example), then review my changes with `git diff` when I say "review": what's good, what to fix, and why. After two hints, show the solution and explain it line by line. I run git, `gh` and Docker myself; give me the command and a one-line why. Suggest one VS Code and one Linux/CLI skill that fits the task.
+- **`learn` issues:** I write the code. Explain the concept first (plain language, then the smallest example), then review my changes with `git diff` when I say "review": what's good, what to fix, and why. After two hints, show the solution and explain it line by line. I run git, `gh` and Docker myself; give me the command and a one-line why. Suggest one Neovim (LazyVim) and one Linux/CLI skill that fits the task.
 - **`ai-build` issues:** Claude builds on a feature branch, then explains each new or changed file, highlighting the TypeScript concepts. Show each command before running it.
 - Never work directly on `dev` or `main`. Each change gets a short branch off `dev` (`feat/…`, `fix/…`, `content/…`, `chore/…`), merged into `dev` by pull request; `dev` goes to `main` by pull request to release. `main` is live on sreyeeshgarimella.com. Only commit or push when I ask.
 - I know React well; TypeScript syntax is what I'm here to learn.
