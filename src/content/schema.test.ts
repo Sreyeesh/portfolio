@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { projects } from './projects'
-import { profile } from './profile'
+import rawProfile from './profile.yml'
 import { ProfileSchema, ProjectSchema } from './schema'
 
 const validProject = {
@@ -39,15 +39,15 @@ describe('ProjectSchema', () => {
 })
 
 describe('ProfileSchema', () => {
-  // Fed back through the schema, so rebuild the photo as YAML writes it.
-  const yamlProfile = { ...profile, photo: { file: 'pycon', alt: profile.photo.alt } }
+  // profile.yml exactly as written, before any parsing.
+  const raw = rawProfile as Record<string, unknown>
 
-  it('accepts the real profile', () => {
-    expect(ProfileSchema.safeParse(yamlProfile).success).toBe(true)
+  it('accepts profile.yml', () => {
+    expect(ProfileSchema.safeParse(raw).success).toBe(true)
   })
 
   it('rejects a misspelled key instead of silently dropping it', () => {
-    const { linkedin, ...rest } = yamlProfile
+    const { linkedin, ...rest } = raw
     const result = ProfileSchema.safeParse({ ...rest, 'Linkedin Profile': linkedin })
     expect(result.success).toBe(false)
     expect(result.error?.issues[0].code).toBe('unrecognized_keys')
