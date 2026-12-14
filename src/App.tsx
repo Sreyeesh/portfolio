@@ -1,11 +1,10 @@
-import { Route, Routes } from 'react-router'
+import { Navigate, Route, Routes } from 'react-router'
 import { Layout } from './components/Layout'
 import { ContactPage } from './pages/ContactPage'
 import { ExperiencePage } from './pages/ExperiencePage'
 import { HomePage } from './pages/HomePage'
 import { NotFoundPage } from './pages/NotFoundPage'
 import { ProjectsPage } from './pages/ProjectsPage'
-import { ServicesPage } from './pages/ServicesPage'
 
 function App() {
   return (
@@ -14,7 +13,8 @@ function App() {
       <Route element={<Layout />}>
         <Route index element={<HomePage />} />
         <Route path="projects" element={<ProjectsPage />} />
-        <Route path="services" element={<ServicesPage />} />
+        {/* The Services page was removed; send old links to Contact. */}
+        <Route path="services" element={<Navigate to="/contact" replace />} />
         <Route path="experience" element={<ExperiencePage />} />
         <Route path="contact" element={<ContactPage />} />
         <Route path="*" element={<NotFoundPage />} />

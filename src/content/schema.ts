@@ -127,27 +127,6 @@ export const TalkSchema = z.strictObject({
 })
 export type Talk = z.infer<typeof TalkSchema>
 
-/** Icons a service card can show. Each must also exist in the Icon component. */
-export const ServiceIconSchema = z.enum(['table', 'code', 'pipeline', 'zap'])
-export type ServiceIcon = z.infer<typeof ServiceIconSchema>
-
-/** A link to work on this site that proves a service, e.g. a project. */
-export const ServiceProofSchema = z.strictObject({
-  label: z.string(),
-  /** A path on this site, e.g. "/projects#opera-ee". */
-  to: z.string(),
-})
-export type ServiceProof = z.infer<typeof ServiceProofSchema>
-
-export const ServiceSchema = z.strictObject({
-  title: z.string(),
-  icon: ServiceIconSchema,
-  description: z.string(),
-  deliverables: z.array(z.string()),
-  proof: z.array(ServiceProofSchema),
-})
-export type Service = z.infer<typeof ServiceSchema>
-
 /** "software" roles are shown first; "studio" roles are the earlier career. */
 export const JobCategorySchema = z.enum(['software', 'studio', 'other'])
 export type JobCategory = z.infer<typeof JobCategorySchema>

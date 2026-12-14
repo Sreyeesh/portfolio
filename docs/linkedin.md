@@ -1,12 +1,10 @@
 # LinkedIn profile text
 
-Paste into LinkedIn by hand. **LinkedIn leads:** since 2026-12-13 the site, `docs/resume/resume.html` and
-`docs/upwork.md` follow the LinkedIn profile. When a fact changes, change all of them in the same branch.
+Paste into LinkedIn by hand. **LinkedIn leads:** since 2026-12-13 the site and `docs/resume/resume.html`
+follow the LinkedIn profile. When a fact changes, change all of them in the same branch.
 Rules: only things I actually did, no em dashes, no mentoring or coaching.
-Target: DevOps, Production Support and Backend Python roles (US remote or Portland-area hybrid).
+Target: full-time DevOps, Production Support and Backend Python roles (US remote or Portland-area hybrid). No freelance.
 Built from my LinkedIn export of 2026-12-13, with the fixes from issue #79 applied.
-**1:1 with `docs/upwork.md`:** headline, About, skills, projects, services, experience, education,
-certifications and languages are word for word the same on LinkedIn and Upwork.
 
 ## Intro (the box at the top)
 
@@ -14,16 +12,16 @@ certifications and languages are word for word the same on LinkedIn and Upwork.
 
 DevOps & Production Support Engineer | Python, Linux, AWS, Docker, GitLab CI | Ex-Blizzard, Disney Animation | PyCon Speaker
 
-Upwork's title has a 70-character limit, so it uses the first half: "DevOps & Production Support Engineer | Python, Linux, AWS, Docker".
 
 **Location:** Portland, Oregon Metropolitan Area (keep as is)
 
 ## Contact info
 
+- **Open to:** turn off **Providing services** (full-time only). Keep **Finding a new job** on.
 - **Website:** https://sreyeeshgarimella.com (type: Personal)
 - Keep phone as it is. Use the same email as the site (see #79).
 
-## Skills (the same 15 as Upwork, in this order)
+## Skills (15, in this order)
 
 Python · Linux · AWS · Docker · GitLab CI/CD · Bash · Ansible · Google Cloud Platform (GCP) · Grafana · ELK Stack · Django · Django REST Framework · PostgreSQL · MySQL · GitHub Actions
 
@@ -45,7 +43,7 @@ Core stack: Python, Bash, Linux, AWS, Google Cloud (GCP), Docker, Ansible, GitLa
 
 Based in the Portland, Oregon metro area and open to US remote (or Portland-area hybrid) roles in DevOps, Production Support and Backend Python Engineering. US citizen, no sponsorship needed. Feel free to reach out here or by email.
 
-## Featured and Projects (the same 4 items as the Upwork Portfolio)
+## Featured and Projects (the same 4 items as the site)
 
 Add each to **Featured** as a link, and to the **Projects** section with this title, role and description.
 
@@ -94,20 +92,9 @@ My portfolio and CV site, built as a typed, tested and accessible React app.
 
 My talk at PyCon Estonia 2025, Python in the Film Industry.
 
-## Services (the same 4 as the Upwork Project Catalog and the site's Services page)
-
-Open to, then Providing services.
-
-- **Services provided** (pick from LinkedIn's list): Web Development, Application Development, Software Development, Database Development, Cloud Application Development
-- **Location:** Newberg, Oregon, with "I can work remotely" ticked
-- **Pricing:** starting at $75 per hour, same as Upwork
-- **About** (500 characters max, this is 483):
-
-DevOps and production support engineer with 15 years of keeping production running in animation, VFX and games, at studios including Walt Disney Animation Studios and Blizzard Entertainment. I build Python and Django backends, REST APIs and React front ends, and ship them with Docker and CI/CD. I can replace a spreadsheet workflow with a web app, build a full-stack app from scratch, set up CI/CD and deployment, or automate repetitive work with Python. US citizen, based in Oregon, working remotely.
-
 ## Experience
 
-Each description is under 1,000 characters, Upwork's limit for employment descriptions. Same bullets as `src/content/jobs.yml`.
+Same bullets as `src/content/jobs.yml`.
 
 ### Full-Stack Developer · Toucan Studios OÜ / SG Production OÜ
 Jul 2022 to Present · Remote
