@@ -13,32 +13,32 @@ export type PageMeta = {
 export const pages = {
   home: {
     path: '/',
-    title: 'Sreyeesh Garimella | Full-Stack Developer',
+    title: 'Sreyeesh Garimella | DevOps & Production Support Engineer',
     description:
-      'Full-stack developer building web apps with Python/Django and React/TypeScript. 15 years of pipeline tooling in film and games. Available for full-time roles and freelance work.',
+      'DevOps and production support engineer: Python, Linux, AWS, Docker, GitLab CI. 15 years supporting production in film and games at Blizzard and Disney.',
   },
   projects: {
     path: '/projects',
     title: 'Projects | Sreyeesh Garimella',
     description:
-      'Production web apps by Sreyeesh Garimella: ToucanTutoring, opera.ee and this portfolio, built with Django, React and TypeScript.',
+      'Production work by Sreyeesh Garimella: opera.ee ticketing and payment integrations, ToucanTutoring and this site, shipped with Docker and CI/CD.',
   },
   services: {
     path: '/services',
     title: 'Freelance services | Sreyeesh Garimella',
     description:
-      'Freelance full-stack development: Django and React web apps, replacing spreadsheets with apps, CI/CD and deployment, and Python automation.',
+      'Freelance work: CI/CD and deployment, Python and Bash automation, Django and React web apps, and replacing spreadsheets with apps.',
   },
   experience: {
     path: '/experience',
     title: 'Experience | Sreyeesh Garimella',
     description:
-      'Work history of Sreyeesh Garimella: full-stack and DevOps roles, plus 15 years of pipeline tooling at Blizzard, Disney Animation and other studios.',
+      'Work history of Sreyeesh Garimella: DevOps, production support and backend Python, built on 15 years of render farm and pipeline work at Blizzard, Disney Animation and other studios.',
   },
   contact: {
     path: '/contact',
     title: 'Contact | Sreyeesh Garimella',
-    description: 'Contact Sreyeesh Garimella about full-time full-stack roles or freelance projects.',
+    description: 'Contact Sreyeesh Garimella about DevOps, production support or backend Python roles, or a freelance project.',
   },
   notFound: {
     path: '/404',

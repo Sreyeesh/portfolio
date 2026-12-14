@@ -3,16 +3,16 @@
 Paste into Upwork by hand. **1:1 with LinkedIn and the site:** every line here is copied from
 `docs/linkedin.md` (title, overview, experience) or from the site content (`src/content/site.ts` services,
 `src/content/projects.yml` projects). When one of those changes, change this file the same way.
-No differences: the LinkedIn headline was shortened to fit Upwork's 70-character title, and the
-LinkedIn About has no link because Upwork does not allow one in the overview.
+LinkedIn leads since 2026-12-13 (DevOps & Production Support positioning). Only difference: the LinkedIn
+headline is cut to its first half to fit Upwork's 70-character title.
 
 TO FILL IN MYSELF: fixed prices for the Project Catalog offers.
 
 ## Title (70 characters max)
 
-Same as the LinkedIn headline:
+First half of the LinkedIn headline (65 characters):
 
-Full-Stack Developer | Python, Django, React, TypeScript, PostgreSQL
+DevOps & Production Support Engineer | Python, Linux, AWS, Docker
 
 ## Hourly rate
 
@@ -24,23 +24,27 @@ Oregon, United States (set it: the profile currently shows "…").
 
 ## Overview
 
-Same as the LinkedIn About, word for word (977 characters, under Upwork's limit):
+Same as the LinkedIn About, word for word (1,585 characters, under Upwork's 5,000 limit):
 
-I build production web applications end to end: Django REST APIs and PostgreSQL on the back end, React and TypeScript on the front end, shipped with Docker and CI/CD.
+I automate, scale and support reliable production systems, keeping Linux infrastructure, hybrid cloud workloads and Python applications running under hard deadlines.
 
-I built and run ToucanTutoring, my own work management and billing app. It tracks sessions, budgets and invoices, generates invoice PDFs server-side and warns about duplicate sessions to prevent double billing. It is tested with the Django test runner and Vitest, and runs on Docker with GitHub Actions CI.
+Over the past 15+ years, I have worked in high-stakes environments where downtime is not an option:
 
-As a contract developer at Thorgate, I built full-stack features for the Estonian National Opera's ticketing and payments platform.
+- DevOps and regulated infrastructure: managed AWS, Docker, Ansible and GitLab CI/CD pipelines in a regulated environment at Smartmatic-Cybernetica, using Grafana and the ELK Stack for monitoring and root-cause analysis.
+- Production Linux, observability and hybrid cloud: built Python and Bash automation and supported Linux render farms across on-premise, AWS and Google Cloud (CPU and GPU workloads) at Blizzard Entertainment and Boulder Media, including a 200+ node fleet at Boulder Media, and automated pipeline work for artists at Walt Disney Animation Studios.
+- Backend Python and integrations: delivered production Python/Django services, third-party API integrations (Koobin ticketing and payments for the Estonian National Opera), automated billing workflows and automated testing (Playwright, Vitest).
 
-Before software, I spent 15 years in animation, VFX and games at Blizzard Entertainment, Walt Disney Animation Studios, Boulder Media and FuseFX, writing Python and Bash tools and running Linux render fleets. I also worked as a DevOps engineer on a regulated internet voting platform.
+I am also active in the Python community, most recently speaking at PyCon Estonia 2025 on Python in the Film Industry.
 
-Open to full-time roles and freelance projects. US citizen, no sponsorship needed.
+Core stack: Python, Bash, Linux, AWS, Google Cloud (GCP), Docker, Ansible, GitLab CI/CD, Grafana, ELK Stack, PostgreSQL, Django, production support.
+
+Based in the Portland, Oregon metro area and open to US remote (or Portland-area hybrid) roles in DevOps, Production Support and Backend Python Engineering. US citizen, no sponsorship needed. Feel free to reach out here or by email.
 
 ## Skills (15, in this order)
 
 Same 15, same order, as the LinkedIn Skills section:
 
-Python · Django · React · TypeScript · PostgreSQL · Django REST Framework · JavaScript · Node.js · REST APIs · MySQL · Docker · GitHub Actions · GitLab CI/CD · AWS · Playwright
+Python · Linux · AWS · Docker · GitLab CI/CD · Bash · Ansible · Google Cloud Platform (GCP) · Grafana · ELK Stack · Django · Django REST Framework · PostgreSQL · MySQL · GitHub Actions
 
 ## Portfolio (the same 4 items as LinkedIn Featured and Projects)
 
