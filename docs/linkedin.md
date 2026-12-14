@@ -99,12 +99,10 @@ Same bullets as `src/content/jobs.yml`.
 ### Full-Stack Developer · Toucan Studios OÜ / SG Production OÜ
 Jul 2022 to Present · Remote
 
-- Architected, built and operate ToucanTutoring, a production web app (PostgreSQL, Django REST Framework, React) that replaced a manual Notion and spreadsheet workflow for tracking sessions, budgets and invoices.
-- Engineered server-side PDF invoice generation and duplicate-session validation to keep billing accurate and prevent double charges.
-- Secured the backend APIs with DRF token and Django session authentication, restricting admin actions to staff accounts.
-- Built an automated testing and CI pipeline with GitHub Actions, the Django test runner, Vitest and React Testing Library, running linting, tests and migration checks on every change.
-- Containerized and deployed separate development and production stacks with Docker Compose, with encrypted backups (age) and regular restore drills.
-- Developed custom Python tools and Node.js services for animation and VFX clients.
+- Architected, built and operate ToucanTutoring, a production Django REST Framework, PostgreSQL and React app that replaced a manual Notion and spreadsheet workflow for sessions, budgets and invoices.
+- Containerized separate development and production stacks with Docker Compose, with encrypted backups (age) and regular restore drills.
+- Built a GitHub Actions CI pipeline that runs linting, Django and Vitest tests, and migration checks on every change.
+- Engineered server-side PDF invoicing with duplicate-session validation, and secured the APIs with DRF token and Django session authentication.
 
 Skills: Django REST Framework · PostgreSQL · Docker · GitHub Actions · React
 
@@ -112,8 +110,7 @@ Skills: Django REST Framework · PostgreSQL · Docker · GitHub Actions · React
 Mar 2026 to Apr 2026 · Tallinn, Estonia
 
 - Delivered production full-stack features for the Estonian National Opera’s (opera.ee) ticketing and payments platform using Python, Django, React and TypeScript.
-- Integrated third-party ticketing and payment provider APIs, including Koobin, replacing a multi-redirect checkout flow with direct seat previews.
-- Contributed to the intermission pre-order system with Estonian bank payment integrations, and verified end-to-end API behavior with Playwright and Postman.
+- Integrated third-party ticketing and payment APIs, including Koobin and Estonian bank payments, and verified them end to end with Playwright and Postman.
 - Managed deployments through GitLab CI/CD, Docker and Ansible, resolving a pipeline-breaking Python and Ansible version conflict to restore automated releases.
 
 Skills: Python · Django · GitLab CI/CD · Docker · Ansible · Playwright · TypeScript
@@ -197,7 +194,6 @@ Remove the second "California State University, Northridge · Art/Art Studies, G
 - Front End web development basics with React.js
 - Programming with Python
 - Introduction to CSS Training
-- Codecademy · Full-Stack Engineer career path · In progress
 
 ## Languages
 
