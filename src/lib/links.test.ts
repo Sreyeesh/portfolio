@@ -7,8 +7,8 @@ describe('mailtoLink', () => {
   })
 
   it('adds an encoded subject line', () => {
-    expect(mailtoLink('Freelance project')).toBe(
-      'mailto:toucan.sg@gmail.com?subject=Freelance%20project',
+    expect(mailtoLink('Full-time role')).toBe(
+      'mailto:toucan.sg@gmail.com?subject=Full-time%20role',
     )
   })
 })

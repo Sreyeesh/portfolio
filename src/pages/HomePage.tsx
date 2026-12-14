@@ -38,7 +38,7 @@ export function HomePage() {
                 </span>
               ))}
             </h1>
-            <p className="mt-4 text-xl font-semibold tracking-wide text-muted uppercase">
+            <p className="mt-4 max-w-[38rem] text-lg font-semibold text-muted">
               {profile.title}
             </p>
             <p className="mt-6 max-w-[38rem] text-2xl font-semibold [font-stretch:112%]">
@@ -53,7 +53,7 @@ export function HomePage() {
         </div>
 
         <p className="mt-10">
-          Open to full-time roles and freelance projects. {profile.workAuthorization}.
+          Open to DevOps, production support and backend Python roles, US remote or Portland-area hybrid. {profile.workAuthorization}.
         </p>
         <div className="mt-5 flex flex-wrap gap-3">
           <TransitionLink to="/projects" className={buttonStyles('primary')}>

@@ -50,7 +50,7 @@ Built in from the start, checked by hand and by CI.
 - [x] Reusable components with typed props
 - [x] Home
 - [x] Projects: ToucanTutoring, opera.ee, this site
-- [x] Services
+- [x] Services (removed 2026-12-14, full-time only)
 - [x] Experience, with resume PDF download
 - [x] Contact (email link only)
 

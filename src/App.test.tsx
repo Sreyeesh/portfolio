@@ -8,9 +8,8 @@ import { axeViolations, renderRoute } from './test/helpers'
 
 // Every page: its URL, its h1 and the start of its tab title.
 const routes = [
-  { path: '/', heading: 'Sreyeesh Garimella', title: 'Sreyeesh Garimella | Full-Stack Developer' },
+  { path: '/', heading: 'Sreyeesh Garimella', title: 'Sreyeesh Garimella | DevOps & Production Support Engineer' },
   { path: '/projects', heading: 'Projects', title: 'Projects |' },
-  { path: '/services', heading: 'Freelance services', title: 'Freelance services |' },
   { path: '/experience', heading: 'Experience', title: 'Experience |' },
   { path: '/contact', heading: 'Contact', title: 'Contact |' },
   { path: '/no-such-page', heading: 'Page not found', title: 'Page not found |' },
@@ -49,7 +48,7 @@ describe('layout', () => {
       'aria-current',
       'page',
     )
-    expect(within(nav).getByRole('link', { name: 'Services' })).not.toHaveAttribute(
+    expect(within(nav).getByRole('link', { name: 'Experience' })).not.toHaveAttribute(
       'aria-current',
     )
   })
@@ -132,27 +131,6 @@ describe('contact links', () => {
   })
 })
 
-describe('services page', () => {
-  it('offers an email call to action before the services list', () => {
-    renderRoute('/services')
-    const [first] = screen.getAllByRole('link', { name: 'Email me about a project' })
-    expect(first.getAttribute('href')).toMatch(/^mailto:/)
-    const firstService = screen.getByRole('heading', { name: 'Replace spreadsheets with an app' })
-    // DOCUMENT_POSITION_FOLLOWING: the service heading comes after the button.
-    expect(first.compareDocumentPosition(firstService) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
-  })
-
-  it('links each service to the work that proves it', () => {
-    renderRoute('/services')
-    const card = screen.getByRole('heading', { name: 'CI/CD and deployment' }).closest('li')!
-    const proof = within(card).getByRole('list', { name: 'See it in' })
-    expect(within(proof).getByRole('link', { name: 'opera.ee' })).toHaveAttribute(
-      'href',
-      '/projects#opera-ee',
-    )
-  })
-})
-
 describe('home page', () => {
   it('shows the job title under the name, outside the h1', () => {
     renderRoute('/')
@@ -226,14 +204,17 @@ describe('home page', () => {
 })
 
 describe('contact page', () => {
-  it('offers a pre-filled email for each kind of visitor', () => {
+  it('offers a pre-filled email for a full-time role, and nothing about freelance work', () => {
     renderRoute('/contact')
     expect(screen.getByRole('link', { name: 'Email about a role' }).getAttribute('href')).toMatch(
       /subject=Full-time%20role$/,
     )
-    expect(screen.getByRole('link', { name: 'Email about a project' }).getAttribute('href')).toMatch(
-      /subject=Freelance%20project$/,
-    )
+    expect(screen.queryByText(/freelance/i)).not.toBeInTheDocument()
+  })
+
+  it('sends old /services links to the contact page', () => {
+    renderRoute('/services')
+    expect(screen.getByRole('heading', { level: 1, name: 'Contact' })).toBeInTheDocument()
   })
 })
 
@@ -243,9 +224,9 @@ describe('home page at a glance', () => {
     const section = screen.getByRole('region', { name: 'At a glance' })
     expect(within(section).getAllByRole('listitem').length).toBeGreaterThanOrEqual(6)
     expect(
-      within(section).getByRole('link', { name: '15 years in animation, VFX and games' }),
+      within(section).getByRole('link', { name: '15 years keeping studio render farms and pipelines running' }),
     ).toHaveAttribute('href', '/experience#studio-heading')
-    expect(within(section).getByText('Since 2022')).toBeInTheDocument()
+    expect(within(section).getByText('200+ nodes')).toBeInTheDocument()
     // The site is about development, not mentoring.
     expect(within(section).queryByText(/mentored/i)).not.toBeInTheDocument()
   })
