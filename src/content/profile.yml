@@ -2,7 +2,8 @@
 # Checked by ProfileSchema in schema.ts. Source: docs/resume.pdf. No em dashes.
 
 name: Sreyeesh Garimella
-title: DevOps & Production Support Engineer
+# Word for word the same as the LinkedIn headline and the resume title line.
+title: "DevOps & Production Support Engineer | Python, Linux, AWS, Docker, GitLab CI | Ex-Blizzard, Disney Animation | PyCon Speaker"
 # file is a key into photoFiles in schema.ts, since YAML can't import images.
 photo:
   file: pycon

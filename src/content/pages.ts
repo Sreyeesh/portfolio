@@ -23,12 +23,6 @@ export const pages = {
     description:
       'Production work by Sreyeesh Garimella: opera.ee ticketing and payment integrations, ToucanTutoring and this site, shipped with Docker and CI/CD.',
   },
-  services: {
-    path: '/services',
-    title: 'Freelance services | Sreyeesh Garimella',
-    description:
-      'Freelance work: CI/CD and deployment, Python and Bash automation, Django and React web apps, and replacing spreadsheets with apps.',
-  },
   experience: {
     path: '/experience',
     title: 'Experience | Sreyeesh Garimella',
@@ -38,7 +32,7 @@ export const pages = {
   contact: {
     path: '/contact',
     title: 'Contact | Sreyeesh Garimella',
-    description: 'Contact Sreyeesh Garimella about DevOps, production support or backend Python roles, or a freelance project.',
+    description: 'Contact Sreyeesh Garimella about full-time DevOps, production support or backend Python roles.',
   },
   notFound: {
     path: '/404',

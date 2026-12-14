@@ -38,7 +38,7 @@ export function HomePage() {
                 </span>
               ))}
             </h1>
-            <p className="mt-4 text-xl font-semibold tracking-wide text-muted uppercase">
+            <p className="mt-4 max-w-[38rem] text-lg font-semibold text-muted">
               {profile.title}
             </p>
             <p className="mt-6 max-w-[38rem] text-2xl font-semibold [font-stretch:112%]">

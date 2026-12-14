@@ -1,7 +1,6 @@
 import { buttonStyles } from '../components/buttonStyles'
 import { Icon, type IconName } from '../components/Icon'
 import { Page } from '../components/Page'
-import { TransitionLink } from '../components/TransitionLink'
 import { pages } from '../content/pages'
 import { profile } from '../content/site'
 import { mailtoLink, resumeUrl } from '../lib/links'
@@ -38,7 +37,7 @@ export function ContactPage() {
     <Page
       meta={pages.contact}
       heading="Contact"
-      intro="Hiring for a DevOps, production support or backend Python role, or have a freelance project? Email is the best way to reach me."
+      intro="Hiring for a DevOps, production support or backend Python role? Email is the best way to reach me."
       // Availability, with a softly pulsing dot (still, with reduced motion).
       actions={
         <p className="inline-flex items-center gap-2.5 rounded-2xl border border-line bg-surface px-4 py-2 text-sm font-semibold sm:rounded-full">
@@ -46,13 +45,13 @@ export function ContactPage() {
             <span className="absolute inline-flex size-full animate-ping rounded-full bg-key opacity-60" />
             <span className="relative inline-flex size-2.5 rounded-full bg-key-dark" />
           </span>
-          Open to full-time roles and freelance projects
+          Open to full-time roles
         </p>
       }
     >
 
-      {/* One path per kind of visitor, each with a pre-filled subject line. */}
-      <ul className="grid gap-6 sm:grid-cols-2">
+      {/* One card for hiring managers, with a pre-filled subject line. */}
+      <ul className="grid max-w-xl gap-6">
         <li data-reveal="" className={cardStyle}>
           <h2 className="text-xl font-bold [font-stretch:112%]">Hiring for a full-time role?</h2>
           <p className="mt-2 text-muted">
@@ -66,20 +65,6 @@ export function ContactPage() {
           <a href={resumeUrl} download className={secondaryLinkStyle}>
             Download resume (PDF) <span aria-hidden="true">→</span>
           </a>
-        </li>
-        <li data-reveal="" className={cardStyle}>
-          <h2 className="text-xl font-bold [font-stretch:112%]">Have a freelance project?</h2>
-          <p className="mt-2 text-muted">
-            Tell me what you need in a few lines, and I will reply within two business days.
-          </p>
-          <div className="mt-auto pt-6">
-            <a href={mailtoLink('Freelance project')} className={buttonStyles('primary')}>
-              Email about a project
-            </a>
-          </div>
-          <TransitionLink to="/services" className={secondaryLinkStyle}>
-            See services <span aria-hidden="true">→</span>
-          </TransitionLink>
         </li>
       </ul>
 
