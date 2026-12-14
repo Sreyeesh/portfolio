@@ -1,10 +1,9 @@
 # Education on the Experience page.
 # Checked by EducationSchema in schema.ts. Source: docs/resume.pdf. No em dashes.
 
-- school: Codecademy
-  credential: Full-Stack Engineer career path
-  years: In progress
-  inProgress: true
+- school: iAnimate.net
+  credential: Character Animation
+  years: "2013"
 - school: California State University, Northridge
   credential: Art, Animation
   years: 2010 to 2012
