@@ -5,15 +5,17 @@
 # to: optional path on this site; the whole tile becomes a link.
 
 - value: 15 years
-  label: in animation, VFX and games
-  detail: Pipeline tools at Blizzard Entertainment, Walt Disney Animation Studios and Boulder Media.
+  label: keeping studio render farms and pipelines running
+  detail: Linux, Python and Bash at Blizzard Entertainment, Walt Disney Animation Studios and Boulder Media.
   size: large
   tone: inverse
   to: /experience#studio-heading
-- value: Since 2022
-  label: building full-stack web apps
+- value: 200+ nodes
+  label: Linux render fleet at Boulder Media
+  detail: On-premise, AWS and Google Cloud
   size: small
   tone: accent
+  to: /experience#studio-heading
 - value: DevOps
   label: on a regulated internet voting platform
   size: small
@@ -24,16 +26,16 @@
   size: small
   to: /#talks-heading
 - value: opera.ee
-  label: Features for the Estonian National Opera’s live platform
+  label: Ticketing and payment integrations for the Estonian National Opera
   detail: Senior full-stack developer at Thorgate
   size: small
   to: /projects#opera-ee
-- value: Django · React · TypeScript
-  label: Full-stack, from database to deploy
-  detail: PostgreSQL, Docker and GitHub Actions
+- value: AWS · Docker · GitLab CI
+  label: From pipeline to production
+  detail: Ansible, Grafana and the ELK Stack
   size: wide
-  to: /projects
+  to: /experience#software-heading
 - value: Built & run
-  label: ToucanTutoring, my own work management tool
+  label: ToucanTutoring, my own work management and billing app
   size: wide
   to: /projects#toucan-tutoring

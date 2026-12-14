@@ -8,7 +8,7 @@ import { axeViolations, renderRoute } from './test/helpers'
 
 // Every page: its URL, its h1 and the start of its tab title.
 const routes = [
-  { path: '/', heading: 'Sreyeesh Garimella', title: 'Sreyeesh Garimella | Full-Stack Developer' },
+  { path: '/', heading: 'Sreyeesh Garimella', title: 'Sreyeesh Garimella | DevOps & Production Support Engineer' },
   { path: '/projects', heading: 'Projects', title: 'Projects |' },
   { path: '/services', heading: 'Freelance services', title: 'Freelance services |' },
   { path: '/experience', heading: 'Experience', title: 'Experience |' },
@@ -243,9 +243,9 @@ describe('home page at a glance', () => {
     const section = screen.getByRole('region', { name: 'At a glance' })
     expect(within(section).getAllByRole('listitem').length).toBeGreaterThanOrEqual(6)
     expect(
-      within(section).getByRole('link', { name: '15 years in animation, VFX and games' }),
+      within(section).getByRole('link', { name: '15 years keeping studio render farms and pipelines running' }),
     ).toHaveAttribute('href', '/experience#studio-heading')
-    expect(within(section).getByText('Since 2022')).toBeInTheDocument()
+    expect(within(section).getByText('200+ nodes')).toBeInTheDocument()
     // The site is about development, not mentoring.
     expect(within(section).queryByText(/mentored/i)).not.toBeInTheDocument()
   })

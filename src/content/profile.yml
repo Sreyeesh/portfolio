@@ -2,12 +2,12 @@
 # Checked by ProfileSchema in schema.ts. Source: docs/resume.pdf. No em dashes.
 
 name: Sreyeesh Garimella
-title: Full-Stack Developer
+title: DevOps & Production Support Engineer
 # file is a key into photoFiles in schema.ts, since YAML can't import images.
 photo:
   file: pycon
   alt: Sreyeesh Garimella speaking on stage at PyCon Estonia 2025
-location: Newberg, OR
+location: Portland, OR area
 email: toucan.sg@gmail.com
 
 github:
@@ -21,35 +21,44 @@ imdb:
   href: https://www.imdb.com/name/nm4803281/
 
 workAuthorization: US citizen, no sponsorship needed
-tagline: I build web apps in Python/Django and React/TypeScript, then ship and run them.
+tagline: I automate, scale and support reliable production systems.
 
 # One item per paragraph.
 summary:
   - >-
-    Self-taught full-stack developer. I built and run ToucanTutoring, my own
-    work management tool, and contributed ticketing and payment features to
-    opera.ee, the Estonian National Opera’s live platform.
+    I keep Linux infrastructure, hybrid cloud workloads and Python applications
+    running under hard deadlines, in places where downtime is not an option.
   - >-
-    Before that, I spent 15 years in animation, VFX and games studios,
-    including Blizzard Entertainment, Walt Disney Animation Studios and Boulder
-    Media, writing Python tools that removed manual work for artists and
-    production teams. I also worked as a DevOps engineer on a regulated
-    internet voting platform.
-  - I test a workflow by hand first, then build the tool that automates it.
+    As a DevOps engineer at Smartmatic-Cybernetica, I ran GitLab CI/CD, Docker,
+    Ansible and AWS for a regulated internet voting platform, with Grafana and
+    the ELK Stack for monitoring and root-cause analysis.
+  - >-
+    Before that, I spent 15 years in animation, VFX and games at Blizzard
+    Entertainment, Walt Disney Animation Studios and Boulder Media, writing
+    Python and Bash automation and supporting Linux render farms across
+    on-premise, AWS and Google Cloud, including a 200+ node fleet at Boulder
+    Media.
+  - >-
+    I also build backend Python: Django services, third-party API integrations
+    such as Koobin ticketing and payments for the Estonian National Opera, and
+    ToucanTutoring, my own billing app, with automated tests in Playwright and
+    Vitest.
 
 skills:
+  - name: DevOps and Cloud
+    items: [Linux, Docker, Docker Compose, Ansible, GitLab CI/CD, GitHub Actions, AWS, CloudFormation, Google Cloud (GCP), Terraform]
+  - name: Monitoring and support
+    items: [Grafana, ELK Stack, Incident triage, Root-cause analysis, Deadline, Tractor]
   - name: Languages
-    items: [Python, TypeScript, JavaScript, SQL, Bash, HTML, CSS]
-  - name: Frontend
-    items: [React, Vite, Tailwind CSS]
+    items: [Python, Bash, SQL, TypeScript, JavaScript, HTML, CSS]
   - name: Backend
     items: [Django, Django REST Framework, Flask, Node.js, REST APIs, PostgreSQL, MySQL]
   - name: Testing
-    items: [Pytest, Vitest, React Testing Library, Playwright, Postman]
-  - name: DevOps and Cloud
-    items: [Docker, Docker Compose, GitHub Actions, GitLab CI/CD, Ansible, Terraform, AWS, Linux]
+    items: [Pytest, Playwright, Postman, Vitest, React Testing Library]
+  - name: Frontend
+    items: [React, Vite, Tailwind CSS]
   - name: Ways of working
-    items: [Git, Jira, Agile/Scrum, Code review, AI-assisted development (Claude Code)]
+    items: [Git, Jira, Agile/Scrum, Code review, Change control, AI-assisted development (Claude Code)]
 
 # File name inside public/.
 resumeFile: Sreyeesh_Garimella_Resume.pdf

@@ -1,6 +1,7 @@
 # Applying for a job: checklist
 
-Use this every time I apply. Based on 8 real US full-stack postings read in December 2026
+Use this every time I apply. Target since 2026-12-13: DevOps, Production Support and Backend Python roles.
+Originally based on 8 real US full-stack postings read in December 2026
 (Climate Finance Solutions, Ergometrics, SimX, Simple Thread, NopSec, Aventurine, Ten Mile Square,
 Coastal Software). Rule: only things I actually did. Reword and reorder facts; never invent them.
 
@@ -18,7 +19,7 @@ Coastal Software). Rule: only things I actually did. Reword and reorder facts; n
 
 ## Tailor the resume (in `docs/resume/resume.html`, then `bash docs/resume/build.sh`)
 
-- [ ] Title line matches the role ("Full-Stack Developer", "Python Developer", "Web Engineer").
+- [ ] Title line matches the role ("DevOps Engineer", "Production Support Engineer", "Site Reliability Engineer", "Backend Python Developer").
 - [ ] Summary's first sentence names the posting's main stack, using their spelling.
 - [ ] Skills: put the posting's skills first in each row. Only skills I have used.
 - [ ] Reorder bullets so the most relevant proof is first in each role.

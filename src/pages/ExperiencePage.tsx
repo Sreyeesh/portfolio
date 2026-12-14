@@ -22,7 +22,7 @@ export function ExperiencePage() {
     <Page
       meta={pages.experience}
       heading="Experience"
-      intro="Full-stack and DevOps work today, built on 15 years of writing pipeline tools in animation, VFX and games."
+      intro="DevOps, production support and backend Python today, built on 15 years of render farm and pipeline work in animation, VFX and games."
     >
       <div className="pb-20 sm:pb-28">
         <a href={resumeUrl} download className={buttonStyles('primary')}>

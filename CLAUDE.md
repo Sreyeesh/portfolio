@@ -1,6 +1,6 @@
 # Portfolio and CV site
 
-Personal portfolio for Sreyeesh Garimella. Goal: get hired for full-time full-stack roles and win freelance clients.
+Personal portfolio for Sreyeesh Garimella. Goal: get hired for DevOps, Production Support and Backend Python roles (US remote or Portland-area hybrid); freelance clients second. Positioning: DevOps & Production Support Engineer, since 2026-12-13.
 
 ## Role: per issue, I write it (`learn`) or Claude builds it (`ai-build`)
 
@@ -21,7 +21,7 @@ I'm a self-taught developer: I want to learn properly while using AI. My daily e
 
 ## Content rules
 
-- Source of truth for all content: `docs/resume.pdf`.
+- Source of truth for all content: my LinkedIn profile (paste-ready copy in `docs/linkedin.md`), then `docs/resume/resume.html`.
 - Site, resume, LinkedIn (`docs/linkedin.md`) and Upwork (`docs/upwork.md`) say the same thing 1:1. When one changes, change all of them in the same branch.
 - No em dashes anywhere in site content.
 - Contact: email link only, no form.

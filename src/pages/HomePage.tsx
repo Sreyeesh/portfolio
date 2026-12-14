@@ -53,7 +53,7 @@ export function HomePage() {
         </div>
 
         <p className="mt-10">
-          Open to full-time roles and freelance projects. {profile.workAuthorization}.
+          Open to DevOps, production support and backend Python roles, US remote or Portland-area hybrid. {profile.workAuthorization}.
         </p>
         <div className="mt-5 flex flex-wrap gap-3">
           <TransitionLink to="/projects" className={buttonStyles('primary')}>
