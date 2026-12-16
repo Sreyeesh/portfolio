@@ -37,7 +37,7 @@ export function ContactPage() {
     <Page
       meta={pages.contact}
       heading="Contact"
-      intro="Hiring for a DevOps and Production Engineer role? Email is the best way to reach me."
+      intro="Hiring for a DevOps and Infrastructure Engineer role or infrastructure/automation consulting? Email is the best way to reach me."
       // Availability, with a softly pulsing dot (still, with reduced motion).
       actions={
         <p className="inline-flex items-center gap-2.5 rounded-2xl border border-line bg-surface px-4 py-2 text-sm font-semibold sm:rounded-full">
@@ -45,7 +45,7 @@ export function ContactPage() {
             <span className="absolute inline-flex size-full animate-ping rounded-full bg-key opacity-60" />
             <span className="relative inline-flex size-2.5 rounded-full bg-key-dark" />
           </span>
-          Open to full-time roles
+          Open to US Remote / Hybrid &amp; Consulting
         </p>
       }
     >
@@ -53,9 +53,9 @@ export function ContactPage() {
       {/* One card for hiring managers, with a pre-filled subject line. */}
       <ul className="grid max-w-xl gap-6">
         <li data-reveal="" className={cardStyle}>
-          <h2 className="text-xl font-bold [font-stretch:112%]">Hiring for a full-time role?</h2>
+          <h2 className="text-xl font-bold [font-stretch:112%]">Hiring for a role or consulting?</h2>
           <p className="mt-2 text-muted">
-            DevOps and Production Engineer roles, US remote or Portland-area hybrid. {profile.workAuthorization}.
+            Open to US Remote / Hybrid roles and infrastructure/automation consulting. {profile.workAuthorization}.
           </p>
           <div className="mt-auto pt-6">
             <a href={mailtoLink('Full-time role')} className={buttonStyles('primary')}>

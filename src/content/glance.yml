@@ -4,20 +4,21 @@
 # size: large (2x2), wide (2x1) or small (1x1). tone: plain, inverse or accent.
 # to: optional path on this site; the whole tile becomes a link.
 
-- value: 15 years
-  label: keeping studio render farms and pipelines running
-  detail: Linux, Python and Bash at Blizzard Entertainment, Walt Disney Animation Studios and Boulder Media.
+- value: 10 years
+  label: running Linux compute at production scale
+  detail: Regulated platforms, web apps and VFX/animation pipelines at Blizzard, Disney Animation and Boulder Media.
   size: large
   tone: inverse
   to: /experience#studio-heading
-- value: 200+ nodes
-  label: Linux render fleet at Boulder Media
-  detail: On-premise, AWS and Google Cloud
+- value: Tractor -> Grafana
+  label: Real-time render & pipeline observability
+  detail: Python/Lua tools & farm health dashboards
   size: small
   tone: accent
-  to: /experience#studio-heading
+  to: /projects#cloud-infra-automation
 - value: DevOps
   label: on a regulated internet voting platform
+  detail: AWS CloudFormation, GitLab CI/CD and Ansible
   size: small
   to: /experience#software-heading
 - value: PyCon
@@ -26,17 +27,17 @@
   size: small
   to: /#talks-heading
 - value: opera.ee
-  label: Production Django APIs and GitLab CI/Ansible fixes
+  label: Same-day GitLab CI/CD & Django checkout
   detail: Senior Full-Stack Developer (Contract) at Thorgate
   size: small
   to: /projects#opera-ee
 - value: AWS · GCP · Docker · CI/CD
   label: Cloud infrastructure, containers and observability
-  detail: GitLab CI, GitHub Actions, Ansible, Grafana and ELK Stack
+  detail: Linux, GitLab CI/CD, Ansible, CloudFormation, Grafana and ELK Stack
   size: wide
   to: /experience#software-heading
 - value: Built & operated
   label: ToucanTutoring, a containerized production service
-  detail: Docker Compose, GitHub Actions CI, age-encrypted backups and restore drills
+  detail: Docker Compose, GitHub Actions CI, age-encrypted secrets and backup restore tests
   size: wide
   to: /projects#toucan-tutoring

@@ -11,8 +11,8 @@ import { resumeUrl } from '../lib/links'
 // Section order and headings. `Record<JobCategory, string>` means TypeScript
 // makes sure every category has a heading, so none can be forgotten.
 const sectionHeadings: Record<JobCategory, string> = {
-  software: 'DevOps and Production Engineering',
-  studio: 'Production Engineering: Animation, VFX and Games',
+  software: 'DevOps and Infrastructure Engineering',
+  studio: 'Studio Render and Pipeline Ops: Animation, VFX and Games',
   other: 'Other experience',
 }
 const sectionOrder: JobCategory[] = ['software', 'studio', 'other']
@@ -22,7 +22,7 @@ export function ExperiencePage() {
     <Page
       meta={pages.experience}
       heading="Experience"
-      intro="DevOps and Production Engineer with 15+ years keeping Linux systems, cloud environments (AWS and GCP), batch/compute workflows, and CI/CD pipelines reliable under hard production deadlines."
+      intro="DevOps and Infrastructure Engineer with 10 years running Linux compute at production scale across regulated platforms, web applications, and VFX/animation render pipelines."
     >
       <div className="pb-20 sm:pb-28">
         <a href={resumeUrl} download className={buttonStyles('primary')}>

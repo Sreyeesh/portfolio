@@ -1,12 +1,9 @@
 # Education on the Experience page.
-# Checked by EducationSchema in schema.ts. Source: docs/resume.pdf. No em dashes.
+# Checked by EducationSchema in schema.ts. Source: docs/linkedin.md. No em dashes.
 
-- school: iAnimate.net
-  credential: Character Animation
-  years: "2013"
 - school: California State University, Northridge
-  credential: Art, Animation
+  credential: "Coursework in Art & Animation"
   years: 2010 to 2012
 - school: College of the Canyons
-  credential: Associate of Arts, Animation
+  credential: "Associate of Arts, Art & Animation"
   years: 2007 to 2010

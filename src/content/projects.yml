@@ -1,5 +1,5 @@
 # Projects shown on the Projects page, in this order.
-# Checked by ProjectSchema in schema.ts. Source: docs/resume/resume.html. No em dashes.
+# Checked by ProjectSchema in schema.ts. Source: docs/linkedin.md. No em dashes.
 
 - slug: toucan-tutoring
   name: ToucanTutoring
@@ -8,10 +8,10 @@
     to replace manual Notion and spreadsheet billing with one reliable,
     CI-gated system for tracking sessions, hours, budgets and invoices.
   role: DevOps, infrastructure and backend engineer (built and operated end to end).
-  stack: [Docker Compose, GitHub Actions CI, Python / Django REST Framework, PostgreSQL, Redis, age encryption, React, Vitest]
+  stack: [Docker Compose, GitHub Actions CI, Python / Django REST Framework, PostgreSQL, age encryption, React, Vitest]
   highlights:
-    - Automated GitHub Actions CI pipeline running linting, Django and Vitest test suites, database migration checks and builds before every release.
-    - Containerized deployment with separate development and production Docker Compose stacks, age-encrypted secrets, automated database backups and tested restore drills.
+    - Automated GitHub Actions CI pipeline gating every push with linting, Django and Vitest test suites, database migration checks and builds before release.
+    - Containerized deployment with separate development and production Docker Compose stacks, age-encrypted secrets, automated database backups and regular backup restore tests.
     - Replaced manual spreadsheet workflows with server-side PDF invoice generation and duplicate-session validation to prevent billing errors.
     - Secured API endpoints with DRF token and Django session authentication, restricting administrative operations to staff accounts.
   links:
@@ -24,15 +24,16 @@
 - slug: cloud-infra-automation
   name: Cloud & Client Infrastructure Automation (Toucan Studios OÜ)
   summary: >-
-    Cloud operations and internal automation case study: stabilized Linux
-    worker infrastructure and replaced repetitive manual ops requests with
-    self-service CLI tooling for non-infrastructure teams.
+    Cloud operations, VFX pipeline automation and real-time render
+    observability across NDA client engagements: AWS/GCP worker fleets,
+    self-service ops CLI scripts, Python/Lua lighting tools and
+    Tractor-to-Grafana dashboards.
   role: DevOps & Automation Engineer (Owner) at Toucan Studios OÜ.
-  stack: [GCP VMs, AWS, Redis, Celery, Linux CLI, Python, Bash]
+  stack: [AWS, GCP, Python, Bash, Lua, Tractor, Grafana, Redis, Celery, Linux CLI]
   highlights:
-    - Monitored storage and compute capacity on GCP VMs running background workers, proactively resolving bottlenecks to keep Redis and Celery queues healthy.
-    - Operated and maintained Linux and cloud workloads across GCP and AWS with consistent configuration and predictable recovery workflows.
-    - Built self-service Python and Bash CLI automation tooling so non-infrastructure teams could execute routine operational tasks independently and safely.
+    - Operated AWS and GCP compute instances backing Redis and Celery worker fleets for production clients, monitoring storage and compute capacity to keep queues healthy.
+    - Wrote self-service Python and Bash CLI automation scripts so engineering teams could trigger worker restarts, queue checks and routine deployments without waiting on manual ops.
+    - Built Python and Lua lighting and pipeline automation tools for a major VFX studio and routed Tractor queue metrics into Grafana so leads could spot stuck jobs in real time instead of waiting on manual farm checks.
   links: []
 
 - slug: opera-ee
@@ -44,9 +45,9 @@
   role: Senior Full-Stack Developer (Part-time Contract) at Thorgate.
   stack: [Python, Django, GitLab CI/CD, Ansible, PostgreSQL, Docker, REST APIs, React, TypeScript, Playwright]
   highlights:
-    - Diagnosed and resolved a Python and Ansible version conflict that was blocking automated GitLab CI/CD deployments, restoring reliable release pipelines.
-    - Integrated external ticketing and payment provider APIs (including Koobin) into the Django REST API and PostgreSQL data model, replacing a multi-redirect booking flow with seat previews and multi-performance booking.
-    - Contributed to the online intermission pre-order system supporting Estonian bank payments, verified end to end with Playwright and Postman.
+    - Fixed a Python and Ansible dependency conflict that had blocked automated deployments, restoring same-day GitLab CI/CD releases.
+    - Replaced the multi-redirect checkout with interactive seat previews and online intermission pre-orders in Django and React/TypeScript within the existing PostgreSQL data model.
+    - Integrated the Koobin ticketing API with Estonian bank payments and covered checkout end to end with Playwright.
   links:
     - label: Visit opera.ee
       href: https://www.opera.ee

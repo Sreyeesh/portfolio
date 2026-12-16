@@ -10,7 +10,7 @@ import { axeViolations, renderRoute } from './test/helpers'
 
 // Every page: its URL, its h1 and the start of its tab title.
 const routes = [
-  { path: '/', heading: 'Sreyeesh Garimella', title: 'Sreyeesh Garimella | DevOps & Production Engineer' },
+  { path: '/', heading: 'Sreyeesh Garimella', title: 'Sreyeesh Garimella | DevOps & Infrastructure Engineer' },
   { path: '/projects', heading: 'Projects', title: 'Projects |' },
   { path: '/experience', heading: 'Experience', title: 'Experience |' },
   { path: '/contact', heading: 'Contact', title: 'Contact |' },
@@ -122,13 +122,13 @@ describe('experience page', () => {
     )
   })
 
-  it('shows the DevOps and Production Engineering section headings with stable anchor IDs', () => {
+  it('shows the DevOps and Infrastructure Engineering section headings with stable anchor IDs', () => {
     renderRoute('/experience')
     expect(
-      screen.getByRole('heading', { level: 2, name: 'DevOps and Production Engineering' }),
+      screen.getByRole('heading', { level: 2, name: 'DevOps and Infrastructure Engineering' }),
     ).toHaveAttribute('id', 'software-heading')
     expect(
-      screen.getByRole('heading', { level: 2, name: 'Production Engineering: Animation, VFX and Games' }),
+      screen.getByRole('heading', { level: 2, name: 'Studio Render and Pipeline Ops: Animation, VFX and Games' }),
     ).toHaveAttribute('id', 'studio-heading')
   })
 })
@@ -165,7 +165,9 @@ describe('home page', () => {
     renderRoute('/')
     const hero = screen.getByRole('heading', { level: 1 }).closest('section')!
     expect(
-      within(hero).getByText(`${profile.location} · ${profile.workAuthorization} · Open to US Remote / Hybrid`),
+      within(hero).getByText(
+        `${profile.location} · ${profile.workAuthorization} · Open to US Remote / Hybrid roles and infrastructure/automation consulting.`,
+      ),
     ).toBeInTheDocument()
 
     const resumeLink = within(hero).getByRole('link', { name: 'Download resume (PDF)' })
@@ -238,7 +240,7 @@ describe('home page', () => {
     const links = screen.getAllByRole('link', { name: 'Download resume (PDF)' })
     expect(links.length).toBeGreaterThan(0)
     for (const link of links) {
-      expect(link).toHaveAttribute('href', '/Sreyeesh_Garimella_DevOps_Production_Engineer_Resume.pdf')
+      expect(link).toHaveAttribute('href', '/Sreyeesh_Garimella_DevOps_Infrastructure_Engineer_Resume.pdf')
       expect(link).toHaveAttribute('download')
     }
   })
@@ -265,9 +267,10 @@ describe('home page at a glance', () => {
     const section = screen.getByRole('region', { name: 'At a glance' })
     expect(within(section).getAllByRole('listitem').length).toBeGreaterThanOrEqual(6)
     expect(
-      within(section).getByRole('link', { name: '15 years keeping studio render farms and pipelines running' }),
+      within(section).getByRole('link', { name: '10 years running Linux compute at production scale' }),
     ).toHaveAttribute('href', '/experience#studio-heading')
-    expect(within(section).getByText('200+ nodes')).toBeInTheDocument()
+    expect(within(section).getByText('Tractor -> Grafana')).toBeInTheDocument()
+    expect(within(section).queryByText(/200\+ nodes/i)).not.toBeInTheDocument()
     // The site is about development, not mentoring.
     expect(within(section).queryByText(/mentored/i)).not.toBeInTheDocument()
   })

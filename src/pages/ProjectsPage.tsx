@@ -8,7 +8,7 @@ export function ProjectsPage() {
     <Page
       meta={pages.projects}
       heading="Projects"
-      intro="Production engineering and automation work, from containerized services and cloud infrastructure tooling to CI/CD pipelines and ticketing integrations."
+      intro="DevOps and infrastructure engineering work, from containerized services and AWS/GCP automation tooling to CI/CD pipelines and ticketing integrations."
     >
       {projects.map((project) => (
         <ProjectEntry key={project.slug} project={project} />
