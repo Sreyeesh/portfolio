@@ -1,6 +1,6 @@
 # Portfolio and CV site
 
-Personal portfolio for Sreyeesh Garimella. Goal: get hired for DevOps, Production Support and Backend Python roles (US remote or Portland-area hybrid), full-time only, no freelance. Positioning: DevOps & Production Support Engineer, since 2026-12-13.
+Personal portfolio for Sreyeesh Garimella. Positioning: DevOps & Infrastructure Engineer, since 2026-12-15. Open to US Remote / Hybrid roles and infrastructure/automation consulting. Source of truth: `docs/linkedin.md`.
 
 ## Role: per issue, I write it (`learn`) or Claude builds it (`ai-build`)
 
