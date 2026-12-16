@@ -1,14 +1,14 @@
 # My profile, shown across the site.
-# Checked by ProfileSchema in schema.ts. Source: docs/resume.pdf. No em dashes.
+# Checked by ProfileSchema in schema.ts. Source: docs/linkedin.md and docs/resume/resume.html. No em dashes.
 
 name: Sreyeesh Garimella
 # Word for word the same as the LinkedIn headline and the resume title line.
-title: "DevOps & Production Support Engineer | Python, Linux, AWS, Docker, GitLab CI | Ex-Blizzard, Disney Animation | PyCon Speaker"
+title: "DevOps & Production Engineer"
 # file is a key into photoFiles in schema.ts, since YAML can't import images.
 photo:
   file: pycon
   alt: Sreyeesh Garimella speaking on stage at PyCon Estonia 2025
-location: Portland, OR area
+location: "Newberg, OR (Portland Metro)"
 email: toucan.sg@gmail.com
 
 github:
@@ -21,45 +21,68 @@ imdb:
   label: Film and games credits on IMDb
   href: https://www.imdb.com/name/nm4803281/
 
-workAuthorization: US citizen, no sponsorship needed
-tagline: I automate, scale and support reliable production systems.
+workAuthorization: "US Citizen"
+tagline: "15+ years keeping Linux systems, cloud environments (AWS & GCP), batch/compute workflows, and CI/CD pipelines reliable under hard production deadlines."
 
 # One item per paragraph.
 summary:
   - >-
-    I keep Linux infrastructure, hybrid cloud workloads and Python applications
-    running under hard deadlines, in places where downtime is not an option.
+    I am a DevOps and Production Engineer focused on keeping Linux systems,
+    cloud infrastructure (AWS and GCP), distributed compute workflows, and
+    CI/CD pipelines reliable under hard production deadlines.
   - >-
-    As a DevOps engineer at Smartmatic-Cybernetica, I ran GitLab CI/CD, Docker,
-    Ansible and AWS for a regulated internet voting platform, with Grafana and
-    the ELK Stack for monitoring and root-cause analysis.
+    At Smartmatic-Cybernetica, I maintained GitLab CI/CD pipelines, Docker
+    containers, Ansible automation, and AWS CloudFormation infrastructure under
+    formal change control for a regulated internet voting platform, using
+    Grafana and the ELK Stack for observability and root cause analysis.
   - >-
-    Before that, I spent 15 years in animation, VFX and games at Blizzard
-    Entertainment, Walt Disney Animation Studios and Boulder Media, writing
-    Python and Bash automation and supporting Linux render farms across
-    on-premise, AWS and Google Cloud, including a 200+ node fleet at Boulder
-    Media.
+    Through Toucan Studios OÜ, I build, containerize, and operate production
+    services and client infrastructure: Docker Compose stacks, GitHub Actions
+    CI, age-encrypted backups with restore drills, GCP/AWS background workers
+    (Redis and Celery), and self-service Linux CLI automation, alongside
+    Python/Django backend and pipeline work such as opera.ee.
   - >-
-    I also build backend Python: Django services, third-party API integrations
-    such as Koobin ticketing and payments for the Estonian National Opera, and
-    ToucanTutoring, my own billing app, with automated tests in Playwright and
-    Vitest.
+    Earlier, I spent 15+ years in animation, VFX, and games at Blizzard
+    Entertainment, Walt Disney Animation Studios, and Boulder Media, writing
+    Python and Bash automation and operating hybrid Linux render farms (up to
+    200+ nodes across on-premise, AWS, and GCP) with Tractor and Deadline.
 
 skills:
-  - name: DevOps and Cloud
-    items: [Linux, Docker, Docker Compose, Ansible, GitLab CI/CD, GitHub Actions, AWS, CloudFormation, Google Cloud (GCP), Terraform]
-  - name: Monitoring and support
-    items: [Grafana, ELK Stack, Incident triage, Root-cause analysis, Deadline, Tractor]
-  - name: Languages
-    items: [Python, Bash, SQL, TypeScript, JavaScript, HTML, CSS]
-  - name: Backend
-    items: [Django, Django REST Framework, Flask, Node.js, REST APIs, PostgreSQL, MySQL]
-  - name: Testing
-    items: [Pytest, Playwright, Postman, Vitest, React Testing Library]
-  - name: Frontend
-    items: [React, Vite, Tailwind CSS]
-  - name: Ways of working
-    items: [Git, Jira, Agile/Scrum, Code review, Change control, AI-assisted development (Claude Code)]
+  - name: "Cloud & Infrastructure"
+    items:
+      - Linux Administration
+      - "AWS (CloudFormation, EC2, S3)"
+      - Google Cloud (GCP)
+      - "Batch & Distributed Compute Workflows"
+  - name: "DevOps, Containers & CI/CD"
+    items:
+      - Docker
+      - Docker Compose
+      - GitLab CI/CD
+      - GitHub Actions
+      - Ansible
+      - Git
+      - Formal Change Control
+  - name: "Observability & Reliability"
+    items:
+      - Grafana
+      - ELK Stack
+      - Tractor
+      - Deadline
+      - "Log & Incident Triage"
+      - Root Cause Analysis
+      - "Encrypted Backups & Restore Drills"
+  - name: "Languages, Backend & Data"
+    items:
+      - Python
+      - Bash
+      - Lua
+      - SQL
+      - TypeScript
+      - Django
+      - PostgreSQL
+      - Redis
+      - Celery
 
 # File name inside public/.
-resumeFile: Sreyeesh_Garimella_Resume.pdf
+resumeFile: Sreyeesh_Garimella_DevOps_Production_Engineer_Resume.pdf

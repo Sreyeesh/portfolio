@@ -2,13 +2,15 @@ import { screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it } from 'vitest'
 import { pages } from './content/pages'
+import { projects } from './content/projects'
 import { profile } from './content/site'
+import { resumeUrl } from './lib/links'
 import { navItems } from './navigation'
 import { axeViolations, renderRoute } from './test/helpers'
 
 // Every page: its URL, its h1 and the start of its tab title.
 const routes = [
-  { path: '/', heading: 'Sreyeesh Garimella', title: 'Sreyeesh Garimella | DevOps & Production Support Engineer' },
+  { path: '/', heading: 'Sreyeesh Garimella', title: 'Sreyeesh Garimella | DevOps & Production Engineer' },
   { path: '/projects', heading: 'Projects', title: 'Projects |' },
   { path: '/experience', heading: 'Experience', title: 'Experience |' },
   { path: '/contact', heading: 'Contact', title: 'Contact |' },
@@ -149,6 +151,31 @@ describe('home page', () => {
     expect(photo).toHaveAttribute('srcset', expect.stringContaining('800w'))
   })
 
+  it('shows the hero location, work authorization, and primary CTAs', () => {
+    renderRoute('/')
+    const hero = screen.getByRole('heading', { level: 1 }).closest('section')!
+    expect(
+      within(hero).getByText(`${profile.location} · ${profile.workAuthorization} · Open to US Remote / Hybrid`),
+    ).toBeInTheDocument()
+
+    const resumeLink = within(hero).getByRole('link', { name: 'Download resume (PDF)' })
+    expect(resumeLink).toHaveAttribute('href', resumeUrl)
+    expect(resumeLink).toHaveAttribute('download')
+
+    expect(within(hero).getByRole('link', { name: 'GitHub' })).toHaveAttribute('href', profile.github.href)
+    if (profile.linkedin) {
+      expect(within(hero).getByRole('link', { name: 'LinkedIn' })).toHaveAttribute('href', profile.linkedin.href)
+    }
+  })
+
+  it('keeps page metadata free of em dashes and the home description within 155 characters', () => {
+    expect(pages.home.description.length).toBeLessThanOrEqual(155)
+    for (const page of Object.values(pages)) {
+      expect(page.title).not.toContain('\u2014')
+      expect(page.description).not.toContain('\u2014')
+    }
+  })
+
   it('shows each project as a card linking to its section on the Projects page', () => {
     renderRoute('/')
     const section = screen.getByRole('region', { name: 'Selected projects' })
@@ -161,12 +188,15 @@ describe('home page', () => {
     renderRoute('/')
     const section = screen.getByRole('region', { name: 'Selected projects' })
     const dot = (name: string) => within(section).getByRole('button', { name: `Show ${name}` })
+    const portfolioIndex = projects.findIndex((project) => project.slug === 'portfolio')
 
     expect(dot('ToucanTutoring')).toHaveAttribute('aria-current', 'true')
 
     await user.click(dot('sreyeeshgarimella.com'))
     expect(dot('sreyeeshgarimella.com')).toHaveAttribute('aria-current', 'true')
-    expect(within(section).getByText('Project 3 of 3: sreyeeshgarimella.com')).toBeInTheDocument()
+    expect(
+      within(section).getByText(`Project ${portfolioIndex + 1} of ${projects.length}: sreyeeshgarimella.com`),
+    ).toBeInTheDocument()
   })
 
   it('shows the career timeline with both eras', () => {
@@ -178,9 +208,10 @@ describe('home page', () => {
 
   it('shows every skill group with its skills', () => {
     renderRoute('/')
-    const languages = screen.getByRole('list', { name: 'Languages' })
-    expect(within(languages).getByText('TypeScript')).toBeInTheDocument()
-    expect(screen.getByRole('list', { name: 'DevOps and Cloud' })).toBeInTheDocument()
+    for (const group of profile.skills) {
+      const list = screen.getByRole('list', { name: group.name })
+      expect(within(list).getByText(group.items[0])).toBeInTheDocument()
+    }
   })
 
   it('shows the PyCon Estonia talk with a click-to-play video', () => {
@@ -197,7 +228,7 @@ describe('home page', () => {
     const links = screen.getAllByRole('link', { name: 'Download resume (PDF)' })
     expect(links.length).toBeGreaterThan(0)
     for (const link of links) {
-      expect(link).toHaveAttribute('href', '/Sreyeesh_Garimella_Resume.pdf')
+      expect(link).toHaveAttribute('href', '/Sreyeesh_Garimella_DevOps_Production_Engineer_Resume.pdf')
       expect(link).toHaveAttribute('download')
     }
   })
