@@ -1,5 +1,5 @@
 # Talks shown on the home page.
-# Checked by TalkSchema in schema.ts. Source: docs/resume.pdf. No em dashes.
+# Checked by TalkSchema in schema.ts. Source: docs/resume/resume.html. No em dashes.
 
 - title: Python in the Film Industry
   event: PyCon Estonia
@@ -7,3 +7,7 @@
   video:
     youtubeId: D588wFHuzZo
     title: "PyCon Estonia 2025: Python in the Film Industry by Sreyeesh Garimella"
+  summary: >-
+    How Python automation, queue observability (Tractor, Grafana), and
+    Linux/cloud compute workflows keep high-throughput studio pipelines running
+    on strict delivery schedules.

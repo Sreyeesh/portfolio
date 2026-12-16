@@ -26,16 +26,17 @@
   size: small
   to: /#talks-heading
 - value: opera.ee
-  label: Ticketing and payment integrations for the Estonian National Opera
-  detail: Senior full-stack developer at Thorgate
+  label: Production Django APIs and GitLab CI/Ansible fixes
+  detail: Senior Full-Stack Developer (Contract) at Thorgate
   size: small
   to: /projects#opera-ee
-- value: AWS · Docker · GitLab CI
-  label: From pipeline to production
-  detail: Ansible, Grafana and the ELK Stack
+- value: AWS · GCP · Docker · CI/CD
+  label: Cloud infrastructure, containers and observability
+  detail: GitLab CI, GitHub Actions, Ansible, Grafana and ELK Stack
   size: wide
   to: /experience#software-heading
-- value: Built & run
-  label: ToucanTutoring, my own work management and billing app
+- value: Built & operated
+  label: ToucanTutoring, a containerized production service
+  detail: Docker Compose, GitHub Actions CI, age-encrypted backups and restore drills
   size: wide
   to: /projects#toucan-tutoring

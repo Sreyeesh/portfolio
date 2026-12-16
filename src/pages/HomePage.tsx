@@ -1,7 +1,7 @@
 import { BentoGrid } from '../components/BentoGrid'
 import { buttonStyles } from '../components/buttonStyles'
-import { TransitionLink } from '../components/TransitionLink'
 import { CareerTimeline } from '../components/CareerTimeline'
+import { Icon } from '../components/Icon'
 import { ProfilePhoto } from '../components/ProfilePhoto'
 import { ProjectCarousel } from '../components/ProjectCarousel'
 import { Section } from '../components/Section'
@@ -48,20 +48,29 @@ export function HomePage() {
           <ProfilePhoto photo={profile.photo} className="order-first size-44 lg:order-none lg:size-64" />
         </div>
 
-        <div className="mt-10 max-w-[44rem]">
-          <CareerTimeline eras={eras} />
-        </div>
-
-        <p className="mt-10">
-          Open to DevOps, production support and backend Python roles, US remote or Portland-area hybrid. {profile.workAuthorization}.
+        <p className="mt-8 text-base font-medium text-muted">
+          {profile.location} · {profile.workAuthorization} · Open to US Remote / Hybrid
         </p>
+
         <div className="mt-5 flex flex-wrap gap-3">
-          <TransitionLink to="/projects" className={buttonStyles('primary')}>
-            View projects
-          </TransitionLink>
-          <a href={resumeUrl} download className={buttonStyles('secondary')}>
+          <a href={resumeUrl} download className={`${buttonStyles('primary')} gap-2`}>
+            <Icon name="resume" className="size-5" />
             Download resume (PDF)
           </a>
+          <a href={profile.github.href} className={`${buttonStyles('secondary')} gap-2`}>
+            <Icon name="github" className="size-5" />
+            GitHub
+          </a>
+          {profile.linkedin && (
+            <a href={profile.linkedin.href} className={`${buttonStyles('secondary')} gap-2`}>
+              <Icon name="linkedin" className="size-5" />
+              LinkedIn
+            </a>
+          )}
+        </div>
+
+        <div className="mt-10 max-w-[44rem]">
+          <CareerTimeline eras={eras} />
         </div>
       </section>
 

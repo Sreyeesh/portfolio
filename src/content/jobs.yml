@@ -3,16 +3,16 @@
 # category: software (shown first), studio (earlier career) or other.
 # Leave out end for a current role; it shows as Present.
 
-- role: Full-Stack Developer
+- role: "DevOps & Automation Engineer (Owner)"
   company: Toucan Studios OÜ / SG Production OÜ
   location: Remote
   start: Jul 2022
   category: software
   highlights:
-    - Architected, built and operate ToucanTutoring, a production Django REST Framework, PostgreSQL and React app that replaced a manual Notion and spreadsheet workflow for sessions, budgets and invoices.
-    - Containerized separate development and production stacks with Docker Compose, with encrypted backups (age) and regular restore drills.
-    - Built a GitHub Actions CI pipeline that runs linting, Django and Vitest tests, and migration checks on every change.
-    - Engineered server-side PDF invoicing with duplicate-session validation, and secured the APIs with DRF token and Django session authentication.
+    - Containerized and operate ToucanTutoring (Python/Django REST Framework, PostgreSQL, Redis, React) across separate development and production Docker Compose stacks, replacing manual spreadsheet workflows with automated server-side PDF invoicing and duplicate-session validation.
+    - Built a GitHub Actions CI pipeline running linting, Django and Vitest test suites, and database migration checks before release, paired with age-encrypted secrets and backups plus tested restore drills.
+    - Monitored storage and compute capacity on GCP VMs and AWS workloads running background workers, keeping Redis and Celery queues healthy under production load.
+    - Built self-service Linux CLI and Python/Bash automation tooling so non-infrastructure teams can run routine operational workflows independently.
 - role: Senior Full-Stack Developer (Part-time Contract)
   company: Thorgate
   location: Tallinn, Estonia
@@ -20,9 +20,9 @@
   end: Apr 2026
   category: software
   highlights:
-    - Delivered production full-stack features for the Estonian National Opera’s (opera.ee) ticketing and payments platform using Python, Django, React and TypeScript.
-    - Integrated third-party ticketing and payment APIs, including Koobin and Estonian bank payments, and verified them end to end with Playwright and Postman.
-    - Managed deployments through GitLab CI/CD, Docker and Ansible, resolving a pipeline-breaking Python and Ansible version conflict to restore automated releases.
+    - Delivered production Python, Django, PostgreSQL, React, and TypeScript features for the Estonian National Opera (opera.ee) ticketing and payments platform.
+    - Integrated third-party ticketing and payment APIs (including Koobin and Estonian bank payments) and validated end-to-end flows with Playwright and Postman.
+    - Operated deployments through GitLab CI/CD, Docker, and Ansible, diagnosing and resolving a pipeline-breaking Python and Ansible version conflict to restore automated releases.
 - role: DevOps Engineer
   company: Smartmatic-Cybernetica Centre of Excellence for Internet Voting
   location: Tartu, Estonia
@@ -30,7 +30,7 @@
   end: Aug 2024
   category: software
   highlights:
-    - Built and maintained GitLab CI/CD pipelines to automate build, test and deployment workflows across a secure, regulated internet voting platform.
+    - Built and maintained GitLab CI/CD pipelines to automate build, test, and deployment workflows across a secure, regulated internet voting platform.
     - Automated server configuration and application deployments using Ansible playbooks and Bash scripts.
     - Containerized core services with Docker to enforce environment parity between testing and production.
     - Managed AWS infrastructure as code with CloudFormation under formal change-control and security review processes.
@@ -42,10 +42,10 @@
   end: Nov 2021
   category: studio
   highlights:
-    - Provided front-line technical production support and observability for In-Game Cinematics, monitoring render farm health, node performance and job telemetry across Tractor and Deadline queues.
-    - Built Python and Bash tools to automate job triage, failure detection and queue monitoring, cutting manual triage time and minimizing artist downtime.
-    - Administered a distributed Linux compute environment across on-premise and cloud infrastructure, optimizing cloud usage to reduce rendering costs.
-    - Tracked and escalated pipeline, software and infrastructure incidents to engineering and IT teams, keeping production supervisors updated on render delivery.
+    - Provided front-line production engineering support and observability for In-Game Cinematics, monitoring render farm health, node performance, and job telemetry across Tractor and Deadline queues.
+    - Built Python and Bash tools to automate job triage, failure detection, and queue monitoring, cutting manual triage time and minimizing artist downtime.
+    - Administered a distributed Linux compute environment across on-premise and cloud infrastructure, optimizing cloud usage to control rendering costs.
+    - Triaged and escalated pipeline, software, and infrastructure incidents to engineering and IT teams, keeping production supervisors updated on render delivery.
 - role: Render Wrangler
   company: Boulder Media
   location: Dublin, Ireland
@@ -53,10 +53,10 @@
   end: Jan 2021
   category: studio
   highlights:
-    - Operated and monitored a 200+ node Linux render farm handling CPU and GPU rendering workloads (including Redshift) across on-premise infrastructure, AWS and Google Cloud.
-    - Prioritized render queues, allocated CPU and GPU node pools, and monitored compute and storage performance to meet daily studio deadlines.
-    - Wrote Python and Bash scripts to automate fleet management, job scheduling, error triage and operational reporting.
-    - Managed hybrid cloud burst capacity during peak production to balance throughput and reduce cloud rendering costs.
+    - Operated and monitored a 200+ node Linux render farm handling CPU and GPU rendering workloads (including Redshift) across on-premise infrastructure, AWS, and Google Cloud (GCP).
+    - Prioritized batch render queues, allocated CPU and GPU node pools, and monitored compute and storage performance to meet daily studio deadlines.
+    - Wrote Python and Bash scripts to automate fleet management, job scheduling, log and error triage, and operational reporting.
+    - Managed hybrid cloud burst capacity during peak production to balance throughput against cloud rendering spend.
 - role: Assistant Technical Director
   company: Walt Disney Animation Studios
   location: Burbank, CA
@@ -65,8 +65,8 @@
   category: studio
   highlights:
     - Developed and maintained Python and Bash scripts to automate shot setup and eliminate repetitive pipeline tasks for production artists.
-    - Diagnosed and resolved pipeline, tool and render failures across departments to prevent bottlenecks and keep shots on schedule.
-    - Supported production data workflows and worked with Pipeline TDs and engineering teams to test software updates and resolve technical issues.
+    - Diagnosed and resolved pipeline, tool, and render failures across departments to prevent bottlenecks and keep shots on schedule.
+    - Supported production data workflows and partnered with Pipeline TDs and engineering teams to validate software updates and resolve technical incidents.
 - role: Pipeline Technical Director
   company: Encore
   location: Burbank, CA
@@ -74,9 +74,9 @@
   end: Feb 2019
   category: studio
   highlights:
-    - Built, tested and maintained Python and Bash pipeline tools to automate asset tracking in ShotGrid and ftrack, and batch job submission to Deadline and Tractor.
+    - Built, tested, and maintained Python and Bash pipeline tools automating asset tracking (ShotGrid, ftrack) and batch job submission to Deadline and Tractor.
     - Integrated SQL databases with production-tracking workflows and internal studio tools to improve data consistency across departments.
-    - Served as a technical resource for production staff, troubleshooting pipeline bugs, validating tool updates and escalating complex issues to engineering.
+    - Provided front-line technical triage for production staff, debugging pipeline issues, validating tool updates, and escalating complex failures to engineering.
 - role: Render Wrangler
   company: FuseFX
   location: Los Angeles, CA
@@ -84,9 +84,9 @@
   end: Dec 2018
   category: studio
   highlights:
-    - Monitored and managed render queues for CPU and GPU workloads (Redshift), diagnosing failed jobs and optimizing resource allocation to meet delivery deadlines.
-    - Automated compute monitoring, log triage and job coordination with custom Python and Bash scripts.
-    - Managed hybrid rendering workloads across AWS, Google Cloud (GCP) and on-premise hardware, balancing turnaround time against cloud spend.
+    - Monitored and managed batch render queues for CPU and GPU workloads (Redshift), diagnosing failed jobs and optimizing resource allocation to meet delivery deadlines.
+    - Automated compute monitoring, log triage, and job coordination with custom Python and Bash scripts.
+    - Managed hybrid rendering workloads across AWS, Google Cloud (GCP), and on-premise Linux hardware, balancing turnaround time against cloud spend.
 - role: Render Wrangler
   company: CoSA VFX
   location: Los Angeles, CA
@@ -94,8 +94,8 @@
   end: Aug 2018
   category: studio
   highlights:
-    - Administered Linux compute nodes and monitored render queues for CPU and GPU rendering (Redshift) across on-premise and cloud (AWS, Google Cloud) environments.
-    - Built Python and Bash automation tools for node health monitoring, queue management and failure escalation.
+    - Administered Linux compute nodes and monitored batch render queues for CPU and GPU rendering (Redshift) across on-premise, AWS, and Google Cloud (GCP) environments.
+    - Built Python and Bash automation tools for node health monitoring, queue management, and failure escalation.
     - Controlled job priority, CPU and GPU resource allocation, and incident triage to keep the render farm healthy and minimize artist downtime.
 - role: Pipeline, Editing and Production Support Roles
   company: Various Studios
@@ -104,4 +104,4 @@
   end: "2016"
   category: studio
   highlights:
-    - Administered Linux systems supporting production and pipeline workflows, and wrote early Python and Bash automation tools.
+    - Administered Linux systems supporting production and batch pipeline workflows, and wrote early Python and Bash automation tools.

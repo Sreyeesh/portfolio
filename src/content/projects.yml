@@ -1,22 +1,19 @@
 # Projects shown on the Projects page, in this order.
-# Checked by ProjectSchema in schema.ts. Source: docs/resume.pdf. No em dashes.
+# Checked by ProjectSchema in schema.ts. Source: docs/resume/resume.html. No em dashes.
 
 - slug: toucan-tutoring
   name: ToucanTutoring
   summary: >-
-    My own work management tool, like a self-built Monday. It replaced a
-    Notion and spreadsheet setup with one app where I track work, hours,
-    budgets and invoices.
-  role: Designed, built and run it end to end.
-  stack: [Django REST Framework, React, JavaScript, PostgreSQL, Docker Compose, GitHub Actions]
+    End-to-end production service built, containerized, automated and operated
+    to replace manual Notion and spreadsheet billing with one reliable,
+    CI-gated system for tracking sessions, hours, budgets and invoices.
+  role: DevOps, infrastructure and backend engineer (built and operated end to end).
+  stack: [Docker Compose, GitHub Actions CI, Python / Django REST Framework, PostgreSQL, Redis, age encryption, React, Vitest]
   highlights:
-    - Generates client invoice PDFs from session data, with amounts calculated server-side rather than in the browser.
-    - Warns about duplicate sessions to prevent double billing.
-    - API secured with DRF token and Django session authentication, with admin operations restricted to staff accounts.
-    - Tested with the Django test runner, Vitest and React Testing Library.
-    - GitHub Actions CI runs linting, tests, migration checks and builds on every change.
-    - Deployed with Docker Compose, with separate development and production stacks.
-    - Secrets and backups encrypted with age, with restore drills to confirm backups work.
+    - Automated GitHub Actions CI pipeline running linting, Django and Vitest test suites, database migration checks and builds before every release.
+    - Containerized deployment with separate development and production Docker Compose stacks, age-encrypted secrets, automated database backups and tested restore drills.
+    - Replaced manual spreadsheet workflows with server-side PDF invoice generation and duplicate-session validation to prevent billing errors.
+    - Secured API endpoints with DRF token and Django session authentication, restricting administrative operations to staff accounts.
   links:
     - label: Watch the demo on YouTube
       href: https://youtu.be/PWiBo8uNvcA
@@ -24,18 +21,32 @@
     youtubeId: PWiBo8uNvcA
     title: ToucanTutoring demo walkthrough
 
+- slug: cloud-infra-automation
+  name: Cloud & Client Infrastructure Automation (Toucan Studios OÜ)
+  summary: >-
+    Cloud operations and internal automation case study: stabilized Linux
+    worker infrastructure and replaced repetitive manual ops requests with
+    self-service CLI tooling for non-infrastructure teams.
+  role: DevOps & Automation Engineer (Owner) at Toucan Studios OÜ.
+  stack: [GCP VMs, AWS, Redis, Celery, Linux CLI, Python, Bash]
+  highlights:
+    - Monitored storage and compute capacity on GCP VMs running background workers, proactively resolving bottlenecks to keep Redis and Celery queues healthy.
+    - Operated and maintained Linux and cloud workloads across GCP and AWS with consistent configuration and predictable recovery workflows.
+    - Built self-service Python and Bash CLI automation tooling so non-infrastructure teams could execute routine operational tasks independently and safely.
+  links: []
+
 - slug: opera-ee
   name: opera.ee
   summary: >-
-    The Estonian National Opera’s live website and ticketing platform. I
-    contributed features as a contract developer at Thorgate.
-  role: Senior full-stack developer (contract) on the Thorgate team.
-  stack: [Python, Django, REST APIs, React, TypeScript, Playwright, GitLab CI/CD, Ansible]
+    Production Python/Django ticketing and payment integrations for the
+    Estonian National Opera, paired with GitLab CI/CD and Ansible deployment
+    pipeline stabilization on the Thorgate engineering team.
+  role: Senior Full-Stack Developer (Part-time Contract) at Thorgate.
+  stack: [Python, Django, GitLab CI/CD, Ansible, PostgreSQL, Docker, REST APIs, React, TypeScript, Playwright]
   highlights:
-    - Contributed to the online intermission pre-order system, letting guests reserve refreshments ahead of time with Estonian bank payments.
-    - Integrated external ticketing and payment provider APIs, including Koobin, into the platform’s REST API layer within the existing PostgreSQL data model, replacing a multi-redirect booking flow with seat previews and multi-performance booking.
-    - Tested the ticketing and payment integration with Playwright and Postman.
-    - Fixed a Python and Ansible version conflict that was breaking the deployment pipeline.
+    - Diagnosed and resolved a Python and Ansible version conflict that was blocking automated GitLab CI/CD deployments, restoring reliable release pipelines.
+    - Integrated external ticketing and payment provider APIs (including Koobin) into the Django REST API and PostgreSQL data model, replacing a multi-redirect booking flow with seat previews and multi-performance booking.
+    - Contributed to the online intermission pre-order system supporting Estonian bank payments, verified end to end with Playwright and Postman.
   links:
     - label: Visit opera.ee
       href: https://www.opera.ee
@@ -47,13 +58,16 @@
 
 - slug: portfolio
   name: sreyeeshgarimella.com
-  summary: My portfolio and CV site, built as a typed, tested and accessible React app.
-  role: Designed and built it.
-  stack: [React, TypeScript, Vite, Tailwind CSS, Vitest, React Testing Library, GitHub Actions, GitHub Pages]
+  summary: >-
+    CI-validated portfolio and engineering site where strict Zod content
+    schemas, automated WCAG 2.2 AA accessibility checks and Lighthouse CI
+    gates verify every push before publishing to GitHub Pages.
+  role: Designed, engineered and automated end to end.
+  stack: [TypeScript, React, Zod, GitHub Actions, axe accessibility testing, Vite, Tailwind CSS, Vitest, GitHub Pages]
   highlights:
-    - All content lives in YAML files checked by Zod schemas, so a typo or missing field fails the build.
-    - Mobile first and built to WCAG 2.2 AA, with automated accessibility tests.
-    - GitHub Actions runs lint, tests and build, then deploys to GitHub Pages.
+    - Enforces schema-validated YAML content models with Zod strictObject checks so typos, missing fields or unknown keys fail the build immediately.
+    - Runs automated linting, Vitest unit tests, WCAG 2.2 AA accessibility (axe) audits and Lighthouse CI performance gates on every push.
+    - Publishes automatically to GitHub Pages through a containerized development workflow and GitHub Actions deployment pipeline.
   links:
     - label: Source on GitHub
       href: https://github.com/Sreyeesh/portfolio

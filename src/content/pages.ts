@@ -13,26 +13,27 @@ export type PageMeta = {
 export const pages = {
   home: {
     path: '/',
-    title: 'Sreyeesh Garimella | DevOps & Production Support Engineer',
+    title: 'Sreyeesh Garimella | DevOps & Production Engineer',
     description:
-      'DevOps and production support engineer: Python, Linux, AWS, Docker, GitLab CI. 15 years supporting production in film and games at Blizzard and Disney.',
+      'DevOps & Production Engineer: Linux, AWS, GCP, Docker, CI/CD, Python. 15+ years keeping cloud, batch compute and studio production systems reliable.',
   },
   projects: {
     path: '/projects',
     title: 'Projects | Sreyeesh Garimella',
     description:
-      'Production work by Sreyeesh Garimella: opera.ee ticketing and payment integrations, ToucanTutoring and this site, shipped with Docker and CI/CD.',
+      'Production engineering work by Sreyeesh Garimella: ToucanTutoring, cloud infrastructure automation, opera.ee and this CI-validated portfolio.',
   },
   experience: {
     path: '/experience',
     title: 'Experience | Sreyeesh Garimella',
     description:
-      'Work history of Sreyeesh Garimella: DevOps, production support and backend Python, built on 15 years of render farm and pipeline work at Blizzard, Disney Animation and other studios.',
+      'Work history of Sreyeesh Garimella, DevOps & Production Engineer: cloud, CI/CD, and 15+ years of studio pipeline engineering at Blizzard and Disney.',
   },
   contact: {
     path: '/contact',
     title: 'Contact | Sreyeesh Garimella',
-    description: 'Contact Sreyeesh Garimella about full-time DevOps, production support or backend Python roles.',
+    description:
+      'Contact Sreyeesh Garimella about full-time DevOps & Production Engineer roles (US remote or Portland-area hybrid).',
   },
   notFound: {
     path: '/404',

@@ -37,7 +37,7 @@ function htmlForPage(template: string, page: PageMeta, isNotFound: boolean): str
     `<meta property="og:image" content="${siteUrl}/og-image.png" />`,
     '<meta property="og:image:width" content="1200" />',
     '<meta property="og:image:height" content="630" />',
-    '<meta property="og:image:alt" content="Sreyeesh Garimella, full-stack developer" />',
+    '<meta property="og:image:alt" content="Sreyeesh Garimella, DevOps and Production Engineer" />',
     '<meta name="twitter:card" content="summary_large_image" />',
   ].join('\n    ')
 
