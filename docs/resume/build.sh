@@ -9,6 +9,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends chromium fonts-
 DOCKERFILE
 docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD":/w -w /w resume-pdf \
   chromium --headless --no-sandbox --disable-gpu --no-pdf-header-footer \
-  --print-to-pdf=public/Sreyeesh_Garimella_DevOps_Production_Engineer_Resume.pdf docs/resume/resume.html
-cp public/Sreyeesh_Garimella_DevOps_Production_Engineer_Resume.pdf docs/resume.pdf
-echo "Built public/Sreyeesh_Garimella_DevOps_Production_Engineer_Resume.pdf and docs/resume.pdf"
+  --print-to-pdf=public/Sreyeesh_Garimella_DevOps_Infrastructure_Engineer_Resume.pdf docs/resume/resume.html
+cp public/Sreyeesh_Garimella_DevOps_Infrastructure_Engineer_Resume.pdf docs/resume.pdf
+echo "Built public/Sreyeesh_Garimella_DevOps_Infrastructure_Engineer_Resume.pdf and docs/resume.pdf"

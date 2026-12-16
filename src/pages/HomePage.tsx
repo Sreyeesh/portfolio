@@ -49,7 +49,7 @@ export function HomePage() {
         </div>
 
         <p className="mt-8 text-base font-medium text-muted">
-          {profile.location} · {profile.workAuthorization} · Open to US Remote / Hybrid
+          {profile.location} · {profile.workAuthorization} · Open to US Remote / Hybrid roles and infrastructure/automation consulting.
         </p>
 
         <div className="mt-5 flex flex-wrap gap-3">

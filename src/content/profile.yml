@@ -3,12 +3,12 @@
 
 name: Sreyeesh Garimella
 # Word for word the same as the LinkedIn headline and the resume title line.
-title: "DevOps & Production Engineer"
+title: "DevOps & Infrastructure Engineer"
 # file is a key into photoFiles in schema.ts, since YAML can't import images.
 photo:
   file: pycon
   alt: Sreyeesh Garimella speaking on stage at PyCon Estonia 2025
-location: "Newberg, OR (Portland Metro)"
+location: "Newberg, OR"
 email: toucan.sg@gmail.com
 
 github:
@@ -21,46 +21,56 @@ imdb:
   label: Film and games credits on IMDb
   href: https://www.imdb.com/name/nm4803281/
 
-workAuthorization: "US Citizen"
-tagline: "15+ years keeping Linux systems, cloud environments (AWS & GCP), batch/compute workflows, and CI/CD pipelines reliable under hard production deadlines."
+workAuthorization: "US Citizen (no sponsorship needed)"
+tagline: "10 years running Linux compute at production scale across regulated platforms, web applications, and VFX/animation render pipelines."
 
 # One item per paragraph.
 summary:
   - >-
-    I am a DevOps and Production Engineer focused on keeping Linux systems,
-    cloud infrastructure (AWS and GCP), distributed compute workflows, and
-    CI/CD pipelines reliable under hard production deadlines.
+    Regulated and cloud infrastructure: At Smartmatic-Cybernetica, I built
+    GitLab CI/CD pipelines promoting application services across dev, staging,
+    and audited production environments on a high-security internet voting
+    platform. I provisioned AWS infrastructure with CloudFormation (EC2, S3,
+    VPC networking, and IAM), wrote Ansible playbooks aligning Ubuntu/Docker
+    dev setups with AWS, applied security controls, and monitored service
+    health and audit logs in Grafana and ELK.
   - >-
-    At Smartmatic-Cybernetica, I maintained GitLab CI/CD pipelines, Docker
-    containers, Ansible automation, and AWS CloudFormation infrastructure under
-    formal change control for a regulated internet voting platform, using
-    Grafana and the ELK Stack for observability and root cause analysis.
+    Consultancy and automation: Through Toucan Studios OÜ / SG Production OÜ,
+    I operate AWS and GCP compute backing Redis and Celery worker fleets for
+    production clients (client names withheld under NDA) with self-service
+    Python/Bash ops scripts, build Python and Lua VFX lighting and pipeline
+    automation routing Tractor queue metrics into Grafana for real-time farm
+    visibility, and run Toucan Tutoring (Django REST, PostgreSQL) on Docker
+    Compose with age-encrypted secrets, GitHub Actions CI, and regular backup
+    restore tests.
   - >-
-    Through Toucan Studios OÜ, I build, containerize, and operate production
-    services and client infrastructure: Docker Compose stacks, GitHub Actions
-    CI, age-encrypted backups with restore drills, GCP/AWS background workers
-    (Redis and Celery), and self-service Linux CLI automation, alongside
-    Python/Django backend and pipeline work such as opera.ee.
+    Web and release engineering: On contract with Thorgate for the Estonian
+    National Opera (opera.ee), I resolved a Python/Ansible dependency conflict
+    to restore same-day GitLab CI/CD releases, built interactive seat previews
+    and intermission pre-orders in Django and React/TypeScript, and integrated
+    the Koobin ticketing API with Estonian bank payments covered end to end
+    with Playwright.
   - >-
-    Earlier, I spent 15+ years in animation, VFX, and games at Blizzard
-    Entertainment, Walt Disney Animation Studios, and Boulder Media, writing
-    Python and Bash automation and operating hybrid Linux render farms (up to
-    200+ nodes across on-premise, AWS, and GCP) with Tractor and Deadline.
+    Studio render and pipeline ops: Across 10 years running Linux compute at
+    production scale at Blizzard Entertainment, Walt Disney Animation Studios,
+    Boulder Media, Encore, FuseFX, and CoSA VFX, I operated hybrid on-prem,
+    AWS, and GCP render farms, built Python and Bash automation for batch
+    queues and storage, and shared that work on stage at PyCon Estonia 2025.
 
 skills:
   - name: "Cloud & Infrastructure"
     items:
-      - Linux Administration
-      - "AWS (CloudFormation, EC2, S3)"
-      - Google Cloud (GCP)
+      - Linux
+      - "AWS (CloudFormation, EC2, S3, VPC, IAM)"
       - "Batch & Distributed Compute Workflows"
+      - Google Cloud (GCP)
   - name: "DevOps, Containers & CI/CD"
     items:
+      - GitLab CI/CD
+      - Ansible
       - Docker
       - Docker Compose
-      - GitLab CI/CD
       - GitHub Actions
-      - Ansible
       - Git
       - Formal Change Control
   - name: "Observability & Reliability"
@@ -76,13 +86,15 @@ skills:
     items:
       - Python
       - Bash
+      - PostgreSQL
       - Lua
       - SQL
       - TypeScript
       - Django
-      - PostgreSQL
       - Redis
       - Celery
+      - Django REST Framework
+      - MySQL
 
 # File name inside public/.
-resumeFile: Sreyeesh_Garimella_DevOps_Production_Engineer_Resume.pdf
+resumeFile: Sreyeesh_Garimella_DevOps_Infrastructure_Engineer_Resume.pdf

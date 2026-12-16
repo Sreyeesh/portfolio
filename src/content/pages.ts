@@ -13,27 +13,27 @@ export type PageMeta = {
 export const pages = {
   home: {
     path: '/',
-    title: 'Sreyeesh Garimella | DevOps & Production Engineer',
+    title: 'Sreyeesh Garimella | DevOps & Infrastructure Engineer',
     description:
-      'DevOps & Production Engineer: Linux, AWS, GCP, Docker, CI/CD, Python. 15+ years keeping cloud, batch compute and studio production systems reliable.',
+      'DevOps & Infrastructure Engineer: Linux, AWS, GCP, CI/CD, Ansible, Python. 10 years running Linux compute at production scale across cloud and VFX.',
   },
   projects: {
     path: '/projects',
     title: 'Projects | Sreyeesh Garimella',
     description:
-      'Production engineering work by Sreyeesh Garimella: ToucanTutoring, cloud infrastructure automation, opera.ee and this CI-validated portfolio.',
+      'DevOps and infrastructure engineering work by Sreyeesh Garimella: ToucanTutoring, cloud and VFX pipeline automation, opera.ee and this portfolio.',
   },
   experience: {
     path: '/experience',
     title: 'Experience | Sreyeesh Garimella',
     description:
-      'Work history of Sreyeesh Garimella, DevOps & Production Engineer: cloud, CI/CD, and 15+ years of studio pipeline engineering at Blizzard and Disney.',
+      'Work history of Sreyeesh Garimella, DevOps & Infrastructure Engineer: 10 years running Linux compute across regulated platforms, web apps and VFX.',
   },
   contact: {
     path: '/contact',
     title: 'Contact | Sreyeesh Garimella',
     description:
-      'Contact Sreyeesh Garimella about full-time DevOps & Production Engineer roles (US remote or Portland-area hybrid).',
+      'Contact Sreyeesh Garimella for DevOps & Infrastructure Engineer roles (US Remote / Hybrid) and infrastructure/automation consulting.',
   },
   notFound: {
     path: '/404',

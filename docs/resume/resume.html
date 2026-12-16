@@ -2,11 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<title>Sreyeesh Garimella, DevOps &amp; Production Engineer</title>
+<title>Sreyeesh Garimella, DevOps &amp; Infrastructure Engineer</title>
 <!--
-  Resume source. Builds public/Sreyeesh_Garimella_DevOps_Production_Engineer_Resume.pdf (the site download) and docs/resume.pdf.
+  Resume source. Builds public/Sreyeesh_Garimella_DevOps_Infrastructure_Engineer_Resume.pdf (the site download) and docs/resume.pdf.
   Rebuild after any change: ./docs/resume/build.sh
-  Rules: facts must match the site content in src/content/ and docs/linkedin.md, no em dashes.
+  Rules: facts must match the site content in src/content/ and docs/linkedin.md, no em dashes, zero NDA client names.
 -->
 <style>
   @font-face {
@@ -58,31 +58,32 @@
 </head>
 <body>
   <h1>Sreyeesh Garimella</h1>
-  <p class="title">DevOps &amp; Production Engineer</p>
-  <p class="tagline">15+ years keeping Linux systems, cloud environments (AWS &amp; GCP), batch/compute workflows, and CI/CD pipelines reliable under hard production deadlines.</p>
+  <p class="title">DevOps &amp; Infrastructure Engineer</p>
+  <p class="tagline">10 years running Linux compute at production scale across regulated platforms, web applications, and VFX/animation render pipelines.</p>
   <p class="contact">
-    Newberg, OR (Portland Metro) &nbsp;|&nbsp; toucan.sg@gmail.com &nbsp;|&nbsp;
+    Newberg, OR &nbsp;|&nbsp; toucan.sg@gmail.com &nbsp;|&nbsp;
     <a href="https://sreyeeshgarimella.com">sreyeeshgarimella.com</a> &nbsp;|&nbsp;
     <a href="https://www.linkedin.com/in/sreyeeshgarimella/">linkedin.com/in/sreyeeshgarimella</a> &nbsp;|&nbsp;
     <a href="https://github.com/Sreyeesh">github.com/Sreyeesh</a> &nbsp;|&nbsp;
-    US Citizen · Open to US Remote / Hybrid
+    US Citizen (no sponsorship needed) · Open to US Remote / Hybrid &amp; Consulting
   </p>
 
   <h2>Summary</h2>
   <p>
-    DevOps and Production Engineer focused on keeping Linux systems, cloud infrastructure (AWS and GCP), distributed
-    compute workflows, and CI/CD pipelines reliable under hard production deadlines. Maintained GitLab CI/CD, Docker,
-    Ansible, and AWS CloudFormation under formal change control for a regulated internet voting platform at
-    Smartmatic-Cybernetica, operate containerized services and client GCP/AWS worker infrastructure through Toucan
-    Studios OÜ, and operated a 200+ node hybrid-cloud Linux render fleet at Boulder Media. PyCon Estonia 2025 speaker.
+    DevOps and Infrastructure Engineer with 10 years running Linux compute at production scale across regulated
+    platforms, web applications, and VFX/animation render pipelines. Built GitLab CI/CD pipelines, AWS CloudFormation
+    stacks, Ansible automation, and Grafana/ELK observability for a high-security internet voting platform at
+    Smartmatic-Cybernetica; operate AWS/GCP Redis/Celery worker fleets, Python/Lua VFX lighting tools, Tractor-to-Grafana
+    observability, and self-hosted Docker Compose services through Toucan Studios OÜ; and operated hybrid Linux render
+    farms across Blizzard Entertainment, Walt Disney Animation Studios, and Boulder Media. PyCon Estonia 2025 speaker.
   </p>
 
   <h2>Skills</h2>
   <dl class="skills">
-    <dt>Cloud &amp; Infrastructure</dt><dd>Linux Administration · AWS (CloudFormation, EC2, S3) · Google Cloud (GCP) · Batch &amp; Distributed Compute Workflows</dd>
-    <dt>DevOps, Containers &amp; CI/CD</dt><dd>Docker · Docker Compose · GitLab CI/CD · GitHub Actions · Ansible · Git · Formal Change Control</dd>
+    <dt>Cloud &amp; Infrastructure</dt><dd>Linux · AWS (CloudFormation, EC2, S3, VPC, IAM) · Batch &amp; Distributed Compute Workflows · Google Cloud (GCP)</dd>
+    <dt>DevOps, Containers &amp; CI/CD</dt><dd>GitLab CI/CD · Ansible · Docker · Docker Compose · GitHub Actions · Git · Formal Change Control</dd>
     <dt>Observability &amp; Reliability</dt><dd>Grafana · ELK Stack · Tractor · Deadline · Log &amp; Incident Triage · Root Cause Analysis · Encrypted Backups &amp; Restore Drills</dd>
-    <dt>Languages, Backend &amp; Data</dt><dd>Python · Bash · Lua · SQL · TypeScript · Django · PostgreSQL · Redis · Celery</dd>
+    <dt>Languages, Backend &amp; Data</dt><dd>Python · Bash · PostgreSQL · Lua · SQL · TypeScript · Django · Redis · Celery · Django REST Framework · MySQL</dd>
   </dl>
 
   <h2>Work Experience</h2>
@@ -93,10 +94,10 @@
       <span class="meta">Jul 2022 – Present · Remote</span>
     </div>
     <ul>
-      <li>Containerized and operate ToucanTutoring (Python/Django REST Framework, PostgreSQL, Redis, React) across separate development and production Docker Compose stacks, replacing manual spreadsheet workflows with automated server-side PDF invoicing and duplicate-session validation.</li>
-      <li>Built a GitHub Actions CI pipeline running linting, Django and Vitest test suites, and database migration checks before release, paired with age-encrypted secrets and backups plus tested restore drills.</li>
-      <li>Monitored storage and compute capacity on GCP VMs and AWS workloads running background workers, keeping Redis and Celery queues healthy under production load.</li>
-      <li>Built self-service Linux CLI and Python/Bash automation tooling so non-infrastructure teams can run routine operational workflows independently.</li>
+      <li>Independent consultancy supporting VFX/animation studio pipelines and web platforms (client names withheld under NDA; Thorgate and Smartmatic contracts ran concurrently within this period).</li>
+      <li>Operated AWS and GCP compute instances backing Redis and Celery worker fleets for production clients; wrote self-service Python/Bash scripts so engineering teams could trigger worker restarts, queue checks, and routine deployments without waiting on manual ops.</li>
+      <li>Built Python and Lua lighting/pipeline automation tools for a major VFX studio and routed Tractor queue metrics into Grafana so leads could spot stuck jobs in real time instead of waiting on manual farm checks.</li>
+      <li>Run Toucan Tutoring (Django REST, PostgreSQL) as a Docker Compose stack with age-encrypted secrets, GitHub Actions CI gating every push, and regular backup restore tests.</li>
     </ul>
   </div>
 
@@ -106,9 +107,9 @@
       <span class="meta">Mar 2026 – Apr 2026 · Tallinn, Estonia</span>
     </div>
     <ul>
-      <li>Delivered production Python, Django, PostgreSQL, React, and TypeScript features for the Estonian National Opera (opera.ee) ticketing and payments platform.</li>
-      <li>Integrated third-party ticketing and payment APIs (including Koobin and Estonian bank payments) and validated end-to-end flows with Playwright and Postman.</li>
-      <li>Operated deployments through GitLab CI/CD, Docker, and Ansible, diagnosing and resolving a pipeline-breaking Python and Ansible version conflict to restore automated releases.</li>
+      <li>Fixed a Python/Ansible dependency conflict that had blocked automated deployments, restoring same-day GitLab CI/CD releases.</li>
+      <li>Replaced the multi-redirect checkout on the Estonian National Opera site (opera.ee) with interactive seat previews and intermission pre-orders in Django and React/TypeScript.</li>
+      <li>Integrated the Koobin ticketing API with Estonian bank payments and covered checkout end to end with Playwright.</li>
     </ul>
   </div>
 
@@ -118,45 +119,42 @@
       <span class="meta">Jan 2024 – Aug 2024 · Tartu, Estonia</span>
     </div>
     <ul>
-      <li>Built and maintained GitLab CI/CD pipelines to automate build, test, and deployment workflows across a secure, regulated internet voting platform.</li>
-      <li>Automated server configuration and application deployments using Ansible playbooks and Bash scripts.</li>
-      <li>Containerized core services with Docker to enforce environment parity between testing and production.</li>
-      <li>Managed AWS infrastructure as code with CloudFormation under formal change-control and security review processes.</li>
-      <li>Monitored system health with Grafana and traced production incidents to root cause using the ELK Stack.</li>
+      <li>Built the GitLab CI/CD pipelines promoting application services across dev, staging, and audited production environments on a high-security internet voting platform.</li>
+      <li>Provisioned AWS infrastructure with CloudFormation across multiple environment stacks (EC2, S3, VPC networking, and IAM roles).</li>
+      <li>Wrote Ansible playbooks that aligned local Ubuntu/Docker developer setups with AWS, reducing environment setup from manual multi-step configuration to a single automated playbook run.</li>
+      <li>Applied agreed security controls (SSH hardening, least-privilege IAM, and audit logging) across every environment.</li>
+      <li>Monitored service health and audit logs in Grafana and ELK to trace and resolve environment and pipeline issues during release cycles.</li>
     </ul>
   </div>
 
-  <h2>Production Engineering Experience: Animation, VFX and Games</h2>
+  <h2>Studio Render and Pipeline Ops: Animation, VFX and Games</h2>
   <div class="compact">
-    <div class="job"><div class="job-head"><span><span class="role">Production Show Technician (In-Game Cinematics)</span>, Blizzard Entertainment</span><span class="meta">May 2021 – Nov 2021 · Remote</span></div>
-      <ul><li>Provided front-line production engineering support and observability for In-Game Cinematics, monitoring render farm health, node performance, and job telemetry across Tractor and Deadline queues.</li><li>Built Python and Bash tools to automate job triage, failure detection, and queue monitoring, cutting manual triage time and minimizing artist downtime.</li><li>Administered a distributed Linux compute environment across on-premise and cloud infrastructure, optimizing cloud usage to control rendering costs.</li><li>Triaged and escalated pipeline, software, and infrastructure incidents to engineering and IT teams, keeping production supervisors updated on render delivery.</li></ul></div>
-    <div class="job"><div class="job-head"><span><span class="role">Render Wrangler</span>, Boulder Media</span><span class="meta">Nov 2019 – Jan 2021 · Dublin, Ireland</span></div>
-      <ul><li>Operated and monitored a 200+ node Linux render farm handling CPU and GPU rendering workloads (including Redshift) across on-premise infrastructure, AWS, and Google Cloud (GCP).</li><li>Prioritized batch render queues, allocated CPU and GPU node pools, and monitored compute and storage performance to meet daily studio deadlines.</li><li>Wrote Python and Bash scripts to automate fleet management, job scheduling, log and error triage, and operational reporting.</li><li>Managed hybrid cloud burst capacity during peak production to balance throughput against cloud rendering spend.</li></ul></div>
-    <div class="job"><div class="job-head"><span><span class="role">Assistant Technical Director</span>, Walt Disney Animation Studios</span><span class="meta">Jul 2019 – Aug 2019 · Burbank, CA</span></div>
-      <ul><li>Developed and maintained Python and Bash scripts to automate shot setup and eliminate repetitive pipeline tasks for production artists.</li><li>Diagnosed and resolved pipeline, tool, and render failures across departments to prevent bottlenecks and keep shots on schedule.</li></ul></div>
-    <div class="job"><div class="job-head"><span><span class="role">Pipeline Technical Director</span>, Encore</span><span class="meta">Dec 2018 – Feb 2019 · Burbank, CA</span></div>
-      <ul><li>Built, tested, and maintained Python and Bash pipeline tools automating asset tracking (ShotGrid, ftrack) and batch job submission to Deadline and Tractor.</li><li>Integrated SQL databases with production-tracking workflows and internal studio tools to improve data consistency across departments.</li></ul></div>
-    <div class="job"><div class="job-head"><span><span class="role">Render Wrangler</span>, FuseFX</span><span class="meta">Aug 2018 – Dec 2018 · Los Angeles, CA</span></div>
-      <ul><li>Monitored and managed batch render queues for CPU and GPU workloads (Redshift), diagnosing failed jobs and optimizing resource allocation to meet delivery deadlines.</li><li>Automated compute monitoring, log triage, and job coordination with custom Python and Bash scripts.</li></ul></div>
+    <div class="job"><div class="job-head"><span><span class="role">Production Show Technician, In-Game Cinematics (Contract)</span>, Blizzard Entertainment</span><span class="meta">May 2021 – Nov 2021 · Irvine, CA / Remote</span></div>
+      <ul><li>Ran Linux batch and render queues for the cinematics team across daily production deadlines.</li><li>Replaced manual queue checks with automated Python and Bash status reports, eliminating repetitive daily handoffs for leads and artists.</li></ul></div>
+    <div class="job"><div class="job-head"><span><span class="role">Render Wrangler</span>, Boulder Media</span><span class="meta">Nov 2019 – Jan 2021 · County Dublin, Ireland</span></div>
+      <ul><li>Ran a hybrid Linux render farm with AWS burst capacity, managing daily frame deliveries against broadcast deadlines.</li><li>Managed shared production server storage with automated Python/Bash cleanup scripts and built Grafana views of farm health.</li></ul></div>
+    <div class="job"><div class="job-head"><span><span class="role">Assistant Technical Director (Contract)</span>, Walt Disney Animation Studios</span><span class="meta">Jul 2019 – Aug 2019 · Burbank, CA</span></div>
+      <ul><li>Wrote Python and Bash automation for production data tasks and debugged render and tool failures across departments.</li></ul></div>
+    <div class="job"><div class="job-head"><span><span class="role">Pipeline Technical Director (Contract)</span>, Encore</span><span class="meta">Dec 2018 – Feb 2019 · Burbank, CA</span></div>
+      <ul><li>Connected ShotGrid and ftrack to Deadline and Tractor job submission in Python, syncing the tracking database so artists stopped entering data twice.</li></ul></div>
+    <div class="job"><div class="job-head"><span><span class="role">Render Wrangler (Contract)</span>, FuseFX</span><span class="meta">Aug 2018 – Dec 2018 · Los Angeles, CA</span></div>
+      <ul><li>Split render load between on-prem Linux nodes and AWS/GCP burst capacity, balancing queue urgency against monthly cloud spend limits.</li><li>Ran CPU and GPU (Redshift) queues across hybrid nodes and automated node monitoring and log triage in Python and Bash.</li></ul></div>
     <div class="job"><div class="job-head"><span><span class="role">Render Wrangler</span>, CoSA VFX</span><span class="meta">Dec 2016 – Aug 2018 · Los Angeles, CA</span></div>
-      <ul><li>Administered Linux compute nodes and monitored batch render queues for CPU and GPU rendering (Redshift) across on-premise, AWS, and Google Cloud (GCP) environments.</li><li>Controlled job priority, CPU and GPU resource allocation, and incident triage to keep the render farm healthy and minimize artist downtime.</li></ul></div>
-    <div class="job"><div class="job-head"><span><span class="role">Pipeline, Editing and Production Support Roles</span>, Various Studios</span><span class="meta">2007 – 2016 · Los Angeles, CA and Remote</span></div>
-      <ul><li>Administered Linux systems supporting production and batch pipeline workflows, and wrote early Python and Bash automation tools.</li></ul></div>
+      <ul><li>Administered on-prem Linux render nodes alongside AWS and GCP burst capacity, authoring Python and Bash node health checks.</li></ul></div>
   </div>
 
   <h2>Selected Projects and Speaking</h2>
   <div class="compact">
     <ul>
-      <li><strong>ToucanTutoring:</strong> End-to-end production service containerized with Docker Compose, gated by GitHub Actions CI (linting, Django and Vitest tests, migration checks), with age-encrypted secrets, automated PostgreSQL backups and restore drills, and server-side PDF invoicing (<a href="https://youtu.be/PWiBo8uNvcA">demo</a>).</li>
-      <li><strong>Cloud &amp; Client Infrastructure Automation (Toucan Studios OÜ):</strong> Monitored storage and compute capacity on GCP VMs and AWS workloads, kept Redis and Celery worker queues healthy, and built self-service Python/Bash Linux CLI automation for non-infrastructure teams.</li>
-      <li><strong>opera.ee:</strong> Delivered production Python/Django ticketing and payment API integrations (Koobin, Estonian bank payments) and resolved a Python/Ansible version conflict blocking GitLab CI/CD releases (<a href="https://www.opera.ee">opera.ee</a>).</li>
+      <li><strong>ToucanTutoring:</strong> End-to-end production service containerized with Docker Compose, gated by GitHub Actions CI (linting, Django and Vitest tests, migration checks), with age-encrypted secrets, automated PostgreSQL backups and regular restore tests, and server-side PDF invoicing (<a href="https://youtu.be/PWiBo8uNvcA">demo</a>).</li>
+      <li><strong>Cloud &amp; Client Infrastructure Automation (Toucan Studios OÜ):</strong> Operated AWS/GCP Redis and Celery worker fleets with self-service Python/Bash ops scripts; built Python/Lua VFX lighting pipeline tools and routed Tractor queue metrics into Grafana for real-time farm observability.</li>
+      <li><strong>opera.ee:</strong> Fixed a Python/Ansible dependency conflict restoring same-day GitLab CI/CD releases; built interactive seat previews, intermission pre-orders, and Koobin/Estonian bank payment integrations covered with Playwright (<a href="https://www.opera.ee">opera.ee</a>).</li>
       <li><strong>sreyeeshgarimella.com:</strong> CI-validated TypeScript, React, and Zod schema portfolio enforcing WCAG 2.2 AA accessibility (axe) and Lighthouse CI gates on every push via GitHub Actions (<a href="https://github.com/Sreyeesh/portfolio">GitHub</a>).</li>
       <li><strong>PyCon Estonia 2025: Python in the Film Industry (Speaker):</strong> How Python automation, queue observability (Tractor, Grafana), and Linux/cloud compute workflows keep high-throughput studio pipelines running on strict delivery schedules (<a href="https://www.youtube.com/watch?v=D588wFHuzZo">talk</a>).</li>
     </ul>
   </div>
 
-  <h2>Education and Training</h2>
-  <p>CSU Northridge · Art, Animation · 2010 – 2012 &nbsp;|&nbsp; College of the Canyons · Associate of Arts, Animation · 2007 – 2010</p>
-  <p>iAnimate.net · Character Animation · 2013</p>
+  <h2>Education</h2>
+  <p>California State University, Northridge · Coursework in Art &amp; Animation · 2010 – 2012 &nbsp;|&nbsp; College of the Canyons · Associate of Arts, Art &amp; Animation · 2007 – 2010</p>
 </body>
 </html>
