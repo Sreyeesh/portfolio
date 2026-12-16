@@ -37,7 +37,7 @@ export function ContactPage() {
     <Page
       meta={pages.contact}
       heading="Contact"
-      intro="Hiring for a DevOps, production support or backend Python role? Email is the best way to reach me."
+      intro="Hiring for a DevOps and Production Engineer role? Email is the best way to reach me."
       // Availability, with a softly pulsing dot (still, with reduced motion).
       actions={
         <p className="inline-flex items-center gap-2.5 rounded-2xl border border-line bg-surface px-4 py-2 text-sm font-semibold sm:rounded-full">
@@ -55,7 +55,7 @@ export function ContactPage() {
         <li data-reveal="" className={cardStyle}>
           <h2 className="text-xl font-bold [font-stretch:112%]">Hiring for a full-time role?</h2>
           <p className="mt-2 text-muted">
-            DevOps, production support and backend Python roles, US remote or Portland-area hybrid. {profile.workAuthorization}.
+            DevOps and Production Engineer roles, US remote or Portland-area hybrid. {profile.workAuthorization}.
           </p>
           <div className="mt-auto pt-6">
             <a href={mailtoLink('Full-time role')} className={buttonStyles('primary')}>
