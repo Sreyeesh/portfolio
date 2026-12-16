@@ -121,6 +121,16 @@ describe('experience page', () => {
       'https://www.imdb.com/name/nm4803281/',
     )
   })
+
+  it('shows the DevOps and Production Engineering section headings with stable anchor IDs', () => {
+    renderRoute('/experience')
+    expect(
+      screen.getByRole('heading', { level: 2, name: 'DevOps and Production Engineering' }),
+    ).toHaveAttribute('id', 'software-heading')
+    expect(
+      screen.getByRole('heading', { level: 2, name: 'Production Engineering: Animation, VFX and Games' }),
+    ).toHaveAttribute('id', 'studio-heading')
+  })
 })
 
 describe('contact links', () => {
